@@ -1,6 +1,6 @@
 {"slides":[
- {"type":"cover","kicker":"MARKET KE BAAD","title":"Tue, 8 Dec","sub":"Aaj market ne kya kiya, FII/DII ne kya kiya, aur kyun","chip":{"label":"NIFTY +0.00%","tone":"up"}},
+ {"type":"cover","kicker":"AFTER THE BELL","title":"Tue, 8 Dec","sub":"What the market did today — and why","chip":{"label":"NIFTY +0.00%","tone":"up"}},
  {"type":"table","heading":"Index closing","rows":[{"label":"Nifty 50","value":"00,000","change":"+0.00%","tone":"up"},{"label":"Sensex","value":"00,000","change":"-0.00%","tone":"down"},{"label":"Bank Nifty","value":"00,000","change":"+0.00%","tone":"up"},{"label":"Nifty Midcap 100","value":"00,000","change":"0.00%","tone":"flat"}],"note":"SAMPLE LAYOUT — placeholder numbers"},
  {"type":"flows","heading":"FII / DII (cash, provisional)","unit":"₹ crore","rows":[{"label":"FII / FPI","value":"-0,000.00","tone":"down"},{"label":"DII","value":"+0,000.00","tone":"up"}],"note":"SAMPLE LAYOUT — placeholder numbers"},
- {"type":"bullets","heading":"Market kyun chala?","items":["Sample reason one about global cues and how they set the tone today","Sample reason two about sector rotation in banks and IT","Top sector: Sample · Weakest: Sample"],"note":"Sources listed in caption"}
+ {"type":"bullets","heading":"Why the market moved","items":["Sample reason one about global cues and how they set the tone today","Sample reason two about sector rotation in banks and IT","Top sector: Sample · Weakest: Sample"],"note":"Sources listed in caption"}
 ]}

@@ -7,7 +7,7 @@ Usage:
 Spec shape:
 {
   "slides": [
-    {"type": "cover", "kicker": "MARKET SE PEHLE", "title": "Tue, 8 Dec", "sub": "Global cues + aaj ki khabrein",
+    {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Tue, 8 Dec", "sub": "Global cues + today's news",
      "chip": {"label": "MOOD: POSITIVE", "tone": "up|down|flat"}},
     {"type": "table", "heading": "Global cues", "rows": [
         {"label": "GIFT Nifty", "value": "24,612", "change": "+0.42%", "tone": "up"}],
@@ -15,7 +15,7 @@ Spec shape:
     {"type": "flows", "heading": "FII / DII (cash, provisional)", "unit": "₹ crore",
      "rows": [{"label": "FII", "value": "-1,234.56", "tone": "down"}, {"label": "DII", "value": "+2,345.67", "tone": "up"}],
      "note": "Source: NSE provisional data"},
-    {"type": "bullets", "heading": "Aaj kya dekhna hai", "items": ["...", "..."], "note": "..."}
+    {"type": "bullets", "heading": "On the calendar today", "items": ["...", "..."], "note": "..."}
   ]
 }
 The last slide automatically gets the disclaimer and a "Save + Follow" footer.
