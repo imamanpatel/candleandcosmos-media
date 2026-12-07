@@ -3,7 +3,7 @@
 
 Usage: python3 tools/reel.py reels/<id>.json --out out_dir [--stills]
 
-Voice: Kokoro TTS Hindi voice (default hm_omega). Each scene's `vo` MUST be Devanagari
+Voice: Kokoro TTS Hindi voice hm_omega at speed 0.95, softened with an ffmpeg EQ/compressor chain (Aman picked this as "voice B"). Each scene's `vo` MUST be Devanagari
 (Hindi phonemizer); `cap` is the Roman-Hinglish on-screen caption shown word by word.
 Scenes without `vo` are silent text beats lasting `dur` seconds (memes).
 Setup: pip install --break-system-packages kokoro-onnx soundfile ; put kokoro-v1.0.onnx and
@@ -77,7 +77,7 @@ def music(seconds, quiet):
             kk = np.arange(n) / SR
             out[s:s + n] += 0.35 * np.sin(2 * np.pi * (90 - 300 * kk) * kk) * np.exp(-kk * 30)
     out /= max(1e-6, np.abs(out).max())
-    return out * (0.10 if quiet else 0.32)
+    return out * (0.07 if quiet else 0.30)
 
 class Reel:
     def __init__(self, spec, wd):
@@ -100,9 +100,15 @@ class Reel:
                 if k is None:
                     from kokoro_onnx import Kokoro
                     k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
-                a, sr = k.create(s["vo"], voice=self.s.get("voice", "hm_omega"), speed=self.s.get("speed", 1.0), lang="hi")
+                a, sr = k.create(s["vo"], voice=self.s.get("voice", "hm_omega"), speed=self.s.get("speed", 0.95), lang="hi")
                 a = a / max(1e-6, np.abs(a).max()) * 0.85
-                import soundfile as sf; sf.write(os.path.join(self.wd, f"vo{i}.wav"), a, sr)
+                import soundfile as sf
+                raw = os.path.join(self.wd, f"raw{i}.wav"); sf.write(raw, a, sr)
+                # soft, warm voice: gentle high-cut, mild compression, warmth at 200 Hz, less bite at 3.5 kHz
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                                "lowpass=f=7000,highpass=f=80,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120,"
+                                "equalizer=f=200:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=-2,volume=0.9",
+                                "-ar", str(SR), "-ac", "1", os.path.join(self.wd, f"vo{i}.wav")], check=True)
                 self.lens.append(len(a) / sr)
             else:
                 self.lens.append(float(s.get("dur", 2.2)))
