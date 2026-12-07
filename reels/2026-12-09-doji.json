@@ -1,0 +1,65 @@
+{
+ "keywords": [
+  "doji",
+  "confused",
+  "signal",
+  "indecision"
+ ],
+ "scenes": [
+  {
+   "chip": "CANDLE LESSON",
+   "vo": "इस कैंडल का मतलब है — मार्केट खुद कन्फ़्यूज़्ड है।",
+   "cap": "Is candle ka matlab hai — market khud confused hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "YE CANDLE",
+     "BOLTI HAI:",
+     "'PATA NAHI'"
+    ]
+   }
+  },
+  {
+   "vo": "डोजी में ओपन और क्लोज़ लगभग बराबर होते हैं। बॉडी एक पतली लाइन जैसी, और विक्स दोनों तरफ़।",
+   "cap": "Doji mein open aur close lagbhag barabar. Body patli line jaisi, wicks dono taraf.",
+   "card": {
+    "type": "candle",
+    "kind": "doji",
+    "label": "DOJI"
+   }
+  },
+  {
+   "vo": "मतलब बायर्स और सेलर्स दोनों ने ज़ोर लगाया, पर कोई नहीं जीता।",
+   "cap": "Matlab buyers aur sellers dono ne zor lagaya — koi nahi jeeta.",
+   "card": {
+    "type": "text",
+    "text": "Buyers vs sellers: koi nahi jeeta",
+    "sub": "INDECISION"
+   }
+  },
+  {
+   "vo": "पर अकेली डोजी सिग्नल नहीं है। ट्रेंड देखो, अगली कैंडल देखो, और पुराने चार्ट पर प्रैक्टिस करो।",
+   "cap": "Par akeli Doji signal nahi hai. Trend dekho, agli candle dekho, purane chart pe practice karo.",
+   "card": {
+    "type": "list",
+    "title": "Akeli Doji = signal nahi",
+    "items": [
+     "Trend kahan hai?",
+     "Agli candle kya kar rahi hai?",
+     "Purane chart pe practice"
+    ]
+   }
+  },
+  {
+   "vo": "सेव करो — अगली बार चार्ट पर डोजी दिखे तो याद आएगा।",
+   "cap": "Save karo — agli baar chart pe Doji dikhe toh yaad aayega.",
+   "card": {
+    "type": "lesson",
+    "text": "Save karo. Agli Doji pe yaad aayega."
+   }
+  }
+ ],
+ "id": "2026-12-09-doji",
+ "voice": "hm_omega",
+ "speed": 1.05
+}

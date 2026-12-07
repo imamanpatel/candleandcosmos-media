@@ -1,0 +1,64 @@
+{
+ "keywords": [
+  "revenge",
+  "loss",
+  "stop-loss",
+  "journal"
+ ],
+ "scenes": [
+  {
+   "chip": "TRADING PSYCHOLOGY",
+   "vo": "लॉस के बाद जो बस एक और ट्रेड वाली फ़ीलिंग आती है ना — वही अकाउंट उड़ाती है।",
+   "cap": "Loss ke baad jo 'bas ek aur trade' wali feeling aati hai na — wahi account udaati hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "LOSS HUA?",
+     "'BAS EK",
+     "TRADE AUR'"
+    ]
+   }
+  },
+  {
+   "vo": "रिवेंज ट्रेडिंग मतलब — बिना प्लान के, गुस्से में, लॉस वापस लेने के लिए ट्रेड।",
+   "cap": "Revenge trading matlab — bina plan ke, gusse mein, loss wapas lene ke liye trade.",
+   "card": {
+    "type": "text",
+    "text": "Revenge trading = gusse mein, bina plan ke trade"
+   }
+  },
+  {
+   "vo": "साइज़ बढ़ जाता है, स्टॉप लॉस गायब, और एक लॉस तीन बन जाते हैं।",
+   "cap": "Size badh jaata hai, stop-loss gayab, aur ek loss teen ban jaate hain.",
+   "card": {
+    "type": "list",
+    "items": [
+     "Size badh jaata hai",
+     "Stop-loss gayab",
+     "1 loss → 3 loss"
+    ]
+   }
+  },
+  {
+   "vo": "फ़िक्स: डेली मैक्स लॉस लिमिट पहले से लिख लो। लिमिट हिट, तो स्क्रीन बंद।",
+   "cap": "Fix: daily max-loss limit pehle se likh lo. Limit hit — screen band.",
+   "card": {
+    "type": "stat",
+    "value": "MAX LOSS",
+    "label": "Pehle se likho. Limit hit = screen band.",
+    "tone": "down"
+   }
+  },
+  {
+   "vo": "लॉस ट्यूशन फ़ीस है। उसे जर्नल में लिखो, मार्केट में वापस मत डालो।",
+   "cap": "Loss tuition fees hai — journal mein likho, market mein wapas mat daalo.",
+   "card": {
+    "type": "lesson",
+    "text": "Loss = tuition fees. Journal mein likho."
+   }
+  }
+ ],
+ "id": "2026-12-11-revenge",
+ "voice": "hm_omega",
+ "speed": 1.05
+}

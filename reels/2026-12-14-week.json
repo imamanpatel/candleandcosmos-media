@@ -1,0 +1,61 @@
+{
+ "keywords": [
+  "expiry",
+  "rbi",
+  "moon",
+  "calendar"
+ ],
+ "scenes": [
+  {
+   "chip": "IS HAFTE KA CALENDAR",
+   "vo": "इस हफ़्ते तीन तारीखें याद रखना।",
+   "cap": "Is hafte teen dates yaad rakhna.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "IS HAFTE KI",
+     "3 DATES",
+     "YAAD RAKHO"
+    ]
+   }
+  },
+  {
+   "vo": "मंगलवार पंद्रह दिसंबर — निफ़्टी वीकली एक्सपायरी। इस दिन वोलैटिलिटी अक्सर बढ़ती है।",
+   "cap": "Tuesday 15 Dec — Nifty weekly expiry. Is din volatility aksar badhti hai.",
+   "card": {
+    "type": "stat",
+    "value": "TUE 15",
+    "label": "Nifty weekly expiry"
+   }
+  },
+  {
+   "vo": "गुरुवार सत्रह दिसंबर — फ़र्स्ट क्वार्टर मून। ये बस फ़न फ़ैक्ट है, सिग्नल नहीं।",
+   "cap": "Thursday 17 Dec — First Quarter Moon. Ye bas fun fact hai, signal nahi.",
+   "card": {
+    "type": "stat",
+    "value": "THU 17",
+    "label": "First Quarter Moon (fun fact)"
+   }
+  },
+  {
+   "vo": "शुक्रवार अठारह दिसंबर — आर बी आई एम पी सी मिनट्स। पता चलेगा मेंबर्स ने रेट पर क्या सोचा।",
+   "cap": "Friday 18 Dec — RBI MPC minutes. Pata chalega members ne rate pe kya socha.",
+   "card": {
+    "type": "stat",
+    "value": "FRI 18",
+    "label": "RBI MPC minutes"
+   }
+  },
+  {
+   "vo": "ये कैलेंडर है, प्रेडिक्शन नहीं। हर सोमवार ऐसा कैलेंडर चाहिए? फ़ॉलो करो।",
+   "cap": "Ye calendar hai, prediction nahi. Har Monday aisa calendar chahiye? Follow karo.",
+   "card": {
+    "type": "lesson",
+    "text": "Ye calendar hai, prediction nahi"
+   }
+  }
+ ],
+ "id": "2026-12-14-week",
+ "voice": "hm_omega",
+ "speed": 1.05
+}

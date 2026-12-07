@@ -1,0 +1,66 @@
+{
+ "keywords": [
+  "roz",
+  "tips",
+  "samajh",
+  "cosmos"
+ ],
+ "scenes": [
+  {
+   "chip": "WE'RE BACK",
+   "vo": "भाई, ग्यारह महीने गायब रहे। अब वापस आए हैं, और इस बार रोज़।",
+   "cap": "Bhai, 11 mahine gayab rahe. Ab wapas aaye hain — aur is baar roz.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "11 MAHINE",
+     "GAYAB...",
+     "AB ROZ!"
+    ]
+   }
+  },
+  {
+   "vo": "रोज़ एक रील और एक पोस्ट। मार्केट की पढ़ाई, मीम्स, और हर शनिवार वीकली रिकैप।",
+   "cap": "Roz 1 reel + 1 post: market ki padhai, memes, aur har Saturday weekly recap.",
+   "card": {
+    "type": "list",
+    "title": "Roz milega",
+    "items": [
+     "Market ki padhai",
+     "Trader memes",
+     "Weekly recap",
+     "Cosmic calendar"
+    ]
+   }
+  },
+  {
+   "vo": "और कॉस्मॉस वाला एंगल: चाँद, कैलेंडर और मार्केट हिस्ट्री — डेटा के साथ, अंधविश्वास के बिना।",
+   "cap": "Aur 'Cosmos' wala angle: moon, calendar aur market history — data ke saath, andhvishwas ke bina.",
+   "card": {
+    "type": "text",
+    "text": "Moon + market history, data ke saath",
+    "sub": "andhvishwas ke bina"
+   }
+  },
+  {
+   "vo": "क्या नहीं मिलेगा? स्टॉक टिप्स। हम सेबी रजिस्टर्ड नहीं हैं, और टिप्स से ज़्यादा समझ काम आती है।",
+   "cap": "Kya nahi milega? Stock tips. Hum SEBI-registered nahi hain — aur tips se zyada samajh kaam aati hai.",
+   "card": {
+    "type": "lesson",
+    "text": "No tips. Sirf samajh."
+   }
+  },
+  {
+   "vo": "फ़ॉलो करो, और कमेंट में बताओ — सबसे पहले कौन सा टॉपिक चाहिए?",
+   "cap": "Follow karo, aur comment mein batao — sabse pehle kaunsa topic chahiye?",
+   "card": {
+    "type": "text",
+    "text": "Pehle kya seekhna hai?",
+    "sub": "Comment karo"
+   }
+  }
+ ],
+ "id": "2026-12-08-back",
+ "voice": "hm_omega",
+ "speed": 1.05
+}

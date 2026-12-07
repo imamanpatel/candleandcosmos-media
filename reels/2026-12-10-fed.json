@@ -1,0 +1,66 @@
+{
+ "keywords": [
+  "fed",
+  "fii",
+  "dollar",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "FED → DALAL STREET",
+   "vo": "रात साढ़े बारह बजे अमेरिका का फ़ेड फ़ैसला सुनाता है — और सुबह दलाल स्ट्रीट रिएक्ट करती है। कैसे?",
+   "cap": "Raat 12:30 baje America ka Fed faisla sunata hai — aur subah Dalal Street react karti hai. Kaise?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "RAAT 12:30",
+     "AMERICA KA",
+     "FAISLA"
+    ]
+   }
+  },
+  {
+   "vo": "चेन समझो। अमेरिका के रेट्स, फिर डॉलर, फिर एफ़ आई आई का पैसा, और फिर इंडियन मार्केट का मूड।",
+   "cap": "Chain samjho: US rates, phir dollar, phir FII flows, phir Indian market ka mood.",
+   "card": {
+    "type": "list",
+    "title": "Chain samjho",
+    "items": [
+     "US interest rates",
+     "Dollar",
+     "FII flows",
+     "Indian market mood"
+    ]
+   }
+  },
+  {
+   "vo": "रेट कम हो तो अक्सर इमर्जिंग मार्केट्स में पैसा आने की उम्मीद बढ़ती है। रेट ज़्यादा हो तो अक्सर उल्टा।",
+   "cap": "Rate kam ho toh aksar emerging markets mein paisa aane ki umeed badhti hai. Rate zyada — aksar ulta.",
+   "card": {
+    "type": "text",
+    "text": "Rate kam: aksar EM mein paisa aane ki umeed",
+    "sub": "Rate zyada: aksar ulta"
+   }
+  },
+  {
+   "vo": "पर ये हर बार एक जैसा नहीं होता। इसलिए हम ख़बर बताते हैं, प्रेडिक्शन नहीं।",
+   "cap": "Par ye har baar same nahi hota. Isliye hum khabar batate hain, prediction nahi.",
+   "card": {
+    "type": "lesson",
+    "text": "Har baar same nahi hota"
+   }
+  },
+  {
+   "vo": "चेन समझ आई? कमेंट में लिखो — समझा।",
+   "cap": "Chain samajh aayi? Comment mein likho — 'samjha'.",
+   "card": {
+    "type": "text",
+    "text": "Samajh aaya?",
+    "sub": "'Samjha' comment karo"
+   }
+  }
+ ],
+ "id": "2026-12-10-fed",
+ "voice": "hm_omega",
+ "speed": 1.05
+}

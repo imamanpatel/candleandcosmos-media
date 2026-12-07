@@ -1,0 +1,49 @@
+{
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "POV",
+   "dur": 2.2,
+   "card": {
+    "type": "title",
+    "lines": [
+     "SUNDAY HAI,",
+     "MARKET BAND...",
+     "APP KHULA HAI"
+    ]
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "Family lunch... trader phone pe chart dekh raha hai"
+   }
+  },
+  {
+   "dur": 2.4,
+   "card": {
+    "type": "text",
+    "text": "'Monday ko gap up aayega na?'",
+    "sub": "(khud se baat)"
+   }
+  },
+  {
+   "dur": 2.4,
+   "card": {
+    "type": "text",
+    "text": "Mummy: 'Beta, khana thanda ho raha hai'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "Trader: 'Bas ek trendline aur...'"
+   }
+  }
+ ],
+ "id": "2026-12-13-sunday",
+ "voice": "hm_omega",
+ "speed": 1.05
+}
