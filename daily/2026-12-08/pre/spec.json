@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BEFORE THE BELL",
+   "title": "Tue, 8 Dec",
+   "sub": "Global cues + today's news",
+   "chip": {
+    "label": "MOOD: MIXED CUES",
+    "tone": "flat"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Global cues",
+   "rows": [
+    {
+     "label": "GIFT Nifty",
+     "value": "~26,020",
+     "change": "+0.4%",
+     "tone": "up"
+    },
+    {
+     "label": "Nifty 50 (Mon close)",
+     "value": "25,921",
+     "change": "+0.87%",
+     "tone": "up"
+    },
+    {
+     "label": "Dow Jones",
+     "value": "50,421",
+     "change": "-0.67%",
+     "tone": "down"
+    },
+    {
+     "label": "Nasdaq",
+     "value": "23,826",
+     "change": "-1.49%",
+     "tone": "down"
+    },
+    {
+     "label": "Nikkei 225 (open)",
+     "value": "",
+     "change": "-1.4%",
+     "tone": "down"
+    },
+    {
+     "label": "Brent crude",
+     "value": "$89.89",
+     "change": "-1.9%",
+     "tone": "down"
+    },
+    {
+     "label": "USD/INR (Mon close)",
+     "value": "92.72",
+     "change": "",
+     "tone": "flat"
+    }
+   ],
+   "note": "GIFT Nifty vs Nifty's Monday close, ~7:35 AM IST. US + Brent: Monday close. Nikkei: Tuesday open."
+  },
+  {
+   "type": "bullets",
+   "heading": "Today's news",
+   "items": [
+    "Wall Street fell on Monday: Nasdaq -1.49%, Dow -0.67%. Tesla fell over 10% and chip stocks slid",
+    "Nifty rose 0.87% on Monday to 25,921, led by IT stocks",
+    "RBI raised the repo rate by 50 bps to 6% on Friday"
+   ],
+   "note": "Sources listed in caption"
+  },
+  {
+   "type": "bullets",
+   "heading": "On the calendar today",
+   "items": [
+    "Nifty weekly F&O expiry (Tuesday)",
+    "Expiring contracts settle on the 3:00-3:30 PM VWAP under the new closing auction rules",
+    "US Fed's two-day meeting ends; decision due Wed, 9 Dec (US time)"
+   ],
+   "note": "Facts only, not a forecast"
+  }
+ ]
+}
