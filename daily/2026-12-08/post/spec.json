@@ -1,19 +1,74 @@
-{"slides":[
- {"type":"cover","kicker":"AFTER THE BELL","title":"Tue, 8 Dec","sub":"What the market did today — and why","chip":{"label":"NIFTY +0.05%","tone":"up"}},
- {"type":"table","heading":"Index closing","rows":[
-  {"label":"Nifty 50","value":"25,935.35","change":"+0.05%","tone":"up"},
-  {"label":"Sensex","value":"84,406.94","change":"-0.08%","tone":"down"},
-  {"label":"Bank Nifty","value":"64,155.65","change":"-0.17%","tone":"down"},
-  {"label":"Nifty Midcap 100","value":"62,907.85","change":"+0.82%","tone":"up"}],
-  "note":"Closing levels, 8 Dec 2026 · NSE / BSE"},
- {"type":"flows","heading":"FII / DII (cash, provisional)","unit":"₹ crore","rows":[
-  {"label":"FII / FPI","value":"PENDING","tone":"flat"},
-  {"label":"DII","value":"PENDING","tone":"flat"}],
-  "note":"Provisional data, NSE"},
- {"type":"bullets","heading":"Why the market moved","items":[
-  "Caution ahead of the US Fed policy decision due Wednesday",
-  "Bank stocks dragged, led by private lenders",
-  "Lower crude helped early, but gains faded in late trade",
-  "Top sectors: Realty, Consumer Durables · Weakest: Media"],
-  "note":"Sources listed in caption"}
-]}
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AFTER THE BELL",
+   "title": "Tue, 8 Dec",
+   "sub": "What the market did today — and why",
+   "chip": {
+    "label": "NIFTY +0.05%",
+    "tone": "up"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Index closing",
+   "rows": [
+    {
+     "label": "Nifty 50",
+     "value": "25,935.35",
+     "change": "+0.05%",
+     "tone": "up"
+    },
+    {
+     "label": "Sensex",
+     "value": "84,406.94",
+     "change": "-0.08%",
+     "tone": "down"
+    },
+    {
+     "label": "Bank Nifty",
+     "value": "64,155.65",
+     "change": "-0.17%",
+     "tone": "down"
+    },
+    {
+     "label": "Nifty Midcap 100",
+     "value": "62,907.85",
+     "change": "+0.82%",
+     "tone": "up"
+    }
+   ],
+   "note": "Closing levels, 8 Dec 2026 · NSE / BSE"
+  },
+  {
+   "type": "flows",
+   "heading": "FII / DII (cash, provisional)",
+   "unit": "₹ crore",
+   "rows": [
+    {
+     "label": "FII / FPI",
+     "value": "-10,230.39",
+     "tone": "down"
+    },
+    {
+     "label": "DII",
+     "value": "+14,879.40",
+     "tone": "up"
+    }
+   ],
+   "note": "Provisional data, NSE"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why the market moved",
+   "items": [
+    "Caution ahead of the US Fed policy decision due Wednesday",
+    "Bank stocks dragged, led by private lenders",
+    "Lower crude helped early, but gains faded in late trade",
+    "Top sectors: Realty, Consumer Durables · Weakest: Media"
+   ],
+   "note": "Sources listed in caption"
+  }
+ ]
+}
