@@ -61,3 +61,17 @@ Sources: <short list>
 #stockmarketindia #nifty50 #sensex #giftnifty #marketupdate #fiidii #sharemarketindia #candleandcosmos
 ```
 (Pre: swap `#fiidii` for `#premarket`. Post: swap `#giftnifty` for `#marketclosing`.)
+
+## Weekly content (planned posts + reels) — approve-only flow
+
+Aman only replies **"approve"**. Everything else is automated.
+
+- `content/plan.json` is the content calendar (one entry per day: `post` = English carousel, `reel` = Hinglish reel script). When it runs out (after 6 Jan 2027), extend it with new days that follow the same weekly rhythm and rules, without repeating topics.
+- Carousels: `python3 tools/post.py content/plan.json YYYY-MM-DD weekN/` (week-1 visual style). Slide text English.
+- Reels: write `reels/YYYY-MM-DD-slug.json` (see `tools/reel.py` docstring and existing specs), then `KOKORO_DIR=... python3 tools/reel.py reels/<id>.json --out reels/weekN`. Voice: `hm_psi`, speed 0.95 (extra-soft young male; Aman approved). `vo` in Devanagari Hindi, `cap` in Roman Hinglish. Memes: no `vo`, text beats with `dur`. Voiced reels get `isAiGenerated: true` in Buffer.
+- Weekly recap (Saturday post + reel): real Nifty/Sensex/sector/news numbers for the week, two-source rule, no [FILL] left.
+- Every planned item goes to Buffer as a **draft** with media, caption and its planned `dueAt` (posts 12:30, reels 19:30 IST).
+- Approval = Buffer tag **`cc-approved`** (id `6b17990b94f7f1d40f72ccad`). The weekly build asks Aman; when he replies "approve" in that run, tag every draft of that batch. If he names items to drop/change, fix those first.
+- Nightly top-up schedules only `cc-approved` drafts, in dueAt order, keeping at most **8** scheduled posts on the channel (2 slots stay free for the daily 8:30 AM / 6 PM posts).
+- Never schedule the draft "Candle & Cosmos is back" reel (8 Dec) — Aman rejected it.
+- Push media with `git -c push.negotiate=true push`; if a raw URL 404s right after pushing (CDN cache), use the commit-SHA raw URL instead of `main`.
