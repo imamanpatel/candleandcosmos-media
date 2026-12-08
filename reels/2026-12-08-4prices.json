@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-08-4prices",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "open",
+  "close",
+  "high",
+  "low",
+  "green",
+  "red"
+ ],
+ "scenes": [
+  {
+   "chip": "CANDLE LESSON",
+   "vo": "चार्ट की हर कैंडल चार प्राइस बताती है। दो मिनट में समझो।",
+   "cap": "Chart ki har candle 4 price batati hai. 2 minute mein samjho.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "1 CANDLE",
+     "=",
+     "4 PRICE"
+    ]
+   }
+  },
+  {
+   "vo": "ओपन — जिस प्राइस पर टाइम पीरियड शुरू हुआ। और क्लोज़ — जिस प्राइस पर ख़त्म हुआ।",
+   "cap": "Open — jis price pe period shuru hua. Close — jis price pe khatam hua.",
+   "card": {
+    "type": "list",
+    "title": "Body",
+    "items": [
+     "Open: shuru ka price",
+     "Close: aakhri price"
+    ]
+   }
+  },
+  {
+   "vo": "ऊपर की विक बताती है हाई, यानी सबसे ऊँचा प्राइस। नीचे की विक बताती है लो, यानी सबसे नीचा।",
+   "cap": "Upar ki wick = High, sabse ooncha price. Neeche ki wick = Low, sabse neecha.",
+   "card": {
+    "type": "pair",
+    "left": {
+     "kind": "green",
+     "label": "GREEN"
+    },
+    "right": {
+     "kind": "red",
+     "label": "RED"
+    }
+   }
+  },
+  {
+   "vo": "क्लोज़ अगर ओपन से ऊपर, तो कैंडल ग्रीन। क्लोज़ अगर ओपन से नीचे, तो कैंडल रेड।",
+   "cap": "Close open se upar — candle green. Close open se neeche — candle red.",
+   "card": {
+    "type": "text",
+    "text": "Close > Open = Green",
+    "sub": "Close < Open = Red"
+   }
+  },
+  {
+   "vo": "बस, अब कोई भी चार्ट पढ़ना आसान। सेव करो और फ़ॉलो करो, रोज़ एक नया लेसन।",
+   "cap": "Bas, ab koi bhi chart padhna aasan. Save karo aur follow karo — roz ek naya lesson.",
+   "card": {
+    "type": "lesson",
+    "text": "Ab koi bhi chart padhna aasan"
+   }
+  }
+ ]
+}
