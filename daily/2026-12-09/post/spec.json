@@ -1,23 +1,74 @@
 {
  "slides": [
-  {"type": "cover", "kicker": "AFTER THE BELL", "title": "Wed, 9 Dec",
+  {
+   "type": "cover",
+   "kicker": "AFTER THE BELL",
+   "title": "Wed, 9 Dec",
    "sub": "What the market did today — and why",
-   "chip": {"label": "NIFTY +0.11%", "tone": "up"}},
-  {"type": "table", "heading": "Index closing", "rows": [
-    {"label": "Nifty 50", "value": "25,963.35", "change": "+0.11%", "tone": "up"},
-    {"label": "Sensex", "value": "84,512.45", "change": "+0.13%", "tone": "up"},
-    {"label": "Bank Nifty", "value": "64,295.95", "change": "+0.22%", "tone": "up"},
-    {"label": "Nifty Midcap 100", "value": "62,833.10", "change": "-0.13%", "tone": "down"}
-   ], "note": "Closing levels, 9 Dec 2026 · NSE / BSE"},
-  {"type": "flows", "heading": "FII / DII (cash, provisional)", "unit": "₹ crore", "rows": [
-    {"label": "FII / FPI", "value": "PENDING", "tone": "flat"},
-    {"label": "DII", "value": "PENDING", "tone": "flat"}
-   ], "note": "Provisional data, NSE"},
-  {"type": "bullets", "heading": "Why the market moved", "items": [
+   "chip": {
+    "label": "NIFTY +0.11%",
+    "tone": "up"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Index closing",
+   "rows": [
+    {
+     "label": "Nifty 50",
+     "value": "25,963.35",
+     "change": "+0.11%",
+     "tone": "up"
+    },
+    {
+     "label": "Sensex",
+     "value": "84,512.45",
+     "change": "+0.13%",
+     "tone": "up"
+    },
+    {
+     "label": "Bank Nifty",
+     "value": "64,295.95",
+     "change": "+0.22%",
+     "tone": "up"
+    },
+    {
+     "label": "Nifty Midcap 100",
+     "value": "62,833.10",
+     "change": "-0.13%",
+     "tone": "down"
+    }
+   ],
+   "note": "Closing levels, 9 Dec 2026 · NSE / BSE"
+  },
+  {
+   "type": "flows",
+   "heading": "FII / DII (cash, provisional)",
+   "unit": "₹ crore",
+   "rows": [
+    {
+     "label": "FII / FPI",
+     "value": "+3,412.23",
+     "tone": "up"
+    },
+    {
+     "label": "DII",
+     "value": "-654.44",
+     "tone": "down"
+    }
+   ],
+   "note": "Provisional data, NSE (NSE + BSE + MSEI), 9 Dec"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why the market moved",
+   "items": [
     "Caution ahead of the US Fed rate decision, due early Thursday IST",
     "Gains in IT and PSU bank stocks supported the indices",
     "FMCG, realty and consumer durables fell; weak Asian markets",
     "Top sector: IT +1.41% · Weakest: Consumer Durables -1.67%"
-   ], "note": "Sources listed in caption"}
+   ],
+   "note": "Sources listed in caption"
+  }
  ]
 }
