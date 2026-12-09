@@ -1,0 +1,26 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Wed, 9 Dec", "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: MIXED CUES", "tone": "flat"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~26,088", "change": "+0.6%", "tone": "up"},
+    {"label": "Nifty 50 (Tue close)", "value": "25,935", "change": "+0.05%", "tone": "up"},
+    {"label": "Dow Jones", "value": "50,739", "change": "+0.63%", "tone": "up"},
+    {"label": "Nasdaq", "value": "24,026", "change": "+0.84%", "tone": "up"},
+    {"label": "Nikkei 225 (early)", "value": "", "change": "-1%", "tone": "down"},
+    {"label": "Brent (Tue settle)", "value": "~$91", "change": "", "tone": "flat"},
+    {"label": "USD/INR (Tue close)", "value": "92.54", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~6:50 AM IST vs Nifty's Tuesday close. US: Tuesday close. Nikkei: Wednesday morning."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "Wall Street rose on Tuesday: Dow +0.63%, Nasdaq +0.84%, led by software stocks",
+    "FIIs sold ₹10,230 cr and DIIs bought ₹14,879 cr in cash on Tuesday (provisional)",
+    "Nifty ended Tuesday +0.05% at 25,935; Sensex -0.08% at 84,407"
+   ], "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "No F&O expiry today: Nifty weekly expiry is on Tuesdays",
+    "US Fed rate decision due ~12:30 AM IST Thursday (10 Dec)",
+    "Markets widely expect a 25 bps Fed hike"
+   ], "note": "Facts only, not a forecast"}
+ ]
+}
