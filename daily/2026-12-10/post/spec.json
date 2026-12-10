@@ -1,0 +1,74 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AFTER THE BELL",
+   "title": "Thu, 10 Dec",
+   "sub": "What the market did today — and why",
+   "chip": {
+    "label": "NIFTY -0.94%",
+    "tone": "down"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Index closing",
+   "rows": [
+    {
+     "label": "Nifty 50",
+     "value": "25,719.45",
+     "change": "-0.94%",
+     "tone": "down"
+    },
+    {
+     "label": "Sensex",
+     "value": "83,839.77",
+     "change": "-0.80%",
+     "tone": "down"
+    },
+    {
+     "label": "Bank Nifty",
+     "value": "63,869.55",
+     "change": "-0.66%",
+     "tone": "down"
+    },
+    {
+     "label": "Nifty Midcap 100",
+     "value": "62,282.25",
+     "change": "-0.88%",
+     "tone": "down"
+    }
+   ],
+   "note": "Closing levels, 10 Dec 2026 · NSE / BSE"
+  },
+  {
+   "type": "flows",
+   "heading": "FII / DII (cash, provisional)",
+   "unit": "₹ crore",
+   "rows": [
+    {
+     "label": "FII / FPI",
+     "value": "+4,986",
+     "tone": "up"
+    },
+    {
+     "label": "DII",
+     "value": "+3,944",
+     "tone": "up"
+    }
+   ],
+   "note": "Provisional data, NSE, 10 Dec"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why the market moved",
+   "items": [
+    "US Fed raised rates by 0.25% and signalled 2 more hikes in 2027",
+    "IT stocks fell after a strong run; Reliance dropped about 3.5%",
+    "Metal and financial stocks also dragged the indices",
+    "All sectors fell. Top: Auto -0.08% · Weakest: Media -1.91%"
+   ],
+   "note": "Sources listed in caption"
+  }
+ ]
+}
