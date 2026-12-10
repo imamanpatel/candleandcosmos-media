@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-10-fedhike",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["fed", "hike", "gold", "bitcoin", "india", "prediction"],
+ "scenes": [
+  {
+   "chip": "FED UPDATE",
+   "vo": "रात साढ़े बारह बजे अमेरिका के फ़ेड ने ब्याज दर फिर बढ़ा दी। क्या हुआ, आसान भाषा में समझो।",
+   "cap": "Raat 12:30 baje US Fed ne interest rate phir badha di. Kya hua, aasan bhasha mein samjho.",
+   "card": {"type": "title", "lines": ["FED NE", "RATE", "BADHAYA"]}
+  },
+  {
+   "vo": "रेट पच्चीस बेसिस पॉइंट बढ़कर चार से सवा चार प्रतिशत हो गया। वोट बारह शून्य, यानी सब सहमत।",
+   "cap": "Rate 0.25% badhkar 4 se 4.25% ho gaya. Vote 12-0, yaani sab sehmat.",
+   "card": {"type": "stat", "value": "4.00–4.25%", "label": "+0.25% · vote 12-0"}
+  },
+  {
+   "vo": "वजह? अमेरिका में महंगाई अभी भी ज़्यादा है। और फ़ेड ने दो हज़ार सत्ताईस में कम से कम दो और हाइक्स का इशारा दिया।",
+   "cap": "Wajah? US mein mehngai abhi bhi zyada hai. Aur Fed ne 2027 mein kam se kam 2 aur hikes ka ishara diya.",
+   "card": {"type": "text", "text": "Wajah: mehngai abhi bhi zyada", "sub": "2027 mein 2+ aur hikes ka signal"}
+  },
+  {
+   "vo": "मार्केट्स? अमेरिकी शेयर पहले गिरे, फिर फ़्लैट बंद हुए। गोल्ड करीब दो प्रतिशत चढ़ा, और बिटकॉइन पचास हज़ार डॉलर के ऊपर लौटा।",
+   "cap": "Markets? US shares pehle girey, phir flat band huye. Gold kareeb 2% chadha, Bitcoin $50K ke upar lauta.",
+   "card": {"type": "list", "title": "Raat ka reaction", "items": ["US stocks: gire, phir flat", "Gold: +2%", "Bitcoin: $50K ke upar", "Dollar, oil: lagbhag flat"]}
+  },
+  {
+   "vo": "इंडिया का मार्केट सुबह सवा नौ बजे खुलेगा। चेन याद रखो: यूएस रेट्स, डॉलर, एफ़ आई आई का पैसा, और रुपया।",
+   "cap": "India ka market subah 9:15 baje khulega. Chain yaad rakho: US rates, dollar, FII flows, rupee.",
+   "card": {"type": "list", "title": "India ke liye chain", "items": ["US rates", "Dollar", "FII flows", "Rupee + market mood"]}
+  },
+  {
+   "vo": "हम ख़बर बताते हैं, प्रेडिक्शन नहीं। पूरी डिटेल हमारे कैरोसेल में है। फ़ॉलो करो।",
+   "cap": "Hum khabar batate hain, prediction nahi. Poori detail carousel mein. Follow karo.",
+   "card": {"type": "lesson", "text": "Khabar, prediction nahi"}
+  }
+ ]
+}

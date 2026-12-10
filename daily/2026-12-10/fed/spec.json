@@ -1,0 +1,77 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "FED DECISION · 12:30 AM IST",
+   "title": "The Fed hiked again",
+   "sub": "What happened overnight, and how every market reacted",
+   "chip": {"label": "+0.25% → 4.00–4.25%", "tone": "flat"}
+  },
+  {
+   "type": "table",
+   "heading": "The decision",
+   "rows": [
+    {"label": "New rate range", "value": "4.00–4.25%", "change": "+0.25%", "tone": "flat"},
+    {"label": "Vote", "value": "12–0", "change": "All agreed", "tone": "flat"},
+    {"label": "Hikes in 2026", "value": "2nd", "change": "", "tone": "flat"},
+    {"label": "End-2027 rate (median)", "value": "4.6%", "change": "", "tone": "flat"}
+   ],
+   "note": "US Federal Reserve statement & projections, 9 Dec (US time) = 12:30 AM, 10 Dec IST"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why the Fed hiked",
+   "items": [
+    "US inflation is still above the Fed's 2% goal",
+    "The US economy is still growing at a strong pace",
+    "Jobs market steady: unemployment little changed",
+    "Officials now pencil in at least 2 more hikes in 2027"
+   ],
+   "note": "FOMC statement + Chair Warsh's press conference"
+  },
+  {
+   "type": "table",
+   "heading": "US stocks: fell, then recovered",
+   "rows": [
+    {"label": "S&P 500", "value": "7,258", "change": "Flat", "tone": "flat"},
+    {"label": "Dow Jones", "value": "50,735", "change": "Flat", "tone": "flat"},
+    {"label": "Nasdaq", "value": "24,063", "change": "+0.2%", "tone": "up"}
+   ],
+   "note": "Close, 9 Dec. After the press conference the S&P 500 fell as much as 1.4% and the Nasdaq 1.5%, then both recovered. Investing.com, Yahoo Finance, Reuters"
+  },
+  {
+   "type": "table",
+   "heading": "Other markets overnight",
+   "rows": [
+    {"label": "US 10-yr yield", "value": "Below 5%", "change": "Down", "tone": "down"},
+    {"label": "Gold", "value": "Higher", "change": "+2%", "tone": "up"},
+    {"label": "Bitcoin", "value": "Above $50K", "change": "+5%+", "tone": "up"},
+    {"label": "US dollar", "value": "Little changed", "change": "", "tone": "flat"},
+    {"label": "Crude oil", "value": "Slightly lower", "change": "", "tone": "flat"}
+   ],
+   "note": "US close, 9 Dec · Reuters, Yahoo Finance, Investing.com, Babypips"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why India watches the Fed",
+   "items": [
+    "Higher US rates make US bonds more attractive to global investors",
+    "That can change FII flows into Indian stocks and the rupee",
+    "The reaction is not the same every time, as last night's swing showed",
+    "Indian markets open at 9:15 AM; GIFT Nifty and Asia cues in our 8:30 AM post"
+   ],
+   "note": "How the link works, not a prediction"
+  },
+  {
+   "type": "bullets",
+   "heading": "In 30 seconds",
+   "items": [
+    "Fed raised rates by 0.25% to 4.00–4.25%",
+    "It signalled about 2 more hikes in 2027",
+    "US stocks swung, then closed flat",
+    "Gold and bitcoin rose; yields slipped"
+   ],
+   "note": "Sources listed in caption"
+  }
+ ]
+}
