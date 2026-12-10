@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BEFORE THE BELL",
+   "title": "Thu, 10 Dec",
+   "sub": "Global cues + today's news",
+   "chip": {
+    "label": "MOOD: MIXED CUES",
+    "tone": "flat"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Global cues",
+   "rows": [
+    {
+     "label": "GIFT Nifty",
+     "value": "~25,905",
+     "change": "-0.2%",
+     "tone": "down"
+    },
+    {
+     "label": "Nifty 50 (Wed close)",
+     "value": "25,963",
+     "change": "+0.11%",
+     "tone": "up"
+    },
+    {
+     "label": "Dow Jones",
+     "value": "50,735",
+     "change": "-0.01%",
+     "tone": "flat"
+    },
+    {
+     "label": "Nasdaq",
+     "value": "24,063",
+     "change": "+0.16%",
+     "tone": "up"
+    },
+    {
+     "label": "Nikkei 225 (early)",
+     "value": "",
+     "change": "+1.8%",
+     "tone": "up"
+    },
+    {
+     "label": "Brent (Thu early)",
+     "value": "$89.8",
+     "change": "+0.1%",
+     "tone": "flat"
+    },
+    {
+     "label": "USD/INR (Wed close)",
+     "value": "92.53",
+     "change": "",
+     "tone": "flat"
+    }
+   ],
+   "note": "GIFT Nifty ~7:40 AM IST vs Nifty's Wednesday close. US: Wednesday close. Nikkei, Brent: Thursday morning."
+  },
+  {
+   "type": "bullets",
+   "heading": "Today's news",
+   "items": [
+    "US Fed raised rates by 0.25% to 4.00⁠–⁠4.25%; it signals 2 more hikes in 2027",
+    "US stocks swung after the Fed, then closed flat; chip stocks gained",
+    "FIIs bought ₹3,412 cr and DIIs sold ₹654 cr in cash on Wednesday (provisional)"
+   ],
+   "note": "Sources listed in caption"
+  },
+  {
+   "type": "bullets",
+   "heading": "On the calendar today",
+   "items": [
+    "First Indian session after the Fed hike: market opens at 9:15 AM",
+    "No F&O expiry today: Nifty weekly expiry is on Tuesdays",
+    "US November CPI inflation data due at 7:00 PM IST",
+    "US weekly jobless claims also due at 7:00 PM IST"
+   ],
+   "note": "Facts only, not a forecast"
+  }
+ ]
+}
