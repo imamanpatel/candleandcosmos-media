@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-16-hammer-star",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "hammer",
+  "shooting",
+  "star",
+  "confirmation",
+  "guarantee"
+ ],
+ "scenes": [
+  {
+   "chip": "CANDLE KI JODI",
+   "vo": "एक नीचे की तरफ़ हथौड़ा, एक ऊपर की तरफ़ तारा। और दोनों का मतलब उल्टा।",
+   "cap": "Ek neeche ki taraf hathoda, ek upar ki taraf taara. Aur dono ka matlab ulta.",
+   "card": {
+    "type": "pair",
+    "left": {
+     "kind": "hammer",
+     "label": "HAMMER"
+    },
+    "right": {
+     "kind": "star",
+     "label": "SHOOTING STAR"
+    }
+   }
+  },
+  {
+   "vo": "हैमर: छोटी बॉडी ऊपर, लंबी विक नीचे। डाउनट्रेंड के बाद दिखे, तो मतलब नीचे से ख़रीदार वापस आए।",
+   "cap": "Hammer: chhoti body upar, lambi wick neeche. Downtrend ke baad dikhe, toh matlab neeche se buyers wapas aaye.",
+   "card": {
+    "type": "candle",
+    "kind": "hammer",
+    "label": "HAMMER"
+   }
+  },
+  {
+   "vo": "शूटिंग स्टार: छोटी बॉडी नीचे, लंबी विक ऊपर। अपट्रेंड के बाद दिखे, तो मतलब ऊपर सेलर्स ने दाम गिराया।",
+   "cap": "Shooting Star: chhoti body neeche, lambi wick upar. Uptrend ke baad dikhe, toh matlab upar sellers ne daam giraya.",
+   "card": {
+    "type": "candle",
+    "kind": "star",
+    "label": "SHOOTING STAR"
+   }
+  },
+  {
+   "vo": "दोनों को कन्फ़र्मेशन चाहिए। अगली कैंडल देखो। पैटर्न एक हिंट है, गारंटी नहीं।",
+   "cap": "Dono ko confirmation chahiye. Agli candle dekho. Pattern ek hint hai, guarantee nahi.",
+   "card": {
+    "type": "text",
+    "text": "Confirmation = agli candle",
+    "sub": "Pattern hint hai, guarantee nahi"
+   }
+  },
+  {
+   "vo": "आपने कौनसा ज़्यादा देखा है? कमेंट में हथौड़ा या तारा लिखो।",
+   "cap": "Aapne kaunsa zyada dekha hai? Comment mein hammer ya star likho.",
+   "card": {
+    "type": "lesson",
+    "text": "Comment: Hammer ya Star?"
+   }
+  }
+ ]
+}

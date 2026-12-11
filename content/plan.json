@@ -156,35 +156,37 @@
   "reel": {
    "pillar": "Recap",
    "tags": "recap",
-   "title": "Hafte ka hisaab: is hafte market mein kya hua (60 sec)",
+   "title": "Hafte ka hisaab: 7–11 Dec",
    "hook_text": "5 din, 60 second. Hafte ka hisaab 📊",
    "hook_vo": "Pura hafta, ek minute mein.",
    "beats": [
-    "Nifty & Sensex weekly change: [FILL from NSE/BSE closing data]",
-    "Top sector gainer / loser: [FILL from NSE sectoral indices]",
-    "Hafte ki 2 badi khabrein: Fed decision + [FILL]",
-    "Agle hafte ke events (calendar only, no prediction): Nifty expiry Tue 15 Dec, RBI MPC minutes Fri 18 Dec"
+    "Nifty +0.87% (25,921.80), Sensex +0.96% (84,605.19) — hafte ka change, 4 Dec close ke mukable",
+    "Sectors: IT +3.9%, Auto +2.7%; 16 mein se 11 bade sectors green",
+    "Badi khabrein: US Fed ne rate 0.25% badhaya; Friday ko Brent crude ~4.5% gira (~$86)",
+    "Agle hafte: WPI Mon 14, Nifty expiry Tue 15, First Quarter Moon Thu 17, RBI MPC minutes Fri 18"
    ],
    "cta": "Har Saturday aata hai — follow karo taaki miss na ho.",
    "visuals": "Template: 4 text cards with green/red numbers, consistent brand colours.",
    "audio": "Same signature beat every week (brand recall)",
    "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "Hafte ka hisaab: is hafte market mein kya hua (60 sec)\nHar Saturday aata hai — follow karo taaki miss na ho.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "caption": "Hafte ka hisaab: 7–11 Dec 📊\nNifty +0.87%, Sensex +0.96% — aur agle hafte ka calendar.\nHar Saturday aata hai — follow karo taaki miss na ho.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-12-recap.json"
   },
   "post": {
    "pillar": "Recap",
    "tags": "recap",
    "format": "Carousel (5 slides)",
-   "title": "Weekly Recap: 8–12 Dec",
+   "title": "Weekly Recap: 7–11 Dec",
    "slides": [
-    "The week in numbers: 8–12 Dec 2026",
-    "Nifty 50: [FILL] | Sensex: [FILL]",
-    "Sectors: Top [FILL] / Bottom [FILL]",
-    "Big news: Fed decision — [FILL]",
-    "Next week: Expiry Tue 15 Dec • RBI minutes Fri 18 Dec • First Quarter Moon 17 Dec"
+    "The week in numbers: 7–11 Dec 2026",
+    "Nifty 50 +0.87% · Sensex +0.96% — Weekly closes: Nifty 25,921.80 · Sensex 84,605.19 (vs Fri 4 Dec)",
+    "Sectors — IT +3.9% and Auto +2.7% for the week. 11 of 16 major sectors ended higher",
+    "Big news: US Fed raised rates by 0.25% and signalled 2 more hikes in 2027. Brent crude fell about 4.5% to near $86 on Friday",
+    "Next week: WPI data Mon 14 • Nifty expiry Tue 15 • First Quarter Moon Thu 17 • RBI MPC minutes Fri 18"
    ],
-   "caption": "This week in 5 slides 📊\nNumbers from NSE/BSE closing data.\nHow was your week? 🟢/🔴\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "caption": "Weekly Recap | 7–11 Dec 📊\nNifty +0.87% and Sensex +0.96% for the week, as lower crude oil offset worries over US rate hikes.\nHow was your week? 🟢/🔴\n\nSources: NSE/BSE closing data via HDFC Sky, Upstox, DSIJ, Kotak Neo; Reuters via Business Recorder\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "sources": "4 Dec closes: HDFC Sky + Upstox. 11 Dec closes: HDFC Sky + DSIJ + Kotak Neo. Weekly % computed. IT +3.9%/Auto +2.7%/11 of 16: Business Recorder (Reuters) + HDFC Sky. Fed: HDFC Sky + own 10 Dec carousel. Brent -4.5% ~$86: Business Recorder + HDFC Sky. Dates: WPI (OEA calendar), expiry (Ventura, Dhan), moon (USNO), RBI minutes (RBI press release 4 Dec)."
   }
  },
  {
@@ -273,15 +275,17 @@
    "hook_text": "Expiry day option buyer: 9:15 AM vs 3:25 PM",
    "hook_vo": "",
    "beats": [
-    "9:15: 'Aaj toh 10x pakka' 😎 (confident walk)",
-    "12:30: 'Theta thoda kha raha hai, koi baat nahi' 😐",
-    "3:25: Premium ₹0.05… 'Next week pakka' 🫠"
+    "9:15 AM: 'Aaj toh 10x pakka' 😎",
+    "12:30 PM: 'Theta thoda kha raha hai, koi baat nahi' 😐",
+    "3:25 PM: Premium Rs 0.05… 'Next week pakka' 🫠",
+    "Lesson: expiry pe plan pehle, trade baad mein"
    ],
    "cta": "Expiry pe aapka mood kaunsa hota hai? 1, 2 ya 3? 😂",
    "visuals": "Split-screen time-stamped text over stock footage.",
    "audio": "Trending before/after audio",
    "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
-   "caption": "Expiry day: 9:15 vs 3:25\nExpiry pe aapka mood kaunsa hota hai? 1, 2 ya 3? 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "caption": "Expiry day: 9:15 vs 3:25\nExpiry pe aapka mood kaunsa hota hai? 1, 2 ya 3? 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-15-expiry.json"
   },
   "post": {
    "pillar": "Psychology",
@@ -309,13 +313,14 @@
     "Hammer: chhoti body upar, lambi neeche wick — downtrend ke baad dikhe toh buyers wapas aa rahe ho sakte hain.",
     "Shooting Star: chhoti body neeche, lambi upar wick — uptrend ke baad dikhe toh sellers active ho sakte hain.",
     "Dono ko confirmation chahiye — agli candle dekho.",
-    "Example: 3+ mahine purana chart."
+    "Yaad rakho: pattern ek hint hai, guarantee nahi."
    ],
    "cta": "Kaunsa zyada dekha hai aapne? Comment: 🔨 ya ⭐",
    "visuals": "Side-by-side animated candles, then old chart example.",
    "audio": "Lo-fi beat",
    "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
-   "caption": "Hammer vs Shooting Star — ulta-pulta jodi\nKaunsa zyada dekha hai aapne? Comment: 🔨 ya ⭐\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "caption": "Hammer vs Shooting Star — ulta-pulta jodi\nKaunsa zyada dekha hai aapne? Comment: 🔨 ya ⭐\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-16-hammer-star.json"
   },
   "post": {
    "pillar": "Psychology",
@@ -344,6 +349,7 @@
    "hook_text": "Ek trader jo planets aur charts dono padhta tha 🪐📈",
    "hook_vo": "100 saal pehle ek trader tha jo charts ke saath sitare bhi padhta tha. Naam — W.D. Gann.",
    "beats": [
+    "Aaj First Quarter Moon hai — cosmos wali kahani ka din 🌓",
     "W.D. Gann: early 1900s ke American trader, Gann angles aur time cycles ke liye famous.",
     "Kaha jaata hai unhone astrology aur time cycles ko bhi use kiya — isi ko log 'financial astrology' bolte hain.",
     "Sach: unke kai claims kabhi independently verify nahi hue. Time cycles ka idea interesting hai, guarantee nahi.",
@@ -353,7 +359,8 @@
    "visuals": "Vintage sepia photos style (generic, no real person photo), old newspaper texture, star map overlay.",
    "audio": "Mysterious cinematic ambient",
    "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos",
-   "caption": "W.D. Gann aur 'cosmic timing' ki kahani\nGann ke baare mein part 2 chahiye? 'Part 2' comment karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "caption": "W.D. Gann aur 'cosmic timing' ki kahani\nGann ke baare mein part 2 chahiye? 'Part 2' comment karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-17-gann.json"
   },
   "post": {
    "pillar": "Education",
@@ -378,16 +385,18 @@
    "hook_text": "RBI ne 'minutes' release kiye — ye minute nahi, meeting ki diary hai 📒",
    "hook_vo": "Aaj RBI ne MPC minutes release kiye. Ye time wale minute nahi — meeting ki diary hai.",
    "beats": [
-    "MPC = 6 log jo repo rate decide karte hain. Is baar meeting 2–4 Dec thi.",
-    "Minutes mein har member ka vote aur reasoning hoti hai.",
-    "Market isliye padhta hai: agla rate move kis taraf ho sakta hai, iska hint milta hai.",
+    "MPC = 6 members (3 RBI se, 3 bahar se) jo repo rate decide karte hain. Is baar meeting 2–4 Dec thi.",
+    "Faisla: repo 0.50% badhkar 6.00%; 5 members 0.50% ke saath, 1 member 0.25% ke saath.",
+    "Minutes mein har member ka vote aur uski reasoning hoti hai.",
+    "Market isliye padhta hai: members mehngai aur growth ko kaise dekh rahe hain, iska andaaza milta hai.",
     "Agli MPC meeting: 3–5 Feb 2027."
    ],
    "cta": "Aisa simple explanation aur chahiye? Follow + save.",
    "visuals": "Animated meeting table with 6 chairs, vote icons.",
    "audio": "Light corporate beat",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
-   "caption": "RBI MPC minutes kya hote hain? Market kyun padhta hai?\nAisa simple explanation aur chahiye? Follow + save.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "hashtags": "#rbi #rbipolicy #repoRate #stockmarketindia #nifty50 #financeforbeginners #hinglish #candleandcosmos",
+   "caption": "RBI MPC minutes kya hote hain? Market kyun padhta hai?\nAisa simple explanation aur chahiye? Follow + save.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-18-mpc-minutes.json"
   },
   "post": {
    "pillar": "Education",
@@ -396,14 +405,15 @@
    "title": "RBI in 5 words: Repo, SDF, CRR, Inflation target, Stance",
    "slides": [
     "Want to understand RBI news? Learn these 5 words",
-    "Repo rate — the rate at which banks borrow short-term from the RBI",
-    "SDF — the rate banks earn for parking extra money with the RBI",
-    "CRR — the share of deposits banks must keep with the RBI",
-    "Inflation target — 4% (with a ±2% band)",
-    "Stance — the RBI's direction: neutral, accommodative or tightening"
+    "Repo rate — the rate at which banks borrow short-term from the RBI. Now: 6.00%",
+    "SDF — the rate banks earn for parking extra money with the RBI. Now: 5.75%",
+    "CRR — the share of deposits banks must keep with the RBI, earning no interest",
+    "Inflation target — 4% CPI inflation, with a 2%–6% band (set till March 2031)",
+    "Stance — the RBI's policy direction. Now: \"calibrated tightening\" (Dec 2026)"
    ],
    "caption": "Confused by RBI headlines? 🏦\nSave these 5 terms — the news will make twice as much sense.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#rbi #rbipolicy #repoRate #stockmarketindia #nifty50 #financeforbeginners #learntrading #candleandcosmos",
+   "sources": "RBI MPC statement 4 Dec 2026 (repo 6.00%, SDF 5.75%, stance, minutes 18 Dec, next meeting 3–5 Feb 2027); HDFC Sky. Inflation target till Mar 2031: Business Today, Tribune, ThePrint."
   }
  },
  {

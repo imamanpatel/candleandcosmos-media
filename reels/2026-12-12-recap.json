@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-12-recap",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "nifty",
+  "sensex",
+  "it",
+  "auto",
+  "fed",
+  "crude",
+  "expiry",
+  "rbi",
+  "wpi",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "HAFTE KA HISAAB",
+   "vo": "पूरा हफ़्ता, एक मिनट में। सात से ग्यारह दिसंबर का हिसाब।",
+   "cap": "Pura hafta, ek minute mein. 7 se 11 December ka hisaab.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "HAFTE KA",
+     "HISAAB",
+     "7–11 DEC"
+    ]
+   }
+  },
+  {
+   "vo": "निफ़्टी इस हफ़्ते शून्य दशमलव आठ सात प्रतिशत चढ़ा, और पच्चीस हज़ार नौ सौ इक्कीस पर बंद हुआ।",
+   "cap": "Nifty is hafte 0.87% chadha, aur 25,921 par band hua.",
+   "card": {
+    "type": "stat",
+    "value": "+0.87%",
+    "tone": "up",
+    "label": "Nifty 50 · week close 25,921.80"
+   }
+  },
+  {
+   "vo": "सेंसेक्स शून्य दशमलव नौ छह प्रतिशत ऊपर, चौरासी हज़ार छह सौ पाँच पर।",
+   "cap": "Sensex 0.96% upar, 84,605 par.",
+   "card": {
+    "type": "stat",
+    "value": "+0.96%",
+    "tone": "up",
+    "label": "Sensex · week close 84,605.19"
+   }
+  },
+  {
+   "vo": "सेक्टर्स में आई टी करीब चार प्रतिशत और ऑटो पौने तीन प्रतिशत चढ़े। सोलह में से ग्यारह बड़े सेक्टर्स हरे में रहे।",
+   "cap": "Sectors mein IT +3.9% aur Auto +2.7%. 16 mein se 11 bade sectors green mein rahe.",
+   "card": {
+    "type": "list",
+    "title": "Sectors (week)",
+    "items": [
+     "IT: +3.9%",
+     "Auto: +2.7%",
+     "16 mein se 11 sectors green"
+    ]
+   }
+  },
+  {
+   "vo": "हफ़्ते की दो बड़ी ख़बरें। अमेरिका के फ़ेड ने ब्याज दर पच्चीस बेसिस पॉइंट बढ़ाई। और शुक्रवार को कच्चा तेल करीब साढ़े चार प्रतिशत गिरा।",
+   "cap": "Hafte ki 2 badi khabrein. US Fed ne rate 0.25% badhaya. Aur Friday ko crude oil kareeb 4.5% gira.",
+   "card": {
+    "type": "list",
+    "title": "2 badi khabrein",
+    "items": [
+     "US Fed: rate +0.25%",
+     "Brent crude: Friday ko ~4.5% gira, ~$86"
+    ]
+   }
+  },
+  {
+   "vo": "अगले हफ़्ते का कैलेंडर: सोमवार को डब्ल्यू पी आई डेटा, मंगलवार को निफ़्टी एक्सपायरी, गुरुवार को फ़र्स्ट क्वार्टर मून, और शुक्रवार को आर बी आई एम पी सी मिनट्स।",
+   "cap": "Agle hafte: Monday WPI data, Tuesday Nifty expiry, Thursday First Quarter Moon, Friday RBI MPC minutes.",
+   "card": {
+    "type": "list",
+    "title": "Agle hafte",
+    "items": [
+     "Mon 14: WPI data",
+     "Tue 15: Nifty expiry",
+     "Thu 17: First Quarter Moon",
+     "Fri 18: RBI MPC minutes"
+    ]
+   }
+  },
+  {
+   "vo": "ये हिसाब है, प्रेडिक्शन नहीं। हर शनिवार आता है, फ़ॉलो करो।",
+   "cap": "Ye hisaab hai, prediction nahi. Har Saturday aata hai, follow karo.",
+   "card": {
+    "type": "lesson",
+    "text": "Hisaab hai, prediction nahi"
+   }
+  }
+ ]
+}

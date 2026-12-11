@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-17-gann",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "gann",
+  "moon",
+  "cycles",
+  "verify",
+  "data"
+ ],
+ "scenes": [
+  {
+   "chip": "COSMOS STORY",
+   "vo": "सौ साल पहले एक ट्रेडर था जो चार्ट्स के साथ सितारे भी पढ़ता था। नाम, डब्ल्यू डी गैन।",
+   "cap": "100 saal pehle ek trader tha jo charts ke saath sitare bhi padhta tha. Naam: W.D. Gann.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "W.D. GANN",
+     "AUR COSMIC",
+     "TIMING"
+    ]
+   }
+  },
+  {
+   "vo": "गैन, उन्नीस सौ के शुरुआती दौर के अमेरिकी ट्रेडर थे। गैन एंगल्स और टाइम साइकल्स के लिए मशहूर।",
+   "cap": "Gann, early 1900s ke American trader the. Gann angles aur time cycles ke liye mashhoor.",
+   "card": {
+    "type": "text",
+    "text": "Gann angles + time cycles",
+    "sub": "American trader, early 1900s"
+   }
+  },
+  {
+   "vo": "कहा जाता है कि उन्होंने ज्योतिष और ग्रहों की चाल भी इस्तेमाल की। इसी को लोग फ़ाइनेंशियल एस्ट्रोलॉजी कहते हैं।",
+   "cap": "Kaha jaata hai unhone astrology aur grahon ki chaal bhi use ki. Isi ko log financial astrology kehte hain.",
+   "card": {
+    "type": "text",
+    "text": "'Financial astrology'",
+    "sub": "kaha jaata hai, Gann ne bhi try kiya"
+   }
+  },
+  {
+   "vo": "सच ये है कि उनके कई दावे कभी इंडिपेंडेंटली वेरिफ़ाई नहीं हुए। टाइम साइकल्स का आइडिया दिलचस्प है, गारंटी नहीं।",
+   "cap": "Sach ye hai ki unke kai daave kabhi independently verify nahi huye. Time cycles ka idea interesting hai, guarantee nahi.",
+   "card": {
+    "type": "list",
+    "title": "Sach kya hai",
+    "items": [
+     "Kai daave verify nahi huye",
+     "Idea interesting, guarantee nahi"
+    ]
+   }
+  },
+  {
+   "vo": "आज वैसे फ़र्स्ट क्वार्टर मून भी है। हमारा टेक: कहानी एंजॉय करो, फ़ैसला डेटा पर लो।",
+   "cap": "Aaj waise First Quarter Moon bhi hai. Hamara take: kahani enjoy karo, faisla data pe lo.",
+   "card": {
+    "type": "lesson",
+    "text": "Kahani enjoy karo, faisla data pe lo"
+   }
+  }
+ ]
+}

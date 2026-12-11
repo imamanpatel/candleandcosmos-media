@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-18-mpc-minutes",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "rbi",
+  "mpc",
+  "minutes",
+  "repo",
+  "vote",
+  "feb"
+ ],
+ "scenes": [
+  {
+   "chip": "RBI EXPLAINER",
+   "vo": "आर बी आई के एम पी सी मिनट्स आए हैं। ये घड़ी वाले मिनट नहीं, मीटिंग की डायरी है।",
+   "cap": "RBI ke MPC minutes aaye hain. Ye ghadi wale minute nahi, meeting ki diary hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "MPC",
+     "MINUTES",
+     "= DIARY"
+    ]
+   }
+  },
+  {
+   "vo": "एम पी सी में छह मेंबर होते हैं, तीन आर बी आई से और तीन बाहर से। ये रेपो रेट तय करते हैं। इस बार मीटिंग दो से चार दिसंबर थी।",
+   "cap": "MPC mein 6 members hote hain, 3 RBI se aur 3 bahar se. Ye repo rate tay karte hain. Is baar meeting 2 se 4 December thi.",
+   "card": {
+    "type": "stat",
+    "value": "6 MEMBERS",
+    "label": "3 RBI + 3 external"
+   }
+  },
+  {
+   "vo": "फ़ैसला: रेपो रेट आधा प्रतिशत बढ़कर छह प्रतिशत। पाँच मेंबर आधे प्रतिशत के साथ, एक मेंबर चौथाई प्रतिशत के साथ।",
+   "cap": "Faisla: repo rate 0.50% badhkar 6%. 5 members 0.50% ke saath, 1 member 0.25% ke saath.",
+   "card": {
+    "type": "stat",
+    "value": "6.00%",
+    "label": "Repo +0.50% · vote 5–1 on size"
+   }
+  },
+  {
+   "vo": "मिनट्स में हर मेंबर का वोट और उसकी वजह लिखी होती है। मार्केट इसलिए पढ़ता है, ताकि पता चले मेंबर्स महंगाई और ग्रोथ को कैसे देख रहे हैं।",
+   "cap": "Minutes mein har member ka vote aur uski wajah likhi hoti hai. Market isliye padhta hai, taaki pata chale members mehngai aur growth ko kaise dekh rahe hain.",
+   "card": {
+    "type": "list",
+    "title": "Minutes mein kya",
+    "items": [
+     "Har member ka vote",
+     "Har vote ki wajah",
+     "Mehngai + growth pe soch"
+    ]
+   }
+  },
+  {
+   "vo": "अगली एम पी सी मीटिंग, तीन से पाँच फ़रवरी दो हज़ार सत्ताईस। ऐसा आसान एक्सप्लेनेशन चाहिए? फ़ॉलो और सेव करो।",
+   "cap": "Agli MPC meeting: 3 se 5 February 2027. Aisa simple explanation chahiye? Follow aur save karo.",
+   "card": {
+    "type": "stat",
+    "value": "3–5 FEB",
+    "label": "Next MPC meeting (2027)"
+   }
+  }
+ ]
+}

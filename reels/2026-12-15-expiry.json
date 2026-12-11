@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-15-expiry",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "EXPIRY DAY",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "OPTION BUYER",
+     "9:15 VS",
+     "3:25"
+    ]
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "9:15 AM: 'Aaj toh 10x pakka'",
+    "sub": "(confident walk)"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "12:30 PM: 'Theta thoda kha raha hai, koi baat nahi'",
+    "sub": "(thoda nervous)"
+   }
+  },
+  {
+   "dur": 2.8,
+   "card": {
+    "type": "text",
+    "text": "3:25 PM: Premium Rs 0.05...",
+    "sub": "'Next week pakka'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "Aapka mood kaunsa? 1, 2 ya 3?"
+   }
+  }
+ ]
+}
