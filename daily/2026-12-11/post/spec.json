@@ -1,0 +1,74 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AFTER THE BELL",
+   "title": "Fri, 11 Dec",
+   "sub": "What the market did today — and why",
+   "chip": {
+    "label": "NIFTY +0.79%",
+    "tone": "up"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Index closing",
+   "rows": [
+    {
+     "label": "Nifty 50",
+     "value": "25,921.80",
+     "change": "+0.79%",
+     "tone": "up"
+    },
+    {
+     "label": "Sensex",
+     "value": "84,605.19",
+     "change": "+0.91%",
+     "tone": "up"
+    },
+    {
+     "label": "Bank Nifty",
+     "value": "64,552.90",
+     "change": "+1.07%",
+     "tone": "up"
+    },
+    {
+     "label": "Nifty Midcap 100",
+     "value": "62,360.75",
+     "change": "+0.13%",
+     "tone": "up"
+    }
+   ],
+   "note": "Closing levels, 11 Dec 2026 · NSE / BSE"
+  },
+  {
+   "type": "flows",
+   "heading": "FII / DII (cash, provisional)",
+   "unit": "₹ crore",
+   "rows": [
+    {
+     "label": "FII / FPI",
+     "value": "Awaited",
+     "tone": "flat"
+    },
+    {
+     "label": "DII",
+     "value": "Awaited",
+     "tone": "flat"
+    }
+   ],
+   "note": "Provisional data, NSE, 11 Dec · not yet published"
+  },
+  {
+   "type": "bullets",
+   "heading": "Why the market moved",
+   "items": [
+    "Indices recovered from early selling to close higher",
+    "Crude oil fell on hopes of easing in the Iran conflict",
+    "Auto, bank and financial stocks led the gains; IT and metal lagged",
+    "Top: Auto +1.64% · Weakest: IT -0.88%"
+   ],
+   "note": "Sources listed in caption"
+  }
+ ]
+}
