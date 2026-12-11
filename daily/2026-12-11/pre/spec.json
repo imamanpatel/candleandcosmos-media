@@ -1,0 +1,28 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Fri, 11 Dec", "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: WEAK CUES", "tone": "down"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~25,640", "change": "-0.3%", "tone": "down"},
+    {"label": "Nifty 50 (Thu close)", "value": "25,719", "change": "-0.94%", "tone": "down"},
+    {"label": "Dow Jones", "value": "49,149", "change": "-3.13%", "tone": "down"},
+    {"label": "Nasdaq", "value": "23,334", "change": "-3.03%", "tone": "down"},
+    {"label": "Nikkei 225 (early)", "value": "", "change": "-3%", "tone": "down"},
+    {"label": "Brent (Fri early)", "value": "$89", "change": "-1%", "tone": "down"},
+    {"label": "USD/INR (Thu close)", "value": "92.8", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~7:30 AM IST vs Nifty's Thursday close. US: Thursday close. Nikkei, Brent: Friday morning."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "Dow fell 1,587 points (-3.1%) on Thursday; all 11 S&P 500 sectors ended lower",
+    "Cited reasons: US inflation at 3.7%, Fed signals of more hikes, and AI data-centre funding worries",
+    "Asia opened lower on Friday: Nikkei and Kospi down about 3% in early trade"
+   ],
+   "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "Friday: last session of the week, market opens at 9:15 AM",
+    "Nifty ended a four-day winning run on Thursday (-0.94%)",
+    "No F&O expiry today: Nifty weekly expiry is on Tuesdays (next: 15 Dec)"
+   ],
+   "note": "Facts only, not a forecast"}
+ ]
+}
