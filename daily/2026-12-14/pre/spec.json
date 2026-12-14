@@ -1,0 +1,28 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Mon, 14 Dec", "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: POSITIVE CUES", "tone": "up"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~26,100", "change": "+0.6%", "tone": "up"},
+    {"label": "Nifty 50 (Fri close)", "value": "25,922", "change": "+0.79%", "tone": "up"},
+    {"label": "Dow Jones (Fri)", "value": "48,994", "change": "-0.31%", "tone": "down"},
+    {"label": "Nasdaq (Fri)", "value": "23,588", "change": "+1.09%", "tone": "up"},
+    {"label": "Nikkei 225 (early)", "value": "", "change": "+2%", "tone": "up"},
+    {"label": "Brent (Mon early)", "value": "~$85", "change": "+1%", "tone": "up"},
+    {"label": "USD/INR (Fri close)", "value": "92.5", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~7 AM IST vs Nifty's Friday close. US: Friday close. Nikkei, Brent: Monday morning."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "Asia opened higher on Monday: Nikkei and Kospi up about 2% in early trade",
+    "Brent crude is near $85, its lowest since August, after a ~6% fall on Friday",
+    "Last week the US Fed raised rates by 0.25% and projected two more hikes in 2027"
+   ],
+   "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "India's November retail (CPI) and wholesale (WPI) inflation data are due today",
+    "October CPI inflation was 6.09%",
+    "No F&O expiry today: Nifty weekly expiry is on Tuesday (15 Dec)"
+   ],
+   "note": "Facts only, not a forecast"}
+ ]
+}
