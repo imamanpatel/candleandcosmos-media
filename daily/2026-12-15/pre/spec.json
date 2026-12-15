@@ -1,0 +1,28 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Tue, 15 Dec", "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: MIXED CUES", "tone": "flat"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~26,060", "change": "+0.5%", "tone": "up"},
+    {"label": "Nifty 50 (Mon close)", "value": "25,932", "change": "+0.04%", "tone": "up"},
+    {"label": "Dow Jones (Mon)", "value": "48,500", "change": "-1.01%", "tone": "down"},
+    {"label": "Nasdaq (Mon)", "value": "23,309", "change": "-1.18%", "tone": "down"},
+    {"label": "Nikkei 225 (early)", "value": "", "change": "-0.9%", "tone": "down"},
+    {"label": "Brent (Tue early)", "value": "~$84.5", "change": "", "tone": "flat"},
+    {"label": "USD/INR (Mon close)", "value": "92.19", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~7 AM IST vs Nifty's Monday close. US: Monday close. Nikkei, Brent: Tuesday morning."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "India and the US announced an interim trade deal at the G20 in Florida; formal signing is still pending",
+    "November CPI inflation rose to 6.17% (Oct: 6.09%); WPI inflation eased to 11.92%",
+    "Wall Street fell ~1% on AI worries; Asian markets opened lower on Tuesday"
+   ],
+   "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "Nifty weekly F&O expiry today (monthly expiry: 29 Dec)",
+    "OYO (Oravel Stays) IPO: last day to subscribe",
+    "US November producer inflation (PPI) data, ~7 PM IST"
+   ],
+   "note": "Facts only, not a forecast"}
+ ]
+}
