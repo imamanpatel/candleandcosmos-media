@@ -1,0 +1,26 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "AFTER THE BELL", "title": "Wed, 16 Dec",
+   "sub": "What the market did today — and why",
+   "chip": {"label": "NIFTY -0.90%", "tone": "down"}},
+  {"type": "table", "heading": "Index closing", "rows": [
+    {"label": "Nifty 50", "value": "25,666.70", "change": "-0.90%", "tone": "down"},
+    {"label": "Sensex", "value": "83,537.32", "change": "-1.09%", "tone": "down"},
+    {"label": "Bank Nifty", "value": "63,250.95", "change": "-1.30%", "tone": "down"},
+    {"label": "Nifty Midcap 100", "value": "61,866.15", "change": "-0.78%", "tone": "down"}
+   ],
+   "note": "Closing levels, 16 Dec 2026 · NSE / BSE"},
+  {"type": "flows", "heading": "FII / DII (cash, provisional)", "unit": "₹ crore", "rows": [
+    {"label": "FII / FPI", "value": "+1,984", "tone": "up"},
+    {"label": "DII", "value": "-426", "tone": "down"}
+   ],
+   "note": "Provisional data, NSE, 16 Dec 2026"},
+  {"type": "bullets", "heading": "Why the market moved", "items": [
+    "Weak global cues: tech stocks sold off on AI worries and fears of US rate hikes",
+    "IT shares fell sharply, led by HCLTech, Infosys and TCS",
+    "PSU banks slid after Maharashtra's drought relief raised farm-loan worries",
+    "Top: FMCG +0.28% · Weakest: PSU Bank -3.75% (NSE sectors)"
+   ],
+   "note": "Sources listed in caption"}
+ ]
+}
