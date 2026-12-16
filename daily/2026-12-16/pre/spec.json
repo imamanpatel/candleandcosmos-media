@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BEFORE THE BELL",
+   "title": "Wed, 16 Dec",
+   "sub": "Global cues + today's news",
+   "chip": {
+    "label": "MOOD: WEAK CUES",
+    "tone": "down"
+   }
+  },
+  {
+   "type": "table",
+   "heading": "Global cues",
+   "rows": [
+    {
+     "label": "GIFT Nifty",
+     "value": "~25,860",
+     "change": "-0.2%",
+     "tone": "down"
+    },
+    {
+     "label": "Nifty 50 (Tue close)",
+     "value": "25,901",
+     "change": "-0.12%",
+     "tone": "down"
+    },
+    {
+     "label": "Dow Jones (Tue)",
+     "value": "47,714",
+     "change": "-1.6%",
+     "tone": "down"
+    },
+    {
+     "label": "Nasdaq (Tue)",
+     "value": "23,106",
+     "change": "-0.9%",
+     "tone": "down"
+    },
+    {
+     "label": "Nikkei 225 (open)",
+     "value": "57,487",
+     "change": "-1.2%",
+     "tone": "down"
+    },
+    {
+     "label": "Brent (Tue settle)",
+     "value": "$83.17",
+     "change": "-1.9%",
+     "tone": "flat"
+    },
+    {
+     "label": "USD/INR (Tue close)",
+     "value": "92.00",
+     "change": "",
+     "tone": "flat"
+    }
+   ],
+   "note": "GIFT Nifty ~7 AM IST vs Nifty's Tuesday close. Nikkei: Wednesday's opening level. US, Brent, rupee: Tuesday close."
+  },
+  {
+   "type": "bullets",
+   "heading": "Today's news",
+   "items": [
+    "PM Modi is visiting Brussels, where India and the EU are scheduled to sign their free trade agreement today",
+    "India's goods trade deficit widened to $49.63 billion in November, from $25.12 billion a year ago",
+    "The Dow fell 786 points on Tuesday, wiping out its 2026 gains, on AI profit and rate worries"
+   ],
+   "note": "Sources listed in caption"
+  },
+  {
+   "type": "bullets",
+   "heading": "On the calendar today",
+   "items": [
+    "India-EU free trade agreement signing, Brussels (scheduled)",
+    "HSBC India flash PMI for December, ~10:30 AM IST",
+    "Svatantra Microfin IPO opens (closes 18 Dec)",
+    "US November retail sales data, ~7 PM IST"
+   ],
+   "note": "Facts only, not a forecast"
+  }
+ ]
+}
