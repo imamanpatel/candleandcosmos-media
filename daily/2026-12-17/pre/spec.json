@@ -1,0 +1,30 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Thu, 17 Dec",
+   "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: MIXED CUES", "tone": "flat"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~25,670", "change": "Flat", "tone": "flat"},
+    {"label": "Nifty 50 (Wed close)", "value": "25,667", "change": "-0.90%", "tone": "down"},
+    {"label": "Dow Jones (Wed)", "value": "47,916", "change": "+0.43%", "tone": "up"},
+    {"label": "Nasdaq (Wed)", "value": "23,449", "change": "+1.48%", "tone": "up"},
+    {"label": "Nikkei 225 (open)", "value": "58,526", "change": "+0.85%", "tone": "up"},
+    {"label": "Brent (Wed settle)", "value": "$86.18", "change": "+3.6%", "tone": "flat"},
+    {"label": "USD/INR (Wed close)", "value": "92.11", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~7 AM IST vs Nifty's Wednesday close. Nikkei: Thursday's opening level. US, Brent, rupee: Wednesday close."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "India and the EU signed their free trade agreement in Brussels on Wednesday. It still needs European Parliament approval",
+    "Brent crude rose 3.6% on Wednesday after tanker attacks in the Gulf and a surprise fall in US crude inventories",
+    "US tech shares rebounded: chip stocks gained after Apple and Micron announced an $8.5 billion deal"
+   ],
+   "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "Sensex weekly F&O expiry (BSE)",
+    "Two IPO listings: Social Worth Technologies (Fibe) and Lalbaba Engineering",
+    "Bank of England rate decision, 5:30 PM IST",
+    "European Central Bank rate decision, 6:45 PM IST"
+   ],
+   "note": "Facts only, not a forecast"}
+ ]
+}
