@@ -1,0 +1,29 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "BEFORE THE BELL", "title": "Fri, 18 Dec",
+   "sub": "Global cues + today's news",
+   "chip": {"label": "MOOD: POSITIVE CUES", "tone": "up"}},
+  {"type": "table", "heading": "Global cues", "rows": [
+    {"label": "GIFT Nifty", "value": "~25,770", "change": "+0.4%", "tone": "up"},
+    {"label": "Nifty 50 (Thu close)", "value": "25,660", "change": "-0.03%", "tone": "down"},
+    {"label": "Dow Jones (Thu)", "value": "48,974", "change": "+2.21%", "tone": "up"},
+    {"label": "Nasdaq (Thu)", "value": "24,420", "change": "+4.14%", "tone": "up"},
+    {"label": "Nikkei 225 (Fri AM)", "value": "Higher", "change": "~+1%", "tone": "up"},
+    {"label": "Brent (Thu settle)", "value": "~$90", "change": "+4%", "tone": "flat"},
+    {"label": "USD/INR (Thu close)", "value": "~92.3", "change": "", "tone": "flat"}
+   ],
+   "note": "GIFT Nifty ~7:15 AM IST vs Nifty's Thursday close. Nikkei: Friday morning trade. US, Brent, rupee: Thursday close."},
+  {"type": "bullets", "heading": "Today's news", "items": [
+    "US tech shares rebounded sharply on Thursday, led by chipmakers such as Nvidia",
+    "Oil jumped about 4% after at least eight tankers were attacked in the Middle East within 24 hours",
+    "FIIs net bought Rs 1,473 crore of Indian shares on Thursday, a second day of buying (NSE provisional)"
+   ],
+   "note": "Sources listed in caption"},
+  {"type": "bullets", "heading": "On the calendar today", "items": [
+    "Bank of Japan rate decision as its two-day meeting ends (policy rate now 1.25%)",
+    "No Nifty F&O expiry today: weekly expiry is on Tuesdays",
+    "RBI weekly forex reserves data, this evening"
+   ],
+   "note": "Facts only, not a forecast"}
+ ]
+}
