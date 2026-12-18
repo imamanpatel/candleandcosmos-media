@@ -24,7 +24,7 @@ Spec:
   ],
   "caption": "Instagram caption" }
 """
-import argparse, json, math, os, subprocess
+import argparse, json, math, os, re, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -33,14 +33,43 @@ MODELS = os.environ.get("KOKORO_DIR", os.path.join(HERE, "models"))
 W, H, FPS, SR = 1080, 1920, 30, 24000
 LEAD = 0.05   # voice starts almost at once: the first second decides whether people keep watching
 GAP = 0.06    # between voiced scenes
-MAX_PAUSE = 0.09  # longest silence kept inside a voice clip (Kokoro pauses 0.3-0.5 s at commas/full stops)
+MAX_PAUSE = 0.04  # longest silence kept INSIDE a phrase (Kokoro holds word-final t/ʈ silent for 0.2-0.4 s)
+COMMA_PAUSE, STOP_PAUSE = 0.10, 0.16  # the only real pauses: after a comma / after a full stop
+# Hindi letter names that Kokoro reads one by one with full stress ("आर बी आई" -> "R. B. I."): join them into one word.
+# (के, ए, ओ, ई are left out because they are also ordinary Hindi words.)
+LETTERS = "बी|सी|डी|एफ़|एफ|जी|एच|आई|जे|एल|एम|एन|पी|क्यू|आर|एस|टी|यू|वी|डब्ल्यू|एक्स|वाई|ज़ेड"
+ACRO = re.compile(rf"(?<!\S)((?:{LETTERS})(?:\s+(?:{LETTERS}))+)(?!\S)")
 
-def tighten(a, sr, max_pause=MAX_PAUSE, pad=0.02):
+def hindi_phonemes(k, text):
+    """Kokoro/espeak Hindi phonemes with two fixes: ड़/ढ़ come out as 'r.'/'r.h' and Kokoro reads that '.' as a
+    full stop (a pause and a falling tone in the middle of बड़ा, चढ़ा, बढ़कर...), and spaced acronyms are joined."""
+    text = ACRO.sub(lambda m: re.sub(r"\s+", "", m.group(1)), text)
+    p = k.tokenizer.phonemize(text, "hi")
+    p = re.sub(r"r\.h", "ɽh", p); p = re.sub(r"r\.", "ɽ", p)
+    p = p.replace(".", "").strip()
+    # espeak gives every Hindi word full stress, so Kokoro reads word by word; keep one full stress per phrase
+    i = p.find("ˈ")
+    return p if i < 0 else p[:i + 1] + p[i + 1:].replace("ˈ", "ˌ")
+
+def say(k, text, voice, speed):
+    """Voice a Devanagari line phrase by phrase: no pauses inside a phrase, short ones only at , and । . ? !"""
+    parts = [x for x in re.split(r"([,،;:।.?!—]+)", text)]
+    out = []
+    for j in range(0, len(parts), 2):
+        phrase = parts[j].strip(); punct = parts[j + 1] if j + 1 < len(parts) else ""
+        if not phrase: continue
+        a, _ = k.create(hindi_phonemes(k, phrase), voice=voice, speed=speed, lang="hi", is_phonemes=True)
+        a = tighten(a / max(1e-6, np.abs(a).max()) * 0.85, SR, thr=0.02)
+        out.append(a)
+        out.append(np.zeros(int(SR * (COMMA_PAUSE if any(c in punct for c in ",،;:—") else STOP_PAUSE))))
+    return np.concatenate(out[:-1]) if out else np.zeros(1)
+
+def tighten(a, sr, max_pause=MAX_PAUSE, pad=0.02, thr=0.03):
     """Cut every silence longer than max_pause down to max_pause and trim both ends, so the voice never stalls."""
     w = int(sr * 0.01); n = len(a) // w
     if n == 0: return a
     e = np.sqrt((a[:n * w].reshape(n, w) ** 2).mean(1))
-    loud = e >= np.abs(a).max() * 0.03
+    loud = e >= np.abs(a).max() * thr
     if not loud.any(): return a
     first, last = np.argmax(loud), n - 1 - np.argmax(loud[::-1])
     keep = int(max_pause / 0.01); padw = max(1, int(pad / 0.01))
@@ -126,8 +155,7 @@ class Reel:
                 if k is None:
                     from kokoro_onnx import Kokoro
                     k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
-                a, sr = k.create(s["vo"], voice=self.s.get("voice", "hm_psi"), speed=self.s.get("speed", 0.95), lang="hi")
-                a = a / max(1e-6, np.abs(a).max()) * 0.85
+                a = say(k, s["vo"], self.s.get("voice", "hm_psi"), self.s.get("speed", 0.95)); sr = SR
                 import soundfile as sf
                 raw = os.path.join(self.wd, f"raw{i}.wav"); sf.write(raw, a, sr)
                 # soft, warm voice: gentle high-cut, mild compression, warmth at 200 Hz, less bite at 3.5 kHz
@@ -136,7 +164,7 @@ class Reel:
                                 "equalizer=f=180:t=q:w=1:g=2.5,equalizer=f=3000:t=q:w=1.2:g=-3,equalizer=f=5000:t=q:w=1:g=-3,volume=0.85",
                                 "-ar", str(SR), "-ac", "1", os.path.join(self.wd, f"vo{i}.wav")], check=True)
                 vo = os.path.join(self.wd, f"vo{i}.wav"); b, _ = sf.read(vo)
-                b = tighten(b, SR); sf.write(vo, b, SR)
+                b = tighten(b, SR, max_pause=STOP_PAUSE + 0.02); sf.write(vo, b, SR)  # only trims the ends now
                 self.lens.append(len(b) / SR)
             else:
                 self.lens.append(float(s.get("dur", 2.2)))

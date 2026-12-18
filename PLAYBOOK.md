@@ -79,7 +79,7 @@ Why: our first 10 days (8–17 Dec) — carousels reached only 5–10 accounts (
 Reels:
 - **15–30 s (35 s max), 3–5 scenes, one idea.** Each `vo` is 1–2 short sentences.
 - **Hook at second 0**, on screen and spoken at once: a curiosity gap, a surprising (true) number, a common mistake, or a POV. Never open with the brand name or a generic title ("Candlestick basics").
-- **No dead air.** `tools/reel.py` caps every pause in the voice at 0.09 s and runs voiced scenes back to back. Don't add scenes that only repeat the previous one.
+- **No dead air.** `tools/reel.py` voices each phrase separately, keeps silences inside a phrase to 0.04 s, pauses only at commas (0.10 s) and full stops (0.16 s), and runs voiced scenes back to back. It also fixes two Kokoro Hindi bugs: ड़/ढ़ used to break words mid-way, and spaced acronyms were read letter by letter. Still write acronyms joined in `vo` (आरबीआई, एफ़आईआई, एमपीसी) and prefer commas over many short sentences. Don't add scenes that only repeat the previous one.
 - **End with a send CTA** ("Ye reel us dost ko bhejo jo…") most weeks; rotate with a comment CTA. Sends > saves > comments > follows.
 - **No emoji in reel card text** (the font has none; they render as boxes). Emoji go in captions only.
 - **Timely beats evergreen:** when a big event lands (Fed/RBI decision, Budget, a big market fall), make a 20–30 s explainer reel the same day.
