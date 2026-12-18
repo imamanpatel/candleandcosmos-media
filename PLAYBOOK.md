@@ -2,7 +2,7 @@
 
 Two extra weekday **reels** for Instagram @candleandcosmos, on top of the planned 12:30 PM post and 7:30 PM reel. Since 18 Dec 2026 (Aman's decision) Before the Bell and After the Bell go out as **Hinglish reels, not carousels**: carousels reached only 5–10 accounts.
 
-**Language:** reels use Devanagari `vo` + Roman Hinglish `cap` (voice `hm_psi`, speed 0.95). Numbers and index names on cards stay in digits/English. Planned weekly carousels stay English.
+**Language:** reels use Devanagari `vo` + Roman Hinglish `cap`. **Voice: AI4Bharat Hindi male** (Aman's choice, 18 Dec 2026; `tools/reel.py` default `"engine": "ai4b"`), set up with `sh tools/setup_voice.sh`; Kokoro `hm_psi` is only the automatic fallback. Numbers and index names on cards stay in digits/English. Planned weekly carousels stay English.
 
 | Reel | Goes out | Task runs | Folder |
 |---|---|---|---|
@@ -35,10 +35,10 @@ Every number on a card, in the caption or in the voice must match in **two indep
 ## Reel format (both): 20–30 s, 4–5 scenes, no dead air
 
 Write `daily/YYYY-MM-DD/<pre|post>/reel.json` (spec format: `tools/reel.py` docstring) and render:
-`python3 tools/reel.py daily/DATE/pre/reel.json --out /tmp/stills --stills` → look at every still (Read) and fix anything cut off or overlapping → `python3 tools/reel.py daily/DATE/pre/reel.json --out daily/DATE/pre` → rename `<id>.mp4`/`<id>.jpg` to `reel.mp4`/`reel.jpg` (id = `DATE-pre` / `DATE-post`). Check length 20–30 s (ffprobe) and size under 3.8 MB; shorten `vo` lines if longer. Models: `tools/models` (see the weekly section for the download).
+`python3 tools/reel.py daily/DATE/pre/reel.json --out /tmp/stills --stills` → look at every still (Read) and fix anything cut off or overlapping → `python3 tools/reel.py daily/DATE/pre/reel.json --out daily/DATE/pre` → rename `<id>.mp4`/`<id>.jpg` to `reel.mp4`/`reel.jpg` (id = `DATE-pre` / `DATE-post`). Check length 20–30 s (ffprobe) and size under 3.8 MB; shorten `vo` lines if longer. Voice setup: `sh tools/setup_voice.sh` (installs Coqui TTS + PyTorch, downloads the AI4Bharat Hindi model and Kokoro into `tools/models`, git-ignored; ~3–5 min, start it in the background while you research). The render prints `voice: ai4b` — if it prints `voice: kokoro`, the setup failed: fix it and render again.
 Worked examples with real data: `tools/example-pre-reel.json`, `tools/example-post-reel.json` — copy their structure.
 
-- Each `vo` is 1–2 short sentences. Say numbers in Devanagari words, rounded to what the card shows ("शून्य दशमलव चार प्रतिशत"). Card values in digits.
+- Each `vo` is 1–2 short sentences. **No digits, %, ₹ or English letters in `vo`** (the AI4Bharat voice skips them): say numbers in Devanagari words, rounded to what the card shows ("शून्य दशमलव चार प्रतिशत"). Card values in digits.
 - Card text: no emoji. Table `label` max ~14 characters.
 - Scene 1 is the hook: the day's single most striking verified fact, on a `title` card (3 short lines, `colors` green for up / red for down), chip `BEFORE THE BELL · 18 DEC` or `AFTER THE BELL · 18 DEC`.
 
@@ -100,7 +100,7 @@ Aman only replies **"approve"**. Everything else is automated.
 
 - `content/plan.json` is the content calendar (one entry per day: `post` = English carousel, `reel` = Hinglish reel script). When it runs out (after 6 Jan 2027), extend it with new days that follow the same weekly rhythm and rules, without repeating topics.
 - Carousels: `python3 tools/post.py content/plan.json YYYY-MM-DD weekN/` (week-1 visual style). Slide text English.
-- Reels: write `reels/YYYY-MM-DD-slug.json` (see `tools/reel.py` docstring and existing specs), then `KOKORO_DIR=... python3 tools/reel.py reels/<id>.json --out reels/weekN`. Voice: `hm_psi`, speed 0.95 (extra-soft young male; Aman approved). `vo` in Devanagari Hindi, `cap` in Roman Hinglish. Memes: no `vo`, text beats with `dur`. Voiced reels get `isAiGenerated: true` in Buffer.
+- Reels: write `reels/YYYY-MM-DD-slug.json` (see `tools/reel.py` docstring and existing specs), then `python3 tools/reel.py reels/<id>.json --out reels/weekN` after `sh tools/setup_voice.sh`. Voice: AI4Bharat Hindi male (Aman's choice, 18 Dec 2026; replaced Kokoro `hm_psi`). `vo` in Devanagari Hindi with numbers as words, `cap` in Roman Hinglish. Memes: no `vo`, text beats with `dur`. Voiced reels get `isAiGenerated: true` in Buffer.
 - Weekly recap (Saturday post + reel): real Nifty/Sensex/sector/news numbers for the week, two-source rule, no [FILL] left.
 - Every planned item goes to Buffer as a **draft** with media, caption and its planned `dueAt` (posts 12:30, reels 19:30 IST).
 - Approval = Buffer tag **`cc-approved`** (id `6b17990b94f7f1d40f72ccad`). The weekly build asks Aman; when he replies "approve" in that run, tag every draft of that batch. If he names items to drop/change, fix those first.

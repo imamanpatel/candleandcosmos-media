@@ -3,7 +3,8 @@
 
 Usage: python3 tools/reel.py reels/<id>.json --out out_dir [--stills]
 
-Voice: Kokoro TTS Hindi male voice hm_psi at speed 0.95, made extra soft with an ffmpeg EQ/de-esser/compressor chain (Aman asked for a soft Indian young male voice). Each scene's `vo` MUST be Devanagari
+Voice (since 18 Dec 2026): AI4Bharat Indic-TTS Hindi male (spec "engine": "ai4b", the default; set up with sh tools/setup_voice.sh).
+Fallback / "engine": "kokoro": Kokoro TTS Hindi male voice hm_psi at speed 0.95, made extra soft with an ffmpeg EQ/de-esser/compressor chain (Aman asked for a soft Indian young male voice). Each scene's `vo` MUST be Devanagari
 (Hindi phonemizer); `cap` is the Roman-Hinglish on-screen caption shown word by word.
 Scenes without `vo` are silent text beats lasting `dur` seconds (memes).
 Setup: pip install --break-system-packages kokoro-onnx soundfile ; put kokoro-v1.0.onnx and
@@ -61,6 +62,46 @@ def say(k, text, voice, speed):
         a, _ = k.create(hindi_phonemes(k, phrase), voice=voice, speed=speed, lang="hi", is_phonemes=True)
         a = tighten(a / max(1e-6, np.abs(a).max()) * 0.85, SR, thr=0.02)
         out.append(a)
+        out.append(np.zeros(int(SR * (COMMA_PAUSE if any(c in punct for c in ",،;:—") else STOP_PAUSE))))
+    return np.concatenate(out[:-1]) if out else np.zeros(1)
+
+AI4B_DIR = os.environ.get("AI4B_DIR", os.path.join(MODELS, "ai4b", "hi"))
+_AI4B = None
+
+def ai4b_engine():
+    """AI4Bharat Indic-TTS Hindi FastPitch + HiFi-GAN (Coqui TTS). Aman chose its male voice on 18 Dec 2026.
+    Setup: sh tools/setup_voice.sh. Returns None if it is not installed (then Kokoro is used)."""
+    global _AI4B
+    if _AI4B is None:
+        try:
+            import warnings; warnings.filterwarnings("ignore")
+            from TTS.utils.synthesizer import Synthesizer
+            import contextlib, io
+            with contextlib.redirect_stdout(io.StringIO()):
+                _AI4B = Synthesizer(tts_checkpoint=f"{AI4B_DIR}/fastpitch/best_model.pth", tts_config_path=f"{AI4B_DIR}/fastpitch/config.json",
+                                    tts_speakers_file=f"{AI4B_DIR}/fastpitch/speakers.pth", vocoder_checkpoint=f"{AI4B_DIR}/hifigan/best_model.pth",
+                                    vocoder_config=f"{AI4B_DIR}/hifigan/config.json", use_cuda=False)
+        except Exception as ex:
+            print("AI4Bharat voice not available, falling back to Kokoro:", str(ex)[:200]); _AI4B = False
+    return _AI4B or None
+
+def say_ai4b(syn, text, speaker="male"):
+    """Same phrase-by-phrase rules as say(): no pauses inside a phrase, short ones at , and । . ? !"""
+    import contextlib, io
+    text = ACRO.sub(lambda m: re.sub(r"\s+", "", m.group(1)), text)
+    text = text.replace('"', "").replace("“", "").replace("”", "")
+    if re.search(r"[0-9A-Za-z%₹]", text):
+        print("WARNING: vo has digits/latin/%/₹ that the AI4Bharat voice skips; write them in Devanagari words:", text)
+    parts = re.split(r"([,،;:।.?!—]+)", text); out = []
+    for j in range(0, len(parts), 2):
+        phrase = parts[j].strip(); punct = parts[j + 1] if j + 1 < len(parts) else ""
+        if not phrase: continue
+        with contextlib.redirect_stdout(io.StringIO()):
+            wav = np.array(syn.tts(phrase + ("?" if "?" in punct else "."), speaker_name=speaker), dtype=np.float64)
+        sr0 = syn.output_sample_rate
+        if sr0 != SR:  # resample to the reel's sample rate
+            wav = np.interp(np.arange(0, len(wav), sr0 / SR), np.arange(len(wav)), wav)
+        out.append(tighten(wav / max(1e-6, np.abs(wav).max()) * 0.85, SR, max_pause=0.08, thr=0.02))
         out.append(np.zeros(int(SR * (COMMA_PAUSE if any(c in punct for c in ",،;:—") else STOP_PAUSE))))
     return np.concatenate(out[:-1]) if out else np.zeros(1)
 
@@ -152,10 +193,16 @@ class Reel:
         k = None
         for i, s in enumerate(sc):
             if s.get("vo"):
-                if k is None:
-                    from kokoro_onnx import Kokoro
-                    k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
-                a = say(k, s["vo"], self.s.get("voice", "hm_psi"), self.s.get("speed", 0.95)); sr = SR
+                eng = self.s.get("engine", "ai4b")
+                syn = ai4b_engine() if eng == "ai4b" else None
+                if syn is not None:
+                    a = say_ai4b(syn, s["vo"], self.s.get("ai4b_speaker", "male")); self.engine = "ai4b"
+                else:
+                    if k is None:
+                        from kokoro_onnx import Kokoro
+                        k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
+                    a = say(k, s["vo"], self.s.get("voice", "hm_psi"), self.s.get("speed", 0.95)); self.engine = "kokoro"
+                sr = SR
                 import soundfile as sf
                 raw = os.path.join(self.wd, f"raw{i}.wav"); sf.write(raw, a, sr)
                 # soft, warm voice: gentle high-cut, mild compression, warmth at 200 Hz, less bite at 3.5 kHz
@@ -364,7 +411,7 @@ class Reel:
             pr.stdin.write(fr.tobytes())
         pr.stdin.close(); pr.wait()
         (cover or fr).save(os.path.join(out, f"{rid}.jpg"), quality=90)
-        print(mp4, f"{self.total:.1f}s", f"{os.path.getsize(mp4)/1e6:.2f}MB")
+        print(mp4, f"{self.total:.1f}s", f"{os.path.getsize(mp4)/1e6:.2f}MB", "voice:", getattr(self, "engine", "none (silent)"))
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("spec"); ap.add_argument("--out", default="out"); ap.add_argument("--stills", action="store_true")
