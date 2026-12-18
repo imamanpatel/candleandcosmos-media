@@ -2,7 +2,7 @@
 
 Two extra weekday **reels** for Instagram @candleandcosmos, on top of the planned 12:30 PM post and 7:30 PM reel. Since 18 Dec 2026 (Aman's decision) Before the Bell and After the Bell go out as **Hinglish reels, not carousels**: carousels reached only 5–10 accounts.
 
-**Language:** reels use Devanagari `vo` + Roman Hinglish `cap`. **Voice: AI4Bharat Hindi male** (Aman's choice, 18 Dec 2026; `tools/reel.py` default `"engine": "ai4b"`), set up with `sh tools/setup_voice.sh`; Kokoro `hm_psi` is only the automatic fallback. Numbers and index names on cards stay in digits/English. Planned weekly carousels stay English.
+**Language:** reels use Devanagari `vo` + Roman Hinglish `cap`. **Voice: AI4Bharat Hindi male** (Aman's choice, 18 Dec 2026; `tools/reel.py` default `"engine": "ai4b"`), set up with `sh tools/setup_voice.sh`; Kokoro `hm_psi` is only the automatic fallback. Aman (18 Dec 2026): keep this voice until reach improves; then revisit, e.g. Sarvam's Manan voice, since the AI4Bharat model's licence for commercial use is unclear. Numbers and index names on cards stay in digits/English. Planned weekly carousels stay English.
 
 | Reel | Goes out | Task runs | Folder |
 |---|---|---|---|
