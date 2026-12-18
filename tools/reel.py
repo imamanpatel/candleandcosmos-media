@@ -10,6 +10,7 @@ Setup: pip install --break-system-packages kokoro-onnx soundfile ; put kokoro-v1
 voices-v1.0.bin (github.com/thewh1teagle/kokoro-onnx releases, model-files-v1.0) in $KOKORO_DIR
 (default tools/models).
 
+Card types: title, text, list, candle, pair, stat, lesson, table (market rows: {"type":"table","title":"Closing","rows":[{"label":"Nifty 50","value":"25,660.25","change":"-0.03%","tone":"down"}],"note":"NSE / BSE · 17 Dec"}).
 Spec:
 { "id": "001-back", "voice": "hm_omega", "speed": 1.0, "keywords": ["roz","tips"],
   "scenes": [
@@ -204,6 +205,34 @@ class Reel:
             for ln in lines:
                 d.text((x + 44, y), " ".join(ln), font=f, fill=INK + (int(255 * p),)); y += 66
             y += 30
+
+    def card_table(self, img, c, t, L):
+        """Market table: rows [{label, value, change, tone up|down|flat}], optional title and note. Rows slide in one by one."""
+        rr(img, self.BOX, 36, CARD, outline=EDGE, width=3)
+        d = ImageDraw.Draw(img); rows = c["rows"]
+        if c.get("title"): d.text((130, 425), c["title"], font=font("black", 56), fill=ACC)
+        size = 50 if len(rows) <= 4 else 44
+        while size > 30:
+            fl, fv, fc = font("bold", size), font("semi", size), font("black", size)
+            wl = max(tw(fl, r["label"]) for r in rows); wv = max(tw(fv, r.get("value", "")) for r in rows); wc = max(tw(fc, r.get("change", "")) for r in rows)
+            if 130 + wl + 40 + wv + 40 + wc <= 950: break
+            size -= 2
+        x_val_r = 950 - wc - 40
+        y0 = 540 if c.get("title") else 450
+        step_y = min(120, int((1090 - y0) / max(1, len(rows))))
+        step_t = max(0.25, L * 0.6 / max(1, len(rows)))
+        for i, r in enumerate(rows):
+            at = 0.05 + i * step_t
+            if t < at: break
+            p = ease((t - at) / 0.2); a = int(255 * p); y = y0 + i * step_y + (1 - p) * 20
+            col = {"up": GRN, "down": RED}.get(r.get("tone"), MUTED)
+            d.text((130, y), r["label"], font=fl, fill=INK + (a,))
+            v = r.get("value", "")
+            if v: d.text((x_val_r - tw(fv, v), y), v, font=fv, fill=MUTED + (a,))
+            ch = r.get("change", "")
+            if ch: d.text((950 - tw(fc, ch), y), ch, font=fc, fill=col + (a,))
+            if i < len(rows) - 1: d.line((130, y + step_y - 22, 950, y + step_y - 22), fill=EDGE, width=2)
+        if c.get("note"): d.text((W / 2, 1140), c["note"], font=font("med", 30), fill=MUTED, anchor="mm")
 
     def candle(self, d, cx, kind, scale=1.0, label=None):
         top, bot = 470, 1010

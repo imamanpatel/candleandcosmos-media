@@ -1,13 +1,13 @@
-# Daily market posts — playbook
+# Daily market reels — playbook
 
-Two extra weekday posts for Instagram @candleandcosmos, on top of the planned 12:30 PM post and 7:30 PM reel.
+Two extra weekday **reels** for Instagram @candleandcosmos, on top of the planned 12:30 PM post and 7:30 PM reel. Since 18 Dec 2026 (Aman's decision) Before the Bell and After the Bell go out as **Hinglish reels, not carousels**: carousels reached only 5–10 accounts.
 
-**Language: all carousel posts (slides and captions) are in English.** Only reels use Hinglish.
+**Language:** reels use Devanagari `vo` + Roman Hinglish `cap` (voice `hm_psi`, speed 0.95). Numbers and index names on cards stay in digits/English. Planned weekly carousels stay English.
 
-| Post | Goes out | Task runs | Folder |
+| Reel | Goes out | Task runs | Folder |
 |---|---|---|---|
 | Before the Bell (pre-market) | 8:30 AM IST | ~7:40 AM IST | `daily/YYYY-MM-DD/pre/` |
-| After the Bell (post-market) | 6:00 PM IST (later if FII/DII data is late) | ~5:35 PM IST | `daily/YYYY-MM-DD/post/` |
+| After the Bell (post-market) | 6:00 PM IST (later if FII/DII data is late; never between 19:15 and 19:45, the planned reel's slot) | ~7:20 PM IST | `daily/YYYY-MM-DD/post/` |
 
 Skip Saturdays, Sundays and NSE trading holidays (check NSE's holiday list for the current year; 25 Dec 2026 is a holiday).
 
@@ -15,52 +15,62 @@ Skip Saturdays, Sundays and NSE trading holidays (check NSE's holiday list for t
 
 - Organization: "My organization" (`6b16c0d489210b1717909464`)
 - Channel: Instagram `candleandcosmos` (`6b16f6455ead0a865d48da7e`) — never post to `debugdaisy`
-- Images: `https://raw.githubusercontent.com/imamanpatel/candleandcosmos-media/main/daily/YYYY-MM-DD/<pre|post>/<n>.png`
-- `metadata.instagram`: `{"type": "post", "shouldShareToFeed": true}`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` in `+05:30`
+- Video: `https://raw.githubusercontent.com/imamanpatel/candleandcosmos-media/<commit-sha>/daily/YYYY-MM-DD/<pre|post>/reel.mp4` (use the commit-SHA URL: `main` can serve a cached file right after a push)
+- `metadata.instagram`: `{"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` in `+05:30`; asset `{video: {id, metadata: {thumbnailOffset: 500}}}` after `upload_asset` with the raw URL
 - Free plan: max 10 scheduled posts on the channel at once. If full, save as draft and say so.
 
 ## Number rule (non-negotiable)
 
-Every number on a slide must match in **two independent sources** (e.g. NSE/BSE/NSE IX official pages, Moneycontrol, Economic Times, Business Standard, Reuters, CNBC-TV18, Investing.com). Rounding to the shown precision is fine.
+Every number on a card, in the caption or in the voice must match in **two independent sources** (e.g. NSE/BSE/NSE IX official pages, Moneycontrol, Economic Times, Business Standard, Reuters, CNBC-TV18, Investing.com). Rounding to the shown precision is fine.
 
-- All numbers agree → schedule the post.
-- Any number missing or the sources disagree → render anyway, save the Buffer post **as a draft**, and push-notify Aman with which number is unconfirmed. Never guess or estimate a figure.
+- All numbers agree → schedule the reel.
+- Any number missing or the sources disagree → render anyway, save the Buffer reel **as a draft**, and push-notify Aman with which number is unconfirmed. Never guess or estimate a figure.
 
 ## SEBI rules (non-negotiable)
 
 - Report facts only. No "Nifty will rise/fall", no targets, support/resistance levels, entry/exit, or stocks "to watch/buy/sell".
-- Pre-market "mood" chip is only a summary of the cues already shown: `MOOD: POSITIVE CUES`, `MOOD: MIXED CUES`, `MOOD: WEAK CUES`. Never a forecast.
+- Pre-market "mood" is only a summary of the cues already shown: "Mood: positive cues" / "mixed cues" / "weak cues". Never a forecast. The reel says "Sanket hain, prediction nahi" (pre) or "Khabar hai, prediction nahi" (post).
 - No individual stock call. Naming a company only when it is the news itself (e.g. results announced), stated as news.
 
-## Pre-market carousel (4 slides)
+## Reel format (both): 20–30 s, 4–5 scenes, no dead air
 
-1. `cover` — kicker `BEFORE THE BELL`, title `Tue, 8 Dec` style, sub `Global cues + today's news`, mood chip (tone up/flat/down).
-2. `table` "Global cues" — GIFT Nifty (level + % vs previous Nifty close), Dow Jones, Nasdaq (overnight close %), Nikkei 225 (live/opening %), Brent crude ($ + %), USD/INR. Note: sources + time checked.
-3. `bullets` "Today's news" — 3 short English news lines that matter for Indian markets (policy, global, big corporate news, data releases), facts only.
-4. `bullets` "On the calendar today" — events today (expiry day, data releases, results, RBI/Fed events). If nothing scheduled, say so plus one line of context.
+Write `daily/YYYY-MM-DD/<pre|post>/reel.json` (spec format: `tools/reel.py` docstring) and render:
+`python3 tools/reel.py daily/DATE/pre/reel.json --out /tmp/stills --stills` → look at every still (Read) and fix anything cut off or overlapping → `python3 tools/reel.py daily/DATE/pre/reel.json --out daily/DATE/pre` → rename `<id>.mp4`/`<id>.jpg` to `reel.mp4`/`reel.jpg` (id = `DATE-pre` / `DATE-post`). Check length 20–30 s (ffprobe) and size under 3.8 MB; shorten `vo` lines if longer. Models: `tools/models` (see the weekly section for the download).
+Worked examples with real data: `tools/example-pre-reel.json`, `tools/example-post-reel.json` — copy their structure.
 
-## Post-market carousel (4 slides)
+- Each `vo` is 1–2 short sentences. Say numbers in Devanagari words, rounded to what the card shows ("शून्य दशमलव चार प्रतिशत"). Card values in digits.
+- Card text: no emoji. Table `label` max ~14 characters.
+- Scene 1 is the hook: the day's single most striking verified fact, on a `title` card (3 short lines, `colors` green for up / red for down), chip `BEFORE THE BELL · 18 DEC` or `AFTER THE BELL · 18 DEC`.
 
-1. `cover` — kicker `AFTER THE BELL`, date title, sub `What the market did today — and why`, chip `NIFTY +0.42%` (tone by sign).
-2. `table` "Index closing" — Nifty 50, Sensex, Bank Nifty, Nifty Midcap 100 (close + % change).
-3. `flows` "FII / DII (cash, provisional)" — unit `₹ crore`, net figures with sign; tone up for net buy, down for net sell. Note: "Provisional data, NSE".
-4. `bullets` "Why the market moved" — 2–3 reasons reported by news sources + "Top sector: X · Weakest: Y" (NSE sectoral indices).
+### Before the Bell (pre-market)
+1. Hook `title` — the biggest overnight cue (e.g. "NASDAQ +4% / GIFT NIFTY / +0.4%").
+2. `table` "Global cues" — GIFT Nifty (level + % vs previous Nifty close), Dow, Nasdaq (overnight close %), Nikkei 225 (live/opening %), Brent ($ + %), USD/INR; max 6 rows; `note` = time checked.
+3. `list` "Aaj ki khabrein" — 2–3 short news lines that matter for Indian markets.
+4. `lesson` — today's events in one line (expiry, data, RBI/Fed, big results; or "no big event today") + mood + "Sanket hain, prediction nahi". VO ends "Shaam 6 baje milte hain."
 
-Spec format and an example: `tools/render.py` docstring. Render: `python3 tools/render.py spec.json daily/DATE/pre` — fix any `OVERFLOW` warning by shortening text.
+### After the Bell (post-market)
+1. Hook `title` — the day's story in 3 lines (e.g. "NIFTY FLAT / PAR IT -2.1% / KYUN?").
+2. `table` "Closing" — Nifty 50, Sensex, Bank Nifty, Midcap 100 (close + % change, tone by sign); `note` "NSE / BSE · <date>".
+3. `list` "Kyun hila market" — 2–3 reasons reported by news sources.
+4. `table` "Paisa + sectors" — FII (Rs cr), DII (Rs cr) net with sign, "Top: <sector>", "Weakest: <sector>" (NSE sectoral indices); `note` "NSE provisional · <date>".
+5. `lesson` — "Khabar hai, prediction nahi" + send CTA ("us dost ko bhejo jo roz poochta hai, aaj market mein kya hua").
 
-## Caption template (English)
+## Caption template (reels)
 
 ```
-Before the Bell | Tue, 8 Dec 🌅            (or: After the Bell | Tue, 8 Dec 🌆)
-<2 lines: the main cues / why the market moved, facts only>
+Stock market today in Hindi: <pre-market cues | why Nifty moved> | <Fri, 18 Dec> 🌅   (post: 🌆)
+<1–2 Hinglish lines: the main cues / why the market moved, facts only>
+<send CTA, e.g. "Us dost ko bhejo jo roz poochta hai market ka haal 📤">
 
 Sources: <short list>
 
-⚠️ For information only, not a prediction. We are not SEBI-registered advisors — no buy/sell calls.
+⚠️ Sirf jaankari ke liye, prediction nahi. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.
 
 #stockmarketindia #nifty50 #sensex #premarket #candleandcosmos
 ```
 (Post: swap `#premarket` for `#marketclosing`.) **Max 5 hashtags** — Instagram's limit since Dec 2025.
+
+The old carousel renderer `tools/render.py` stays for reference; don't use it for the daily posts.
 
 ## Reach rules (all planned and daily content)
 

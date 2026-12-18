@@ -1,0 +1,137 @@
+{
+ "id": "example-post-reel",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "nifty",
+  "it",
+  "pharma",
+  "crude",
+  "fii",
+  "dii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 17 DEC",
+   "vo": "निफ़्टी आज फ़्लैट बंद हुआ, पर आई टी दो प्रतिशत गिरा। क्यों?",
+   "cap": "Nifty aaj flat band hua, par IT 2% gira. Kyun?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "NIFTY FLAT",
+     "PAR IT -2.1%",
+     "KYUN?"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "निफ़्टी फ़्लैट, सेंसेक्स और बैंक निफ़्टी हल्के ऊपर बंद हुए।",
+   "cap": "Nifty flat, Sensex aur Bank Nifty halke upar band huye.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,660.25",
+      "change": "-0.03%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "83,586.55",
+      "change": "+0.06%",
+      "tone": "up"
+     },
+     {
+      "label": "Bank Nifty",
+      "value": "63,579.75",
+      "change": "+0.52%",
+      "tone": "up"
+     },
+     {
+      "label": "Midcap 100",
+      "value": "62,106.75",
+      "change": "+0.39%",
+      "tone": "up"
+     }
+    ],
+    "note": "NSE / BSE · 17 Dec 2026"
+   }
+  },
+  {
+   "vo": "अमेरिकी रेट्स की चिंता में आई टी गिरा, टैंकर हमलों से तेल चढ़ा, और फ़ार्मा व बैंकों ने सहारा दिया।",
+   "cap": "US rates ki chinta mein IT gira, tanker hamlon se tel chadha, aur Pharma va banks ne sahara diya.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": [
+     "IT: US rate worries",
+     "Crude up: tanker attacks",
+     "Pharma + banks: buying"
+    ]
+   }
+  },
+  {
+   "vo": "एफ़ आई आई और डी आई आई, दोनों ने ख़रीदा।",
+   "cap": "FII aur DII, dono ne kharida.",
+   "card": {
+    "type": "table",
+    "title": "Paisa + sectors",
+    "rows": [
+     {
+      "label": "FII (Rs cr)",
+      "value": "",
+      "change": "+1,473",
+      "tone": "up"
+     },
+     {
+      "label": "DII (Rs cr)",
+      "value": "",
+      "change": "+1,350",
+      "tone": "up"
+     },
+     {
+      "label": "Top: Pharma",
+      "value": "",
+      "change": "+1.37%",
+      "tone": "up"
+     },
+     {
+      "label": "Weakest: IT",
+      "value": "",
+      "change": "-2.10%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE provisional · 17 Dec 2026"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, आज मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, aaj market mein kya hua.",
+   "card": {
+    "type": "lesson",
+    "text": "Khabar hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}

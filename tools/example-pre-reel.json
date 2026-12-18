@@ -1,0 +1,107 @@
+{
+ "id": "example-pre-reel",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "gift",
+  "nifty",
+  "nasdaq",
+  "crude",
+  "fii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 18 DEC",
+   "vo": "रात में नैस्डैक चार प्रतिशत उछला, और गिफ़्ट निफ़्टी ऊपर है।",
+   "cap": "Raat mein Nasdaq 4% uchhla, aur GIFT Nifty upar hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "NASDAQ +4%",
+     "GIFT NIFTY",
+     "+0.4%"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      52,
+      211,
+      153
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "गिफ़्ट निफ़्टी शून्य दशमलव चार प्रतिशत ऊपर, डाउ दो प्रतिशत ऊपर, और तेल चार प्रतिशत महंगा।",
+   "cap": "GIFT Nifty 0.4% upar, Dow 2% upar, aur tel 4% mehnga.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {
+      "label": "GIFT Nifty",
+      "value": "~25,770",
+      "change": "+0.4%",
+      "tone": "up"
+     },
+     {
+      "label": "Dow (Thu)",
+      "value": "48,974",
+      "change": "+2.21%",
+      "tone": "up"
+     },
+     {
+      "label": "Nasdaq (Thu)",
+      "value": "24,420",
+      "change": "+4.14%",
+      "tone": "up"
+     },
+     {
+      "label": "Brent",
+      "value": "~$90",
+      "change": "+4%",
+      "tone": "flat"
+     },
+     {
+      "label": "USD/INR",
+      "value": "~92.3",
+      "change": "",
+      "tone": "flat"
+     }
+    ],
+    "note": "GIFT Nifty ~7:15 AM IST · US, Brent, rupee: Thu close"
+   }
+  },
+  {
+   "vo": "ख़बरें: अमेरिका में टेक शेयर लौटे, मिडिल ईस्ट में टैंकर हमलों से तेल चढ़ा, और एफ़ आई आई ने लगातार दूसरे दिन ख़रीदा।",
+   "cap": "Khabrein: US mein tech shares laute, Middle East mein tanker hamlon se tel chadha, aur FII ne lagataar doosre din kharida.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": [
+     "US tech shares rebound",
+     "Tanker attacks: oil +4%",
+     "FII: 2nd day of buying"
+    ]
+   }
+  },
+  {
+   "vo": "आज बैंक ऑफ़ जापान का फ़ैसला है। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Aaj Bank of Japan ka faisla hai. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Mood: positive cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
