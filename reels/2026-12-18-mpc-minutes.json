@@ -4,64 +4,55 @@
  "speed": 0.95,
  "keywords": [
   "rbi",
+  "diary",
   "mpc",
   "minutes",
-  "repo",
+  "6%",
   "vote",
-  "feb"
+  "bhejo"
  ],
  "scenes": [
   {
-   "chip": "RBI EXPLAINER",
-   "vo": "आर बी आई के एम पी सी मिनट्स आए हैं। ये घड़ी वाले मिनट नहीं, मीटिंग की डायरी है।",
-   "cap": "RBI ke MPC minutes aaye hain. Ye ghadi wale minute nahi, meeting ki diary hai.",
+   "chip": "RBI MPC MINUTES",
+   "vo": "आज आर बी आई की डायरी खुली है, जिसे कहते हैं एम पी सी मिनट्स।",
+   "cap": "Aaj RBI ki diary khuli hai, jise kehte hain MPC minutes.",
    "card": {
     "type": "title",
     "lines": [
-     "MPC",
-     "MINUTES",
-     "= DIARY"
+     "RBI KI",
+     "DIARY",
+     "AAJ KHULI"
     ]
    }
   },
   {
-   "vo": "एम पी सी में छह मेंबर होते हैं, तीन आर बी आई से और तीन बाहर से। ये रेपो रेट तय करते हैं। इस बार मीटिंग दो से चार दिसंबर थी।",
-   "cap": "MPC mein 6 members hote hain, 3 RBI se aur 3 bahar se. Ye repo rate tay karte hain. Is baar meeting 2 se 4 December thi.",
-   "card": {
-    "type": "stat",
-    "value": "6 MEMBERS",
-    "label": "3 RBI + 3 external"
-   }
-  },
-  {
-   "vo": "फ़ैसला: रेपो रेट आधा प्रतिशत बढ़कर छह प्रतिशत। पाँच मेंबर आधे प्रतिशत के साथ, एक मेंबर चौथाई प्रतिशत के साथ।",
-   "cap": "Faisla: repo rate 0.50% badhkar 6%. 5 members 0.50% ke saath, 1 member 0.25% ke saath.",
+   "vo": "चार दिसंबर को रेपो रेट आधा प्रतिशत बढ़कर छह प्रतिशत हुआ। पाँच मेंबर आधे प्रतिशत के साथ थे, एक चौथाई के साथ।",
+   "cap": "4 December ko repo rate 0.50% badhkar 6% hua. 5 members 0.50% ke saath the, 1 member 0.25% ke saath.",
    "card": {
     "type": "stat",
     "value": "6.00%",
-    "label": "Repo +0.50% · vote 5–1 on size"
+    "label": "Repo +0.50% · 5 vs 1 on size"
    }
   },
   {
-   "vo": "मिनट्स में हर मेंबर का वोट और उसकी वजह लिखी होती है। मार्केट इसलिए पढ़ता है, ताकि पता चले मेंबर्स महंगाई और ग्रोथ को कैसे देख रहे हैं।",
-   "cap": "Minutes mein har member ka vote aur uski wajah likhi hoti hai. Market isliye padhta hai, taaki pata chale members mehngai aur growth ko kaise dekh rahe hain.",
+   "vo": "मिनट्स में लिखा होता है किसने क्या वोट दिया और क्यों। इससे पता चलता है कि मेंबर्स महंगाई और ग्रोथ को कैसे देख रहे हैं।",
+   "cap": "Minutes mein likha hota hai kisne kya vote diya aur kyun. Isse pata chalta hai members mehngai aur growth ko kaise dekh rahe hain.",
    "card": {
     "type": "list",
     "title": "Minutes mein kya",
     "items": [
-     "Har member ka vote",
-     "Har vote ki wajah",
+     "Kisne kya vote diya",
+     "Kyun diya",
      "Mehngai + growth pe soch"
     ]
    }
   },
   {
-   "vo": "अगली एम पी सी मीटिंग, तीन से पाँच फ़रवरी दो हज़ार सत्ताईस। ऐसा आसान एक्सप्लेनेशन चाहिए? फ़ॉलो और सेव करो।",
-   "cap": "Agli MPC meeting: 3 se 5 February 2027. Aisa simple explanation chahiye? Follow aur save karo.",
+   "vo": "अगली मीटिंग तीन से पाँच फ़रवरी। ये रील उस दोस्त को भेजो जो आर बी आई की न्यूज़ स्किप करता है।",
+   "cap": "Agli meeting 3 se 5 February. Ye reel us dost ko bhejo jo RBI ki news skip karta hai.",
    "card": {
-    "type": "stat",
-    "value": "3–5 FEB",
-    "label": "Next MPC meeting (2027)"
+    "type": "lesson",
+    "text": "Next MPC: 3–5 Feb. Dost ko bhejo"
    }
   }
  ]

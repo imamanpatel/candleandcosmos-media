@@ -30,7 +30,32 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.environ.get("KOKORO_DIR", os.path.join(HERE, "models"))
 W, H, FPS, SR = 1080, 1920, 30, 24000
-LEAD = 0.25
+LEAD = 0.05   # voice starts almost at once: the first second decides whether people keep watching
+GAP = 0.06    # between voiced scenes
+MAX_PAUSE = 0.09  # longest silence kept inside a voice clip (Kokoro pauses 0.3-0.5 s at commas/full stops)
+
+def tighten(a, sr, max_pause=MAX_PAUSE, pad=0.02):
+    """Cut every silence longer than max_pause down to max_pause and trim both ends, so the voice never stalls."""
+    w = int(sr * 0.01); n = len(a) // w
+    if n == 0: return a
+    e = np.sqrt((a[:n * w].reshape(n, w) ** 2).mean(1))
+    loud = e >= np.abs(a).max() * 0.03
+    if not loud.any(): return a
+    first, last = np.argmax(loud), n - 1 - np.argmax(loud[::-1])
+    keep = int(max_pause / 0.01); padw = max(1, int(pad / 0.01))
+    out, j = [], first
+    while j <= last:
+        if loud[j]:
+            out.append(a[j * w:(j + 1) * w]); j += 1; continue
+        k = j
+        while k <= last and not loud[k]: k += 1
+        run = k - j
+        if run <= keep: out.append(a[j * w:k * w])
+        else:  # keep a little tail of the previous word and lead-in of the next one, drop the middle
+            h = keep // 2; out.append(a[j * w:(j + h) * w]); out.append(a[(k - (keep - h)) * w:k * w])
+        j = k
+    lead = a[max(0, (first - padw) * w):first * w]; tail = a[(last + 1) * w:(last + 1 + padw) * w]
+    return np.concatenate([lead] + out + [tail])
 BG = (11, 16, 32); INK = (242, 244, 248); MUTED = (169, 179, 199); ACC = (108, 184, 255)
 GRN = (52, 211, 153); RED = (248, 113, 113); CARD = (20, 27, 51); EDGE = (44, 58, 96)
 
@@ -109,11 +134,14 @@ class Reel:
                                 "lowpass=f=6000,highpass=f=90,deesser=i=0.6,acompressor=threshold=-20dB:ratio=3:attack=8:release=150,"
                                 "equalizer=f=180:t=q:w=1:g=2.5,equalizer=f=3000:t=q:w=1.2:g=-3,equalizer=f=5000:t=q:w=1:g=-3,volume=0.85",
                                 "-ar", str(SR), "-ac", "1", os.path.join(self.wd, f"vo{i}.wav")], check=True)
-                self.lens.append(len(a) / sr)
+                vo = os.path.join(self.wd, f"vo{i}.wav"); b, _ = sf.read(vo)
+                b = tighten(b, SR); sf.write(vo, b, SR)
+                self.lens.append(len(b) / SR)
             else:
                 self.lens.append(float(s.get("dur", 2.2)))
         n = len(sc)
-        self.durs = [L + (LEAD + (2.2 if i == n - 1 else 0.35)) for i, L in enumerate(self.lens)]
+        # voiced scenes run back to back (no dead air between sentences); silent meme beats keep their own timing
+        self.durs = [L + (LEAD + (1.6 if i == n - 1 else (GAP if sc[i].get("vo") else 0.35))) for i, L in enumerate(self.lens)]
         self.starts = np.cumsum([0] + self.durs[:-1]).tolist()
         self.total = sum(self.durs)
         self.chunks = []

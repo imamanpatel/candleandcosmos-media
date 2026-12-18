@@ -58,9 +58,31 @@ Sources: <short list>
 
 ⚠️ For information only, not a prediction. We are not SEBI-registered advisors — no buy/sell calls.
 
-#stockmarketindia #nifty50 #sensex #giftnifty #marketupdate #fiidii #sharemarketindia #candleandcosmos
+#stockmarketindia #nifty50 #sensex #premarket #candleandcosmos
 ```
-(Pre: swap `#fiidii` for `#premarket`. Post: swap `#giftnifty` for `#marketclosing`.)
+(Post: swap `#premarket` for `#marketclosing`.) **Max 5 hashtags** — Instagram's limit since Dec 2025.
+
+## Reach rules (all planned and daily content)
+
+Why: our first 10 days (8–17 Dec) — carousels reached only 5–10 accounts (followers only), reels ~100, and viewers left reels after 2–6 s on 30–60 s videos. The one same-night news reel (Fed hike, 10 Dec) reached 1,214. Instagram ranks reels mainly on watch time and **sends per reach** (the top signal for reaching non-followers), then likes per reach; it ranks caption keywords and on-screen text over hashtags.
+
+Reels:
+- **15–30 s (35 s max), 3–5 scenes, one idea.** Each `vo` is 1–2 short sentences.
+- **Hook at second 0**, on screen and spoken at once: a curiosity gap, a surprising (true) number, a common mistake, or a POV. Never open with the brand name or a generic title ("Candlestick basics").
+- **No dead air.** `tools/reel.py` caps every pause in the voice at 0.09 s and runs voiced scenes back to back. Don't add scenes that only repeat the previous one.
+- **End with a send CTA** ("Ye reel us dost ko bhejo jo…") most weeks; rotate with a comment CTA. Sends > saves > comments > follows.
+- **No emoji in reel card text** (the font has none; they render as boxes). Emoji go in captions only.
+- **Timely beats evergreen:** when a big event lands (Fed/RBI decision, Budget, a big market fall), make a 20–30 s explainer reel the same day.
+- Memes: relatable trader moments, 4–5 beats, 12–20 s.
+
+Captions (posts and reels):
+- **Line 1 = the searchable phrase people type**, e.g. "RBI MPC minutes explained in Hindi", "Hammer candlestick pattern in Hindi". Hook on line 2.
+- **Max 5 hashtags:** 3–4 specific topic tags + `#candleandcosmos`. No generic tags (#viral, #reels, #explore).
+- One CTA, preferring send/share.
+
+Carousels:
+- **7–10 slides** for education carousels; cover = an 8–10 word promise or curiosity line; slide 2 must make sense alone (Instagram re-shows unswiped carousels from slide 2).
+- Pair each education carousel with a reel on the same topic when possible.
 
 ## Weekly content (planned posts + reels) — approve-only flow
 

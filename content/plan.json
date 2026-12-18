@@ -381,21 +381,19 @@
   "reel": {
    "pillar": "Education",
    "tags": "edu",
-   "title": "RBI MPC minutes kya hote hain? Market kyun padhta hai?",
-   "hook_text": "RBI ne 'minutes' release kiye — ye minute nahi, meeting ki diary hai 📒",
-   "hook_vo": "Aaj RBI ne MPC minutes release kiye. Ye time wale minute nahi — meeting ki diary hai.",
+   "title": "RBI MPC minutes explained in Hindi",
+   "hook_text": "RBI ki diary aaj khuli",
+   "hook_vo": "Aaj RBI ki diary khuli hai, jise kehte hain MPC minutes.",
    "beats": [
-    "MPC = 6 members (3 RBI se, 3 bahar se) jo repo rate decide karte hain. Is baar meeting 2–4 Dec thi.",
-    "Faisla: repo 0.50% badhkar 6.00%; 5 members 0.50% ke saath, 1 member 0.25% ke saath.",
-    "Minutes mein har member ka vote aur uski reasoning hoti hai.",
-    "Market isliye padhta hai: members mehngai aur growth ko kaise dekh rahe hain, iska andaaza milta hai.",
-    "Agli MPC meeting: 3–5 Feb 2027."
+    "4 Dec: repo +0.50% to 6%; 5 members for 0.50%, 1 for 0.25%",
+    "Minutes: kisne kya vote diya aur kyun — mehngai aur growth pe soch",
+    "Agli meeting 3–5 Feb. Send CTA"
    ],
-   "cta": "Aisa simple explanation aur chahiye? Follow + save.",
+   "cta": "Ye reel us dost ko bhejo jo RBI ki news skip karta hai.",
    "visuals": "Animated meeting table with 6 chairs, vote icons.",
    "audio": "Light corporate beat",
-   "hashtags": "#rbi #rbipolicy #repoRate #stockmarketindia #nifty50 #financeforbeginners #hinglish #candleandcosmos",
-   "caption": "RBI MPC minutes kya hote hain? Market kyun padhta hai?\nAisa simple explanation aur chahiye? Follow + save.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "hashtags": "#rbi #repoRate #rbipolicy #mpc #candleandcosmos",
+   "caption": "RBI MPC minutes explained in Hindi 📒\nRepo rate 6% — 5 members 0.50% hike ke saath, 1 member 0.25% ke saath. Minutes mein kya hota hai, 30 second mein.\nYe reel us dost ko bhejo jo RBI ki news skip karta hai 📤\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
    "file": "reels/2026-12-18-mpc-minutes.json"
   },
   "post": {
@@ -411,8 +409,8 @@
     "Inflation target — 4% CPI inflation, with a 2%–6% band (set till March 2031)",
     "Stance — the RBI's policy direction. Now: \"calibrated tightening\" (Dec 2026)"
    ],
-   "caption": "Confused by RBI headlines? 🏦\nSave these 5 terms — the news will make twice as much sense.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#rbi #rbipolicy #repoRate #stockmarketindia #nifty50 #financeforbeginners #learntrading #candleandcosmos",
+   "caption": "RBI terms explained: repo rate, SDF, CRR, inflation target, stance 🏦\nConfused by RBI headlines? Save these 5 terms — the news will make twice as much sense.\nSend this to a friend who skips RBI news 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#rbi #repoRate #rbipolicy #financeforbeginners #candleandcosmos",
    "sources": "RBI MPC statement 4 Dec 2026 (repo 6.00%, SDF 5.75%, stance, minutes 18 Dec, next meeting 3–5 Feb 2027); HDFC Sky. Inflation target till Mar 2031: Business Today, Tribune, ThePrint."
   }
  },
@@ -435,7 +433,7 @@
    "cta": "Har Saturday — follow karo.",
    "visuals": "Weekly recap template.",
    "audio": "Signature beat",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
    "caption": "Hafte ka hisaab: 14–18 Dec\nHar Saturday — follow karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -451,7 +449,7 @@
     "Next week: 4 trading days • Christmas holiday Fri 25 • Full Moon 24 Dec"
    ],
    "caption": "This week in numbers 📊 From NSE/BSE closing data.\nHow was your week? 🟢/🔴\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
   }
  },
  {
@@ -472,7 +470,7 @@
    "cta": "Tag karo apne trader dost ko jo shaadi mein 'expert' ban jaata hai 😂",
    "visuals": "Wedding-themed stock footage + text bubbles.",
    "audio": "Trending wedding/comedy audio from IG library",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
    "caption": "Shaadi season: 'Beta tum toh share market mein ho na…'\nTag karo apne trader dost ko jo shaadi mein 'expert' ban jaata hai 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -487,7 +485,7 @@
     "Fun fact: studies found slightly lower average returns around full moons. An average is not a guarantee"
    ],
    "caption": "Christmas week + a Supermoon 🌕🎄\nNext week's cosmic calendar — save it!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos"
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
   }
  },
  {
@@ -509,7 +507,7 @@
    "cta": "Christmas pe kya plan hai? Chart ya chill? 😄",
    "visuals": "Calendar with Christmas hat on 25th.",
    "audio": "Festive light beat",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
    "caption": "4-day trading week: kya dhyaan rakhein\nChristmas pe kya plan hai? Chart ya chill? 😄\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -526,7 +524,7 @@
     "Practice: mark 2 zones on any chart at least 3 months old"
    ],
    "caption": "The most basic chart-reading tool 🏠\nSave this and practise over the weekend.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -548,7 +546,7 @@
    "cta": "Aapki wishlist mein kya hai? Comment karo 🎁",
    "visuals": "Santa hat sticker on chart, letter-writing animation.",
    "audio": "Jingle-style trending audio",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
    "caption": "Christmas se pehle trader: 'Santa rally aayegi na?'\nAapki wishlist mein kya hai? Comment karo 🎁\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -560,7 +558,7 @@
     "Santa Claus Rally: the last 5 trading days of the year plus the first 2 of the new year. Named in 1972 by Yale Hirsch (Stock Trader's Almanac), based on US market (S&P 500) data."
    ],
    "caption": "Heard about the 'Santa rally' every December? 🎅\nIt's a US market calendar pattern — and it doesn't happen every year.\nTomorrow's reel: what does the data say for India?\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -582,7 +580,7 @@
    "cta": "Is saal Santa aayega ya nahi — sirf vibe batao, trade nahi 😄 🎅/🙅",
    "visuals": "Simple bar chart of yearly outcomes (your data), Santa icon.",
    "audio": "Festive lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
    "caption": "Santa Rally: US ka pattern, India mein data kya kehta hai?\nIs saal Santa aayega ya nahi — sirf vibe batao, trade nahi 😄 🎅/🙅\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -594,7 +592,7 @@
     "Quiz: Is NSE open on 25 Dec 2026? A) Yes B) No C) Half day"
    ],
    "caption": "Easy one 🎄 A, B or C?\nComment below — answer in tomorrow's story.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -616,7 +614,7 @@
    "cta": "Ye pata tha? 🌕 comment karo agar naya laga.",
    "visuals": "Real moon footage/timelapse → research paper title cards → simple new-vs-full bar graphic.",
    "audio": "Cinematic space ambient",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos",
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos",
    "caption": "Aaj Full Supermoon 🌕 — kya moon market ko hilata hai?\nYe pata tha? 🌕 comment karo agar naya laga.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -633,7 +631,7 @@
     "Our take: read the data, not superstition"
    ],
    "caption": "The moon and the market — not just a meme, actual research 🌕\nThe twist is on the last slide 👀\nSave + share\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos"
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
   }
  },
  {
@@ -655,7 +653,7 @@
    "cta": "Merry Christmas traders 🎄 Aaj screen band rakho!",
    "visuals": "Cosy Christmas stock footage + time stamps.",
    "audio": "Christmas trending audio",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
    "caption": "Market band hai… trader ka Christmas\nMerry Christmas traders 🎄 Aaj screen band rakho!\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -672,7 +670,7 @@
     "5. Taking a break is also a strategy"
    ],
    "caption": "A quick Christmas reflection 🎄\nWhat was your biggest trading lesson of 2026? 👇\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos"
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
   }
  },
  {
@@ -694,7 +692,7 @@
    "cta": "Follow karo — saal ka last recap agle Saturday.",
    "visuals": "Weekly template, festive accent.",
    "audio": "Signature beat",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
    "caption": "Hafte ka hisaab: 21–24 Dec (4-day week)\nFollow karo — saal ka last recap agle Saturday.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -710,7 +708,7 @@
     "Next week: Monthly expiry Tue 29 • Year end 31 Dec"
    ],
    "caption": "The 4-day week in numbers 📊 From NSE/BSE closing data.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
   }
  },
  {
@@ -731,7 +729,7 @@
    "cta": "Kaunsa wala aap 2027 mein karoge? 1, 2 ya 3?",
    "visuals": "Calm aesthetic, notebook writing, text overlays.",
    "audio": "Motivational soft piano",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos",
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
    "caption": "2026 mein loss hua? 2027 mein ye 3 cheezein badlo\nKaunsa wala aap 2027 mein karoge? 1, 2 ya 3?\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -746,7 +744,7 @@
     "New year, new journal"
    ],
    "caption": "The last week of the year 🎆 Save the cosmic calendar!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos"
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
   }
  },
  {
@@ -768,7 +766,7 @@
    "cta": "Simple laga? Save karo 📌",
    "visuals": "Calendar page flip Dec → Jan with arrow 'roll'.",
    "audio": "Lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
    "caption": "Rollover kya hota hai? Monthly expiry week special\nSimple laga? Save karo 📌\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -784,7 +782,7 @@
     "It's a hint, not a signal"
    ],
    "caption": "Monthly expiry week = rollover week 🔁\nUnderstand it before you act. Save this.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -805,7 +803,7 @@
    "cta": "Kis stage pe ho aap? 😂",
    "visuals": "Rollercoaster footage + text.",
    "audio": "Trending rollercoaster/scream audio",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
    "caption": "Monthly expiry + year end = emotional rollercoaster\nKis stage pe ho aap? 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -817,7 +815,7 @@
     "Resolution: 'This year I only trade with a plan' | Reality (2 Jan, 9:16 AM): ..."
    ],
    "caption": "We've all made this resolution 😂 Tag your trading buddy\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos"
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos"
   }
  },
  {
@@ -839,7 +837,7 @@
    "cta": "Aap kitna % risk lete ho? Sach batao 👇",
    "visuals": "Calculator animation, numbers on screen.",
    "audio": "Calm beat",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos",
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
    "caption": "1% rule: account bachane ka simplest formula\nAap kitna % risk lete ho? Sach batao 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -855,7 +853,7 @@
     "Fewer, planned trades. Save this"
    ],
    "caption": "More trades ≠ more profit 📉\nHow many trades do you take a day? 👇\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos"
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
   }
  },
  {
@@ -877,7 +875,7 @@
    "cta": "Aapka 2026 ek emoji mein? 👇",
    "visuals": "Year-in-review montage with month labels.",
    "audio": "Fireworks / celebratory build-up",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
    "caption": "2026 ka market — 60 second mein\nAapka 2026 ek emoji mein? 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -894,7 +892,7 @@
     "2027 calendar: Budget 1 Feb (expected) • MPC 3–5 Feb"
    ],
    "caption": "2026's full report card 🎆 Numbers from official NSE/BSE/RBI data.\nHappy New Year in advance! 🥂\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
   }
  },
  {
@@ -916,7 +914,7 @@
    "cta": "Kaunsa resolution le rahe ho? Comment karo 🎯",
    "visuals": "New year sparkle transitions, checklist ticking.",
    "audio": "Happy New Year trending audio",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos",
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
    "caption": "2027 trader resolutions jo sach mein follow ho sakein\nKaunsa resolution le rahe ho? Comment karo 🎯\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -932,7 +930,7 @@
     "Master one setup. Save this"
    ],
    "caption": "Happy New Year, traders 🎆\nSave this checklist and review it every month ✅\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #traderlife #stockmarketindia #mindset #nifty #candleandcosmos"
+   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
   }
  },
  {
@@ -954,7 +952,7 @@
    "cta": "Har Saturday — follow karo.",
    "visuals": "Weekly template.",
    "audio": "Signature beat",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
    "caption": "Hafte ka hisaab: 28 Dec – 1 Jan\nHar Saturday — follow karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -970,7 +968,7 @@
     "Next week: Expiry Tue 5 Jan • New Moon 7–8 Jan"
    ],
    "caption": "The first recap of the year 📊 From NSE/BSE closing data.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#niftytoday #sensex #marketrecap #stockmarketnews #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
   }
  },
  {
@@ -992,7 +990,7 @@
    "cta": "Kaunsa eclipse dekhne ka plan hai? 👇",
    "visuals": "Eclipse animations, calendar strip.",
    "audio": "Space cinematic",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos",
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos",
    "caption": "2027 ka cosmic calendar: 5 eclipses 🌘\nKaunsa eclipse dekhne ka plan hai? 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -1007,7 +1005,7 @@
     "New moon, new journal page"
    ],
    "caption": "The first cosmic calendar of the year 🌙 Save it!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #nifty50 #cosmictiming #stockmarketindia #candleandcosmos"
+   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
   }
  },
  {
@@ -1029,7 +1027,7 @@
    "cta": "Save karo — results season mein kaam aayega 📌",
    "visuals": "Mock result table (fictional company 'ABC Ltd'), highlight 3 rows.",
    "audio": "Lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
    "caption": "Quarterly result kaise padhein: sirf 3 numbers\nSave karo — results season mein kaam aayega 📌\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -1046,7 +1044,7 @@
     "Lesson: look at the numbers and the expectations. Save this"
    ],
    "caption": "Results-season cheat sheet 📑 (The company is fictional — this is not a stock call.)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -1068,7 +1066,7 @@
    "cta": "Ye kiske saath hua hai? 🙋",
    "visuals": "Text over stock footage, 4 beats.",
    "audio": "Trending plot-twist audio",
-   "hashtags": "#tradermemes #stockmarketmemes #nifty #banknifty #traderlife #sharemarketmemes #optionstrading #candleandcosmos",
+   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
    "caption": "Results season mein retail trader\nYe kiske saath hua hai? 🙋\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -1080,7 +1078,7 @@
     "Quiz: What does YoY mean? A) Year on Year B) Yield on Yield C) Your own Yield"
    ],
    "caption": "An easy one 😄 A, B or C? Comment below!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  },
  {
@@ -1102,7 +1100,7 @@
    "cta": "Budget series chahiye? 'Haan' comment karo 🏛️",
    "visuals": "Parliament-style generic illustration, countdown timer.",
    "audio": "Tense countdown beat",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #hinglish #candleandcosmos",
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
    "caption": "Budget countdown: Budget day pe market itna volatile kyun?\nBudget series chahiye? 'Haan' comment karo 🏛️\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
   },
   "post": {
@@ -1118,7 +1116,7 @@
     "Understand the Budget, don't gamble on it"
    ],
    "caption": "Budget day is not lottery day 🏛️\nSave this and follow for our Budget series.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #sharemarket #learntrading #investingforbeginners #candleandcosmos"
+   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
   }
  }
 ]
