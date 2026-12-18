@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-24-supermoon",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "supermoon",
+  "chaand",
+  "research",
+  "double",
+  "48",
+  "plan",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "SUPERMOON · 24 DEC",
+   "vo": "आज दो हज़ार छब्बीस का सबसे बड़ा और आख़िरी सुपरमून है। और प्रोफ़ेसर्स ने चाँद और शेयर बाज़ार पर रिसर्च की है।",
+   "cap": "Aaj 2026 ka sabse bada aur aakhri supermoon hai. Aur professors ne chaand aur share bazaar par research ki hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "2026 KA",
+     "SABSE BADA",
+     "CHAAND"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "एक स्टडी में अमावस के आसपास के पंद्रह दिनों का रिटर्न, पूर्णिमा वाले दिनों से लगभग दोगुना था।",
+   "cap": "Ek study mein amavas ke aas-paas ke 15 dinon ka return, purnima wale dinon se lagbhag double tha.",
+   "card": {
+    "type": "stat",
+    "value": "2x",
+    "tone": "up",
+    "label": "New moon vs full moon returns (Dichev & Janes, 2001)"
+   }
+  },
+  {
+   "vo": "दूसरी स्टडी ने अड़तालीस देशों में पूर्णिमा के आसपास कम रिटर्न पाए।",
+   "cap": "Doosri study ne 48 deshon mein purnima ke aas-paas kam returns paaye.",
+   "card": {
+    "type": "stat",
+    "value": "48",
+    "label": "countries with lower returns around full moons (Yuan, Zheng & Zhu, 2006)"
+   }
+  },
+  {
+   "vo": "पर बाद की जाँच में ये फ़र्क रोज़ के उतार चढ़ाव के मुक़ाबले छोटा निकला। चाँद मज़ेदार फ़ैक्ट है, ट्रेड के लिए प्लान चाहिए।",
+   "cap": "Par baad ki jaanch mein ye farq roz ke utaar-chadhaav ke muqable chhota nikla. Chaand mazedaar fact hai, trade ke liye plan chahiye.",
+   "card": {
+    "type": "lesson",
+    "text": "Chaand = fun fact. Trade = plan"
+   }
+  },
+  {
+   "vo": "ये रील उस दोस्त को भेजो जो चाँद देखकर ट्रेड करता है।",
+   "cap": "Ye reel us dost ko bhejo jo chaand dekhkar trade karta hai.",
+   "card": {
+    "type": "text",
+    "text": "Us dost ko bhejo jo chaand dekhkar trade karta hai"
+   }
+  }
+ ]
+}

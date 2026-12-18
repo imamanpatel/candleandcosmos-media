@@ -422,34 +422,39 @@
    "pillar": "Recap",
    "tags": "recap",
    "title": "Hafte ka hisaab: 14–18 Dec",
-   "hook_text": "5 din, 60 second. Hafte ka hisaab 📊",
-   "hook_vo": "Pura hafta, ek minute mein.",
+   "hook_text": "IT -4.4%, PHARMA +4.9%, EK HI HAFTA",
+   "hook_vo": "Ek hi hafte mein IT 4.4% gira, aur Pharma 4.9% chadha.",
    "beats": [
-    "Nifty & Sensex weekly change: [FILL]",
-    "Top sector gainer / loser: [FILL]",
-    "Hafte ki badi khabar: RBI minutes — [FILL key takeaway, from RBI release]",
-    "Agle hafte: 4-day week (Christmas holiday Fri 25 Dec), Full Moon 24 Dec 🌕"
+    "Hafte ka close: Nifty 25,728.55 (-0.8%), Sensex 83,654.40 (-1.1%), Pharma +4.9%, IT -4.4%",
+    "Badi khabar: Brent crude hafte mein 5%+ upar, ~$89 (Middle East tanker attacks)",
+    "Agle hafte: 4 din market — Tue 22 expiry, Thu 24 supermoon, Fri 25 Christmas holiday",
+    "Hisaab hai, prediction nahi. Send CTA"
    ],
-   "cta": "Har Saturday — follow karo.",
-   "visuals": "Weekly recap template.",
-   "audio": "Signature beat",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "Hafte ka hisaab: 14–18 Dec\nHar Saturday — follow karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo poore hafte market miss kar gaya 📤",
+   "visuals": "Hook title (red/green), closing table, news list, next-week list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "caption": "Stock market weekly recap in Hindi: Nifty, Sensex, sectors | 14–18 Dec 📊\nEk hi hafte mein IT -4.4% aur Pharma +4.9%. Nifty 0.8% aur Sensex 1.1% neeche; Brent crude 5% se zyada upar.\nUs dost ko bhejo jo poore hafte market miss kar gaya 📤\n\nSources: NSE/BSE closing data (DSIJ, Kotak Neo), PTI, HDFC Sky\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-19-recap.json",
+   "sources": "Closes 18 Dec: DSIJ, Kotak Neo, PTI (NewsDrum). Week: PTI (NewsDrum) Nifty -0.8%, Sensex -1.1%; check vs 11 Dec closes 25,921.80 / 84,605.19 (Kotak Neo, The Open Press) = -0.75% / -1.12%. Sectors week: Pharma +4.9%, IT -4.4% (PTI/NewsDrum, HDFC Sky). Brent: >5% up for week to ~$89 (NewsDrum 5.1%, Business Recorder/Reuters 5.6%). Next week: Nifty weekly expiry Tue 22 (Ventura, NSE Tuesday expiry), NSE/BSE holiday Fri 25 (Kotak Neo, Ventura), Full Moon 24 Dec 01:28 UTC = 06:58 IST, last/largest supermoon of 2026 (Star Walk, Space.com)."
   },
   "post": {
    "pillar": "Recap",
    "tags": "recap",
-   "format": "Carousel (5 slides)",
+   "format": "Carousel (7 slides)",
    "title": "Weekly Recap: 14–18 Dec",
    "slides": [
-    "The week in numbers: 14–18 Dec 2026",
-    "Nifty 50: [FILL] | Sensex: [FILL]",
-    "Sectors: Top [FILL] / Bottom [FILL]",
-    "Big news: RBI MPC minutes — [FILL]",
-    "Next week: 4 trading days • Christmas holiday Fri 25 • Full Moon 24 Dec"
+    "Pharma up 4.9%, IT down 4.4%: the week in numbers",
+    "Nifty 50 — closed at 25,728.55 on Friday, down 0.8% for the week",
+    "Sensex — closed at 83,654.40 on Friday, down 1.1% for the week",
+    "Top sector — Nifty Pharma, up 4.9% for the week",
+    "Bottom sector — Nifty IT, down 4.4% for the week",
+    "Big news: Brent crude rose more than 5% this week to about $89 after tanker attacks in the Middle East",
+    "Next week: Just 4 trading days • Nifty expiry Tue 22 • Supermoon Thu 24 • NSE/BSE closed Fri 25 (Christmas)"
    ],
-   "caption": "This week in numbers 📊 From NSE/BSE closing data.\nHow was your week? 🟢/🔴\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "caption": "Stock market weekly recap: Nifty, Sensex and sectors, 14–18 Dec 2026 📊\nA split week: Pharma +4.9%, IT -4.4%, and the Nifty down 0.8%.\nSend this to a friend who missed the market this week 📤\n\nSources: NSE/BSE closing data (DSIJ, Kotak Neo), PTI, HDFC Sky\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "sources": "Closes 18 Dec: DSIJ, Kotak Neo, PTI (NewsDrum). Week: PTI (NewsDrum) Nifty -0.8%, Sensex -1.1%; check vs 11 Dec closes 25,921.80 / 84,605.19 (Kotak Neo, The Open Press) = -0.75% / -1.12%. Sectors week: Pharma +4.9%, IT -4.4% (PTI/NewsDrum, HDFC Sky). Brent: >5% up for week to ~$89 (NewsDrum 5.1%, Business Recorder/Reuters 5.6%). Next week: Nifty weekly expiry Tue 22 (Ventura, NSE Tuesday expiry), NSE/BSE holiday Fri 25 (Kotak Neo, Ventura), Full Moon 24 Dec 01:28 UTC = 06:58 IST, last/largest supermoon of 2026 (Star Walk, Space.com)."
   }
  },
  {
@@ -460,18 +465,20 @@
    "pillar": "Meme",
    "tags": "meme",
    "title": "Shaadi season: 'Beta tum toh share market mein ho na…'",
-   "hook_text": "Shaadi mein relatives jab pata chale aap trader ho 😭",
+   "hook_text": "SHAADI MEIN PATA CHALA AAP TRADER HO",
    "hook_vo": "",
    "beats": [
     "Chacha: 'Kaunsa share lu? Double kab hoga?'",
-    "Bua: 'Mere bete ne bhi Rs 5000 lagaye the, sab doob gaye'",
-    "Trader (inner voice): 'Main toh khud expiry pe premium dhoondh raha hoon…'"
+    "Bua: 'Mere bete ne bhi Rs 5,000 lagaye the... sab doob gaye'",
+    "Trader (andar se): 'Main khud expiry pe premium dhoondh raha hoon'",
+    "Tip nahi milegi, chacha. Send CTA"
    ],
-   "cta": "Tag karo apne trader dost ko jo shaadi mein 'expert' ban jaata hai 😂",
-   "visuals": "Wedding-themed stock footage + text bubbles.",
-   "audio": "Trending wedding/comedy audio from IG library",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
-   "caption": "Shaadi season: 'Beta tum toh share market mein ho na…'\nTag karo apne trader dost ko jo shaadi mein 'expert' ban jaata hai 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us trader dost ko bhejo jo shaadi mein 'expert' ban jaata hai 📤😂",
+   "visuals": "POV title card + text beats (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #sharemarketmemes #traderlife #candleandcosmos",
+   "caption": "Stock market meme in Hindi: shaadi season edition 😭\nRelatives ko pata chala aap trader ho… ab har function mein 'kaunsa share lu?'\nUs trader dost ko bhejo jo shaadi mein 'expert' ban jaata hai 📤😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-20-shaadi.json"
   },
   "post": {
    "pillar": "Cosmos",
@@ -479,13 +486,14 @@
    "format": "Carousel (4 slides)",
    "title": "Cosmic Calendar: 21–27 Dec",
    "slides": [
-    "Cosmic Calendar 21–27 Dec",
-    "Market: Nifty expiry Tue 22 • NSE/BSE closed Fri 25 (Christmas) — just 4 trading days",
-    "Sky: Full Moon Thu 24 Dec — the last supermoon of 2026",
-    "Fun fact: studies found slightly lower average returns around full moons. An average is not a guarantee"
+    "Christmas week: 4 trading days and the year's biggest Moon",
+    "Market: Nifty weekly expiry Tue 22 • NSE/BSE closed Fri 25 for Christmas — just 4 trading days",
+    "Sky: Full Moon on Thu 24 Dec at 6:58 AM IST — the last and closest supermoon of 2026",
+    "Fun fact: Studies found slightly lower average returns around full moons. An average is not a guarantee"
    ],
-   "caption": "Christmas week + a Supermoon 🌕🎄\nNext week's cosmic calendar — save it!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
+   "caption": "Market holidays and moon phases this week: 21–27 Dec 2026 🌕🎄\nOnly 4 trading days, plus the biggest full moon of 2026.\nSave this and send it to your trading buddy 📤\n\nSources: Kotak Neo, Ventura Securities (NSE calendar); Space.com, Star Walk (Moon)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#fullmoon #supermoon #marketholiday #stockmarketindia #candleandcosmos",
+   "sources": "NSE/BSE closed 25 Dec (Kotak Neo, Ventura); Nifty weekly expiry Tue 22 Dec (Ventura); Full Moon 24 Dec 01:28 UTC = 06:58 IST, supermoon, largest/closest of 2026 and last of three (Star Walk, Space.com); lunar return studies: Dichev & Janes 2001, Yuan-Zheng-Zhu 2006."
   }
  },
  {
@@ -495,36 +503,40 @@
   "reel": {
    "pillar": "Calendar",
    "tags": "recap",
-   "title": "4-day trading week: kya dhyaan rakhein",
-   "hook_text": "Is hafte sirf 4 din market khulega 📅",
+   "title": "Is hafte sirf 4 din market: NSE holiday 25 Dec",
+   "hook_text": "IS HAFTE SIRF 4 DIN MARKET",
    "hook_vo": "Is hafte market sirf chaar din khulega.",
    "beats": [
-    "Fri 25 Dec: Christmas — NSE/BSE band.",
-    "Tue 22 Dec: Nifty weekly expiry.",
-    "Year-end pe kai foreign investors chhutti pe hote hain — volumes kabhi-kabhi kam dikhte hain (har saal nahi).",
-    "Kam din = kam trade. Plan ke saath chalo."
+    "Tue 22: Nifty weekly expiry",
+    "Thu 24: saal ka sabse bada chaand (supermoon)",
+    "Fri 25: Christmas — NSE/BSE band",
+    "Kam din, plan wahi. Send CTA"
    ],
-   "cta": "Christmas pe kya plan hai? Chart ya chill? 😄",
-   "visuals": "Calendar with Christmas hat on 25th.",
-   "audio": "Festive light beat",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "4-day trading week: kya dhyaan rakhein\nChristmas pe kya plan hai? Chart ya chill? 😄\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo Friday ko bhi app khol ke baithega 📤",
+   "visuals": "Hook title, week list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#stockmarketholiday #nse #nifty50 #stockmarketindia #candleandcosmos",
+   "caption": "Stock market holiday this week: NSE closed on 25 Dec (Christmas) 📅\nIs hafte sirf 4 din market — Tuesday expiry, Thursday supermoon, Friday chhutti.\nUs dost ko bhejo jo Friday ko bhi app khol ke baithega 📤\n\nSources: Kotak Neo, Ventura Securities (NSE calendar)\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-21-4day-week.json",
+   "sources": "NSE/BSE holiday 25 Dec (Kotak Neo, Ventura); Nifty weekly expiry Tue 22 (Ventura; NSE Tuesday expiry); supermoon 24 Dec (Star Walk, Space.com)."
   },
   "post": {
    "pillar": "Education",
    "tags": "edu",
-   "format": "Carousel (6 slides)",
+   "format": "Carousel (8 slides)",
    "title": "Support & Resistance — the floor and the ceiling",
    "slides": [
-    "Support & Resistance: the floor and ceiling of a chart",
-    "Support — where price fell and kept stopping (buyers step in)",
-    "Resistance — where price rose and kept stopping (sellers step in)",
-    "Think zones, not exact lines",
-    "Once broken, roles can flip: old resistance → new support",
-    "Practice: mark 2 zones on any chart at least 3 months old"
+    "Support and resistance: read any chart's floor and ceiling",
+    "Support — a price zone where falls kept stopping, because buyers stepped in",
+    "Resistance — a price zone where rises kept stopping, because sellers stepped in",
+    "Zones, not lines — price rarely turns at the exact same number. Draw a band, not a thin line",
+    "More touches — a zone tested several times gets watched by more traders. It can still break",
+    "Role reversal — once broken, old resistance can act as support, and old support as resistance",
+    "Common mistake — treating a zone as a guarantee. Zones fail often; that's why risk management exists",
+    "Practice — open any chart older than 3 months and mark 2 zones. Learning only, no live levels"
    ],
-   "caption": "The most basic chart-reading tool 🏠\nSave this and practise over the weekend.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "Support and resistance explained for beginners 📊\nEvery chart has a floor and a ceiling — here's how to spot them. The concept only, no levels, no tips.\nSave this and send it to a friend who is learning charts 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#supportandresistance #technicalanalysis #tradingforbeginners #stockmarketindia #candleandcosmos"
   }
  },
  {
@@ -534,20 +546,21 @@
   "reel": {
    "pillar": "Meme",
    "tags": "meme",
-   "title": "Christmas se pehle trader: 'Santa rally aayegi na?'",
-   "hook_text": "Trader ki Christmas wishlist 🎅📈",
+   "title": "Trader ki Christmas wishlist 🎅",
+   "hook_text": "TRADER KI CHRISTMAS WISHLIST",
    "hook_vo": "",
    "beats": [
     "Wish 1: 'Santa, bas ek Santa rally de do'",
-    "Wish 2: 'Stop-loss hit na ho… ya ho bhi toh chhota ho'",
+    "Wish 2: 'Stop-loss hit na ho... ya ho toh chhota ho'",
     "Wish 3: 'Expiry pe premium zero na ho'",
-    "Santa: 'Beta pehle risk management seekh lo' 🎅"
+    "Santa: 'Beta, pehle risk management seekh lo'"
    ],
    "cta": "Aapki wishlist mein kya hai? Comment karo 🎁",
-   "visuals": "Santa hat sticker on chart, letter-writing animation.",
-   "audio": "Jingle-style trending audio",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
-   "caption": "Christmas se pehle trader: 'Santa rally aayegi na?'\nAapki wishlist mein kya hai? Comment karo 🎁\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "visuals": "POV title + wish cards (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #santarally #sharemarketmemes #candleandcosmos",
+   "caption": "Trader Christmas wishlist meme 🎅 (expiry day edition)\nSanta rally, chhota stop-loss, aur premium zero na ho… Santa ka jawab last mein 😂\nAapki wishlist mein kya hai? Comment karo 🎁\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-22-wishlist.json"
   },
   "post": {
    "pillar": "Education",
@@ -555,10 +568,11 @@
    "format": "Single image",
    "title": "What is the Santa Claus Rally?",
    "slides": [
-    "Santa Claus Rally: the last 5 trading days of the year plus the first 2 of the new year. Named in 1972 by Yale Hirsch (Stock Trader's Almanac), based on US market (S&P 500) data."
+    "Santa Claus Rally — the last 5 trading days of the year plus the first 2 of the new year. First recorded by Yale Hirsch in the Stock Trader's Almanac in 1972, from US market data"
    ],
-   "caption": "Heard about the 'Santa rally' every December? 🎅\nIt's a US market calendar pattern — and it doesn't happen every year.\nTomorrow's reel: what does the data say for India?\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "What is the Santa Claus rally? Stock market meaning 🎅\nEvery December someone says 'Santa rally aayegi'. It's a US calendar pattern first recorded in 1972 — and it doesn't show up every year.\nTomorrow's reel: what the data says, including India. Send this to the friend who keeps saying it 📤\n\nSources: Stock Trader's Almanac (via Wikipedia), LPL Financial\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#santarally #santaclausrally #stockmarketindia #nifty50 #candleandcosmos",
+   "sources": "Window (last 5 + first 2 trading days) and Yale Hirsch 1972: Wikipedia (Stock Trader's Almanac), LPL Financial (17 Dec 2026)."
   }
  },
  {
@@ -568,20 +582,22 @@
   "reel": {
    "pillar": "Education",
    "tags": "edu",
-   "title": "Santa Rally: US ka pattern, India mein data kya kehta hai?",
-   "hook_text": "Santa rally sach hai ya bas story? 🎅📊",
-   "hook_vo": "Har December 'Santa rally' ki baat hoti hai. Data kya bolta hai?",
+   "title": "Santa Claus rally explained in Hindi: Nifty mein bhi?",
+   "hook_text": "SANTA RALLY: SACH YA STORY?",
+   "hook_vo": "Har December Santa rally ki baat hoti hai. Data kya kehta hai?",
    "beats": [
-    "Definition: saal ke last 5 + naye saal ke pehle 2 trading days.",
-    "US mein Stock Trader's Almanac ke hisaab se 1950 se average ~1.3% gain — par kai saal negative bhi rahe.",
-    "Nifty ke liye: [FILL from your own historical NSE data — kitne saal positive/negative] (Candle & Cosmos data se)",
-    "Takeaway: pattern history hai, promise nahi."
+    "Definition: saal ke last 5 + naye saal ke pehle 2 trading days",
+    "US S&P 500: 1950 se is window ka average +1.3% — par kai saal girawat bhi",
+    "India: kuch studies ne Nifty mein bhi ye pattern dekha — par har saal nahi",
+    "Pattern history hai, promise nahi. Send CTA"
    ],
-   "cta": "Is saal Santa aayega ya nahi — sirf vibe batao, trade nahi 😄 🎅/🙅",
-   "visuals": "Simple bar chart of yearly outcomes (your data), Santa icon.",
-   "audio": "Festive lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
-   "caption": "Santa Rally: US ka pattern, India mein data kya kehta hai?\nIs saal Santa aayega ya nahi — sirf vibe batao, trade nahi 😄 🎅/🙅\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo kehta hai 'Santa rally pakki hai' 📤",
+   "visuals": "Hook title, definition text, +1.3% stat, India list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#santarally #nifty50 #stockmarketindia #stockmarketeducation #candleandcosmos",
+   "caption": "Santa Claus rally explained in Hindi: kya Nifty mein bhi hoti hai? 🎅\nUS mein 1950 se is 7-din ki window ka average +1.3% — par har saal nahi. India ka data bhi yahi kehta hai: kabhi haan, kabhi na.\nUs dost ko bhejo jo kehta hai 'Santa rally pakki hai' 📤\n\nSources: Stock Trader's Almanac (via Wikipedia), LPL Financial, Wright Research, Saras\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-23-santa-rally.json",
+   "sources": "+1.3% average since 1950 (S&P 500, 7-day window): Wikipedia/Stock Trader's Almanac and LPL Financial (positive share given as 76% vs 78%, so not shown). India: Wright Research (Nifty had the rally in 13 of 16 years, not every year), Saras (IIMB Management Review 2021 study found the effect post-1991)."
   },
   "post": {
    "pillar": "Education",
@@ -589,49 +605,53 @@
    "format": "Single image (quiz)",
    "title": "Quiz: Market holiday",
    "slides": [
-    "Quiz: Is NSE open on 25 Dec 2026? A) Yes B) No C) Half day"
+    "Quiz: Is NSE open on Friday, 25 Dec 2026? A) Yes B) No C) Half day"
    ],
-   "caption": "Easy one 🎄 A, B or C?\nComment below — answer in tomorrow's story.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "Stock market holiday quiz: is NSE open on Christmas? 🎄\nEasy one — A, B or C? Comment your answer 👇 (Hint: Monday's reel had it.)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#stockmarketquiz #stockmarketholiday #nse #stockmarketindia #candleandcosmos"
   }
  },
  {
   "date": "2026-12-24",
   "weekday": "Thu",
-  "events": "Full Moon (6:58 AM IST) — last supermoon of 2026",
+  "events": "Full Moon (6:58 AM IST) — last and largest supermoon of 2026",
   "reel": {
    "pillar": "Cosmos",
    "tags": "cosmos",
-   "title": "Aaj Full Supermoon 🌕 — kya moon market ko hilata hai?",
-   "hook_text": "Aaj 2026 ka last Supermoon hai 🌕… aur researchers ne iss pe market check kiya tha",
-   "hook_vo": "Aaj saal ka aakhri supermoon hai. Aur maano ya na maano — professors ne moon aur stock market pe research ki hai.",
+   "title": "Full moon aur stock market: research kya kehti hai (Supermoon 24 Dec)",
+   "hook_text": "2026 KA SABSE BADA CHAAND",
+   "hook_vo": "Aaj 2026 ka sabse bada aur aakhri supermoon hai. Aur professors ne chaand aur share bazaar par research ki hai.",
    "beats": [
-    "2001–2006: Dichev & Janes (Univ. of Michigan) aur Yuan, Zheng & Zhu ne kai deshon ke markets check kiye.",
-    "Finding: new moon ke aas-paas ke 15 din mein average returns, full moon wale 15 din se zyada — lagbhag double (Dichev & Janes).",
-    "Par khud researcher ne kaha: isse paisa banana mushkil hai — effect chhota hai, noise bahut.",
-    "Candle & Cosmos rule: moon = fun fact. Trade = plan + risk management."
+    "Dichev & Janes (2001): new moon ke aas-paas ke 15 din ka return, full moon wale dinon se ~double",
+    "Yuan, Zheng & Zhu (2006): 48 deshon mein full moon ke aas-paas kam returns",
+    "Baad ki jaanch: ye farq roz ke utaar-chadhaav ke muqable chhota, aur har baar nahi",
+    "Chaand = fun fact, trade = plan. Send CTA"
    ],
-   "cta": "Ye pata tha? 🌕 comment karo agar naya laga.",
-   "visuals": "Real moon footage/timelapse → research paper title cards → simple new-vs-full bar graphic.",
-   "audio": "Cinematic space ambient",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos",
-   "caption": "Aaj Full Supermoon 🌕 — kya moon market ko hilata hai?\nYe pata tha? 🌕 comment karo agar naya laga.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo chaand dekh ke trade karta hai 📤🌕",
+   "visuals": "Hook title, 2x stat, 48 stat, list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#fullmoon #supermoon #marketpsychology #stockmarketindia #candleandcosmos",
+   "caption": "Full moon and stock market: research kya kehti hai? 🌕 (Supermoon, 24 Dec 2026)\nAmavas vs Purnima — 2 studies, 48 desh, aur ek twist.\nUs dost ko bhejo jo chaand dekh ke trade karta hai 📤\n\nSources: Dichev & Janes (2001); Yuan, Zheng & Zhu (2006), Journal of Empirical Finance; CXO Advisory; Space.com, Star Walk\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-24-supermoon.json",
+   "sources": "Dichev & Janes (2001): new-moon 15-day returns ~double full-moon (SOA Risks & Rewards 2002, CXO Advisory). Yuan, Zheng & Zhu (2006, Journal of Empirical Finance): 48 countries, lower returns around full moon, 3-5% a year (LSE Research Online). Later S&P 500 test 1990-2018: small vs volatility, inconsistent (CXO Advisory). Full Moon 24 Dec 01:28 UTC = 06:58 IST, last and largest/closest supermoon of 2026 (Star Walk, Space.com)."
   },
   "post": {
    "pillar": "Cosmos",
    "tags": "cosmos",
-   "format": "Carousel (6 slides)",
+   "format": "Carousel (7 slides)",
    "title": "Full Moon vs New Moon: what the research found",
    "slides": [
-    "Full Moon vs New Moon — what research says about markets",
-    "Study 1: Dichev & Janes — returns in the 15 days around new moons were about 2x those around full moons",
-    "Study 2: Yuan, Zheng & Zhu (2006) — across 48 countries, returns were lower around full moons",
-    "But: the effect is small and daily noise is large",
-    "The researcher himself: you can't get rich trading this — it needs a very long horizon",
-    "Our take: read the data, not superstition"
+    "Full moon vs new moon: what research found about stock returns",
+    "Study 1: Dichev & Janes (2001) — returns in the 15 days around new moons were about double those around full moons",
+    "Study 2: Yuan, Zheng & Zhu (2006) — across 48 countries, returns were lower around full moons, by 3–5% a year",
+    "Why might it happen? — the researchers suggest mood: investors may shun stocks around the full moon",
+    "But: A later test on the S&P 500 (1990–2018) found the gap small next to daily swings, and not consistent",
+    "Sky: Today's Full Moon (6:58 AM IST, 24 Dec) is the last and closest supermoon of 2026",
+    "Our take: Read the data, not superstition. A pattern is not a plan"
    ],
-   "caption": "The moon and the market — not just a meme, actual research 🌕\nThe twist is on the last slide 👀\nSave + share\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
+   "caption": "Full moon vs new moon stock returns: what the research says 🌕\nTwo studies, 48 countries, and a twist on slide 5 👀\nSave this and send it to your most superstitious trader friend 📤\n\nSources: Dichev & Janes (2001); Yuan, Zheng & Zhu (2006), Journal of Empirical Finance; CXO Advisory; Space.com, Star Walk\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#fullmoon #supermoon #marketpsychology #behavioralfinance #candleandcosmos",
+   "sources": "Dichev & Janes (2001): new-moon 15-day returns ~double full-moon (SOA Risks & Rewards 2002, CXO Advisory). Yuan, Zheng & Zhu (2006, Journal of Empirical Finance): 48 countries, lower returns around full moon, 3-5% a year (LSE Research Online). Later S&P 500 test 1990-2018: small vs volatility, inconsistent (CXO Advisory). Full Moon 24 Dec 01:28 UTC = 06:58 IST, last and largest/closest supermoon of 2026 (Star Walk, Space.com)."
   }
  },
  {
@@ -642,35 +662,37 @@
    "pillar": "Meme",
    "tags": "meme",
    "title": "Market band hai… trader ka Christmas",
-   "hook_text": "Market band hai 🎄 Trader: …ab kya karun?",
+   "hook_text": "MARKET BAND HAI. TRADER: AB KYA KARUN?",
    "hook_vo": "",
    "beats": [
-    "10 AM: chart kholta hai — 'Oh, holiday hai'",
-    "12 PM: US futures dekhne lagta hai",
-    "3:30 PM: aadat se 'closing' dekhne ke liye app kholta hai 🫠",
-    "Final: 'Chalo cake kha lete hain' 🍰"
+    "10 AM: chart kholta hai... 'Oh, holiday hai'",
+    "12 PM: purane trades ka P&L teesri baar check karta hai",
+    "3:30 PM: aadat se 'closing' dekhne app kholta hai",
+    "Final: 'Chalo cake kha lete hain'"
    ],
-   "cta": "Merry Christmas traders 🎄 Aaj screen band rakho!",
-   "visuals": "Cosy Christmas stock footage + time stamps.",
-   "audio": "Christmas trending audio",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
-   "caption": "Market band hai… trader ka Christmas\nMerry Christmas traders 🎄 Aaj screen band rakho!\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us trader dost ko bhejo jo aaj bhi app khol ke baitha hai 📤🎄",
+   "visuals": "POV title + time-stamp cards (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #stockmarketholiday #sharemarketmemes #candleandcosmos",
+   "caption": "Stock market holiday meme: trader on Christmas 🎄\nMarket band hai… par app toh khul hi jaata hai 🫠\nUs trader dost ko bhejo jo aaj bhi app khol ke baitha hai 📤\n\nMerry Christmas traders 🎄\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-25-christmas.json"
   },
   "post": {
    "pillar": "Psychology",
    "tags": "psych",
-   "format": "Carousel (6 slides)",
-   "title": "5 lessons from 2026 for every trader",
+   "format": "Carousel (7 slides)",
+   "title": "5 trading lessons from 2026",
    "slides": [
-    "2026 is almost over. 5 lessons to carry into 2027",
-    "1. Position size matters more than your entry",
-    "2. Keep a journal — memory lies",
-    "3. Trading news without rules is gambling",
-    "4. There is no shortcut called 'tips'",
-    "5. Taking a break is also a strategy"
+    "5 trading lessons from 2026 to carry into 2027",
+    "1. Position size — it matters more than your entry. One oversized trade can undo months of work",
+    "2. Keep a journal — memory lies. Your notes show your real habits",
+    "3. News needs rules — trading headlines without a plan is gambling",
+    "4. No shortcut called tips — copying calls skips the learning, and the risk is still yours",
+    "5. Breaks count — stepping away from the screen is also a strategy",
+    "Our take: Which lesson cost you the most this year? Tell us in the comments"
    ],
-   "caption": "A quick Christmas reflection 🎄\nWhat was your biggest trading lesson of 2026? 👇\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
+   "caption": "Trading lessons from 2026: 5 rules for the new year 🎄\nPosition size, journal, news rules, no tips, breaks — which one hit hardest?\nSend this to the friend you trade with 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#tradingpsychology #riskmanagement #tradinglessons #stockmarketindia #candleandcosmos"
   }
  },
  {

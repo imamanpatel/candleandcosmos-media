@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-20-shaadi",
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "POV",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "SHAADI MEIN",
+     "PATA CHALA",
+     "AAP TRADER HO"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "Chacha: 'Kaunsa share lu? Double kab hoga?'"
+   }
+  },
+  {
+   "dur": 2.8,
+   "card": {
+    "type": "text",
+    "text": "Bua: 'Mere bete ne bhi Rs 5,000 lagaye the... sab doob gaye'"
+   }
+  },
+  {
+   "dur": 3.0,
+   "card": {
+    "type": "text",
+    "text": "Trader (andar se): 'Main khud expiry pe premium dhoondh raha hoon'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "Tip nahi milegi, chacha. Us trader dost ko bhejo"
+   }
+  }
+ ]
+}

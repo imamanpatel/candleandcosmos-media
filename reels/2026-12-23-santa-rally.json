@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-23-santa-rally",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "santa",
+  "rally",
+  "1.3%",
+  "nifty",
+  "data",
+  "promise",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "SANTA RALLY",
+   "vo": "हर दिसंबर सांता रैली की बात होती है। डेटा क्या कहता है?",
+   "cap": "Har December Santa rally ki baat hoti hai. Data kya kehta hai?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "SANTA RALLY",
+     "SACH YA",
+     "STORY?"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "सांता रैली मतलब साल के आख़िरी पाँच और नए साल के पहले दो ट्रेडिंग दिन।",
+   "cap": "Santa rally matlab saal ke aakhri 5 aur naye saal ke pehle 2 trading days.",
+   "card": {
+    "type": "text",
+    "text": "Last 5 days of the year + first 2 of the new year",
+    "sub": "7 trading days"
+   }
+  },
+  {
+   "vo": "अमेरिका में उन्नीस सौ पचास से इन सात दिनों का औसत, एक दशमलव तीन प्रतिशत की बढ़त। पर कई साल ये गिरावट में भी गए।",
+   "cap": "America mein 1950 se in 7 dinon ka average +1.3%. Par kai saal ye girawat mein bhi gaye.",
+   "card": {
+    "type": "stat",
+    "value": "+1.3%",
+    "tone": "up",
+    "label": "US S&P 500 average in this window, since 1950"
+   }
+  },
+  {
+   "vo": "भारत में भी कुछ स्टडीज़ ने निफ़्टी में ये पैटर्न देखा है, पर हर साल नहीं।",
+   "cap": "India mein bhi kuch studies ne Nifty mein ye pattern dekha hai, par har saal nahi.",
+   "card": {
+    "type": "list",
+    "title": "India mein?",
+    "items": [
+     "Studies: Nifty mein bhi dikha",
+     "Par har saal nahi"
+    ]
+   }
+  },
+  {
+   "vo": "पैटर्न इतिहास है, वादा नहीं। ये रील उस दोस्त को भेजो जो कहता है, सांता रैली पक्की है।",
+   "cap": "Pattern itihaas hai, vaada nahi. Ye reel us dost ko bhejo jo kehta hai, Santa rally pakki hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Pattern history hai, promise nahi"
+   }
+  }
+ ]
+}

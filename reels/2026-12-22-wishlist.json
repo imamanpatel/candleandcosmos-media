@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-22-wishlist",
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "POV · EXPIRY DAY",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "TRADER KI",
+     "CHRISTMAS",
+     "WISHLIST"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "dur": 2.4,
+   "card": {
+    "type": "text",
+    "text": "Wish 1: 'Santa, bas ek Santa rally de do'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "Wish 2: 'Stop-loss hit na ho... ya ho toh chhota ho'"
+   }
+  },
+  {
+   "dur": 2.4,
+   "card": {
+    "type": "text",
+    "text": "Wish 3: 'Expiry pe premium zero na ho'"
+   }
+  },
+  {
+   "dur": 2.8,
+   "card": {
+    "type": "lesson",
+    "text": "Santa: 'Beta, pehle risk management seekh lo'"
+   }
+  }
+ ]
+}

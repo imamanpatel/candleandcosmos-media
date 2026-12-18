@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-19-recap",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "it",
+  "pharma",
+  "nifty",
+  "sensex",
+  "crude",
+  "expiry",
+  "supermoon",
+  "christmas",
+  "prediction",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "HAFTE KA HISAAB · 14–18 DEC",
+   "vo": "एक ही हफ़्ते में आईटी चार दशमलव चार प्रतिशत गिरा, और फ़ार्मा चार दशमलव नौ प्रतिशत चढ़ा।",
+   "cap": "Ek hi hafte mein IT 4.4% gira, aur Pharma 4.9% chadha.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "IT -4.4%",
+     "PHARMA +4.9%",
+     "EK HI HAFTA"
+    ],
+    "colors": [
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "निफ़्टी हफ़्ते में शून्य दशमलव आठ प्रतिशत नीचे, और सेंसेक्स एक दशमलव एक प्रतिशत नीचे।",
+   "cap": "Nifty hafte mein 0.8% neeche, aur Sensex 1.1% neeche.",
+   "card": {
+    "type": "table",
+    "title": "Hafte ka close",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "-0.8%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "-1.1%",
+      "tone": "down"
+     },
+     {
+      "label": "Nifty Pharma",
+      "value": "top",
+      "change": "+4.9%",
+      "tone": "up"
+     },
+     {
+      "label": "Nifty IT",
+      "value": "bottom",
+      "change": "-4.4%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE / BSE · week to 18 Dec"
+   }
+  },
+  {
+   "vo": "बड़ी ख़बर, कच्चा तेल हफ़्ते में पाँच प्रतिशत से ज़्यादा चढ़ा।",
+   "cap": "Badi khabar: crude oil hafte mein 5% se zyada chadha.",
+   "card": {
+    "type": "list",
+    "title": "Badi khabar",
+    "items": [
+     "Brent crude: week 5%+ upar, ~$89",
+     "Wajah: Middle East mein tanker attacks"
+    ]
+   }
+  },
+  {
+   "vo": "अगले हफ़्ते सिर्फ़ चार दिन बाज़ार, शुक्रवार को क्रिसमस की छुट्टी।",
+   "cap": "Agle hafte sirf 4 din market, Friday ko Christmas ki chhutti.",
+   "card": {
+    "type": "list",
+    "title": "Agle hafte",
+    "items": [
+     "Tue 22: Nifty expiry",
+     "Thu 24: Supermoon",
+     "Fri 25: Christmas, market band"
+    ]
+   }
+  },
+  {
+   "vo": "ये हिसाब है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो पूरे हफ़्ते मार्केट मिस कर गया।",
+   "cap": "Ye hisaab hai, prediction nahi. Us dost ko bhejo jo poore hafte market miss kar gaya.",
+   "card": {
+    "type": "lesson",
+    "text": "Hisaab hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}

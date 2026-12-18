@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-25-christmas",
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "POV · 25 DEC",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "MARKET BAND",
+     "HAI. TRADER:",
+     "AB KYA KARUN?"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "dur": 2.4,
+   "card": {
+    "type": "text",
+    "text": "10 AM: chart kholta hai... 'Oh, holiday hai'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "12 PM: purane trades ka P&L teesri baar check karta hai"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "3:30 PM: aadat se 'closing' dekhne app kholta hai"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "'Chalo cake kha lete hain.' Merry Christmas"
+   }
+  }
+ ]
+}
