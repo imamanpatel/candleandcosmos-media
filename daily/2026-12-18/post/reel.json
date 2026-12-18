@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-18-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "psu",
+  "nifty",
+  "fdi",
+  "pharma",
+  "fii",
+  "dii",
+  "realty",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 18 DEC",
+   "vo": "पीएसयू बैंक तीन प्रतिशत उछले, पर निफ़्टी सिर्फ़ शून्य दशमलव दो सात प्रतिशत। क्यों?",
+   "cap": "PSU bank 3% uchhle, par Nifty sirf 0.27%. Kyun?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "PSU BANK +3.1%",
+     "NIFTY +0.27%",
+     "KYUN?"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "चारों इंडेक्स हरे निशान में बंद हुए।",
+   "cap": "Chaaron index hare nishaan mein band huye.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "tone": "up"
+     },
+     {
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "tone": "up"
+     },
+     {
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "tone": "up"
+     },
+     {
+      "label": "Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "tone": "up"
+     }
+    ],
+    "note": "NSE / BSE · 18 Dec 2026"
+   }
+  },
+  {
+   "vo": "एफ़डीआई सीमा की ख़बर से पीएसयू बैंक चढ़े, फ़ार्मा, आईटी में ख़रीदारी, पर तेल और ऑक्शन ने बढ़त घटाई।",
+   "cap": "FDI seema ki khabar se PSU bank chadhe, Pharma, IT mein kharidari, par tel aur auction ne badhat ghatayi.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": [
+     "PSU banks: FDI 49% report",
+     "Pharma + IT: buying",
+     "Crude + auction: gains ghate"
+    ]
+   }
+  },
+  {
+   "vo": "एफ़आईआई ने करीब इकतालीस सौ करोड़ ख़रीदे, डीआईआई हल्के बिकवाल। रियल्टी सबसे कमज़ोर।",
+   "cap": "FII ne kareeb 4,100 crore kharide, DII halke bikwaal. Realty sabse kamzor.",
+   "card": {
+    "type": "table",
+    "title": "Paisa + sectors",
+    "rows": [
+     {
+      "label": "FII (Rs cr)",
+      "value": "",
+      "change": "+4,126",
+      "tone": "up"
+     },
+     {
+      "label": "DII (Rs cr)",
+      "value": "",
+      "change": "-151",
+      "tone": "down"
+     },
+     {
+      "label": "Top: PSU Bank",
+      "value": "",
+      "change": "+3.13%",
+      "tone": "up"
+     },
+     {
+      "label": "Weakest: Realty",
+      "value": "",
+      "change": "-1.8%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE provisional · 18 Dec 2026"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, market mein kya hua.",
+   "card": {
+    "type": "lesson",
+    "text": "Khabar hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}
