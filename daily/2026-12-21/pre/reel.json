@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-21-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "gift",
+  "nifty",
+  "nasdaq",
+  "nikkei",
+  "fii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 21 DEC",
+   "vo": "शुक्रवार रात नैस्डैक एक दशमलव नौ प्रतिशत उछला, और गिफ़्ट निफ़्टी ऊपर है।",
+   "cap": "Shukravar raat Nasdaq 1.9% uchhla, aur GIFT Nifty upar hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "NASDAQ +1.9%",
+     "GIFT NIFTY",
+     "+0.3%"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      52,
+      211,
+      153
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "गिफ़्ट निफ़्टी शून्य दशमलव तीन प्रतिशत ऊपर, डाउ और निक्केई एक दशमलव दो प्रतिशत ऊपर, और ब्रेंट साढ़े नब्बे डॉलर के पास।",
+   "cap": "GIFT Nifty 0.3% upar, Dow aur Nikkei 1.2% upar, aur Brent $90.5 ke paas.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {
+      "label": "GIFT Nifty",
+      "value": "~25,800",
+      "change": "+0.3%",
+      "tone": "up"
+     },
+     {
+      "label": "Dow (Fri)",
+      "value": "49,575",
+      "change": "+1.2%",
+      "tone": "up"
+     },
+     {
+      "label": "Nasdaq (Fri)",
+      "value": "24,888",
+      "change": "+1.9%",
+      "tone": "up"
+     },
+     {
+      "label": "Nikkei (live)",
+      "value": "61,000+",
+      "change": "+1.2%",
+      "tone": "up"
+     },
+     {
+      "label": "Brent",
+      "value": "~$90.5",
+      "change": "",
+      "tone": "flat"
+     },
+     {
+      "label": "USD/INR (Fri)",
+      "value": "~92.4",
+      "change": "",
+      "tone": "flat"
+     }
+    ],
+    "note": "GIFT Nifty, Nikkei, Brent ~7:40 AM IST · rest: Fri close"
+   }
+  },
+  {
+   "vo": "ख़बरें: एफ़आईआई ने पिछले हफ़्ते दस हज़ार करोड़ से ज़्यादा ख़रीदे, बैंक ऑफ़ जापान की नई दर आज से लागू, और संसद सत्र शुरू।",
+   "cap": "Khabrein: FII ne pichhle hafte Rs 10,000 cr se zyada kharide, Bank of Japan ki nayi dar aaj se laagu, aur Sansad satra shuru.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": [
+     "FII week: +Rs 10,393 cr",
+     "BoJ rate 1.5% from today",
+     "Parliament session starts"
+    ]
+   }
+  },
+  {
+   "vo": "कल निफ़्टी एक्सपायरी, बुधवार अमेरिकी महंगाई डेटा। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Kal Nifty expiry, Budhvaar US mehngai data. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Kal Nifty expiry, Budh US inflation. Mood: positive cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
