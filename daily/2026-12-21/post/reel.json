@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-21-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "psu",
+  "nifty",
+  "crude",
+  "pharma",
+  "fii",
+  "dii",
+  "it",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 21 DEC",
+   "vo": "पीएसयू बैंक चार दशमलव तीन प्रतिशत टूटे, निफ़्टी शून्य दशमलव छह पाँच प्रतिशत नीचे। क्यों?",
+   "cap": "PSU bank 4.3% toote, Nifty 0.65% neeche. Kyun?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "PSU BANK -4.3%",
+     "NIFTY -0.65%",
+     "KYUN?"
+    ],
+    "colors": [
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "चारों इंडेक्स लाल निशान में, बैंक निफ़्टी डेढ़ प्रतिशत से ज़्यादा गिरा।",
+   "cap": "Chaaron index laal nishaan mein, Bank Nifty 1.5% se zyada gira.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,562.55",
+      "change": "-0.65%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "83,277.82",
+      "change": "-0.45%",
+      "tone": "down"
+     },
+     {
+      "label": "Bank Nifty",
+      "value": "62,906.95",
+      "change": "-1.57%",
+      "tone": "down"
+     },
+     {
+      "label": "Midcap 100",
+      "value": "",
+      "change": "-1.29%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE / BSE · 21 Dec 2026"
+   }
+  },
+  {
+   "vo": "साइबर घटना की ख़बर से पीएसयू बैंक गिरे, तेल और यील्ड ऊँचे रहे, फ़ार्मा, मेटल में बिकवाली।",
+   "cap": "Cyber ghatna ki khabar se PSU bank gire, tel aur yield oonche rahe, Pharma, Metal mein bikwaali.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": [
+     "PSU banks: cyber scare",
+     "Crude + US yields up",
+     "Pharma + Metal: selling"
+    ]
+   }
+  },
+  {
+   "vo": "एफ़आईआई ने करीब चौरानवे सौ करोड़ बेचे, डीआईआई ने करीब सतहत्तर सौ करोड़ ख़रीदे। सिर्फ़ आईटी हरा।",
+   "cap": "FII ne kareeb 9,400 crore beche, DII ne kareeb 7,700 crore kharide. Sirf IT hara.",
+   "card": {
+    "type": "table",
+    "title": "Paisa + sectors",
+    "rows": [
+     {
+      "label": "FII (Rs cr)",
+      "value": "",
+      "change": "-9,430",
+      "tone": "down"
+     },
+     {
+      "label": "DII (Rs cr)",
+      "value": "",
+      "change": "+7,655",
+      "tone": "up"
+     },
+     {
+      "label": "Top: IT",
+      "value": "",
+      "change": "+0.15%",
+      "tone": "up"
+     },
+     {
+      "label": "Weakest: PSU Bank",
+      "value": "",
+      "change": "-4.30%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE provisional · 21 Dec 2026"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, market mein kya hua.",
+   "card": {
+    "type": "lesson",
+    "text": "Khabar hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}
