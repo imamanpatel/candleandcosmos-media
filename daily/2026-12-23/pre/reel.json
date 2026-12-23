@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-23-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "brent",
+  "nasdaq",
+  "gift",
+  "nifty",
+  "fii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 23 DEC",
+   "vo": "रात में ब्रेंट तीन दशमलव छह प्रतिशत चढ़ा, नैस्डैक एक दशमलव एक प्रतिशत गिरा, और गिफ़्ट निफ़्टी सपाट।",
+   "cap": "Raat mein Brent 3.6% chadha, Nasdaq 1.1% gira, aur GIFT Nifty flat.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "BRENT +3.6%",
+     "NASDAQ -1.1%",
+     "GIFT NIFTY FLAT"
+    ],
+    "colors": [
+     [
+      251,
+      191,
+      36
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "डाउ सपाट, निक्केई नीचे, ब्रेंट चौरानवे डॉलर के पास, रुपया बानवे दशमलव आठ।",
+   "cap": "Dow flat, Nikkei neeche, Brent $94 ke paas, rupaya 92.8.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {
+      "label": "GIFT Nifty",
+      "value": "~25,475",
+      "change": "flat",
+      "tone": "flat"
+     },
+     {
+      "label": "Dow (Tue)",
+      "value": "49,781",
+      "change": "-0.04%",
+      "tone": "flat"
+     },
+     {
+      "label": "Nasdaq (Tue)",
+      "value": "24,746",
+      "change": "-1.08%",
+      "tone": "down"
+     },
+     {
+      "label": "Nikkei (Tue)",
+      "value": "61,014",
+      "change": "-0.69%",
+      "tone": "down"
+     },
+     {
+      "label": "Brent (Tue)",
+      "value": "$93.90",
+      "change": "+3.6%",
+      "tone": "flat"
+     },
+     {
+      "label": "USD/INR (Tue)",
+      "value": "92.79",
+      "change": "",
+      "tone": "flat"
+     }
+    ],
+    "note": "GIFT Nifty ~7:35 AM IST · rest: Tue close"
+   }
+  },
+  {
+   "vo": "ख़बरें: अमेरिका में चिप निर्यात रोक का बिल पास, खाड़ी में टैंकर हमले, और एफ़आईआई ने पच्चीस सौ करोड़ से ज़्यादा बेचे।",
+   "cap": "Khabrein: US mein chip export rok ka bill paas, Gulf mein tanker hamle, aur FII ne Rs 2,500 cr se zyada beche.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": [
+     "US chip curb bill passed",
+     "Gulf tanker attacks: oil up",
+     "FII sold Rs 2,534 cr (Tue)"
+    ]
+   }
+  },
+  {
+   "vo": "आज रात अमेरिकी महंगाई डेटा। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Aaj raat US mehngai data. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Aaj raat US PCE data, Shukravar chhutti. Mood: weak cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
