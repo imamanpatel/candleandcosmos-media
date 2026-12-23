@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-23-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "nifty",
+  "it",
+  "crude",
+  "realty",
+  "auto",
+  "smallcap",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 23 DEC",
+   "vo": "निफ़्टी शून्य दशमलव दो चार प्रतिशत ऊपर, पर आईटी एक दशमलव दो आठ प्रतिशत टूटा। क्यों?",
+   "cap": "Nifty 0.24% upar, par IT 1.28% toota. Kyun?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "NIFTY +0.24%",
+     "PAR IT -1.28%",
+     "KYUN?"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "चारों इंडेक्स हरे निशान में बंद हुए, पर बढ़त हल्की रही।",
+   "cap": "Chaaron index hare nishaan mein band huye, par badhat halki rahi.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,526.00",
+      "change": "+0.24%",
+      "tone": "up"
+     },
+     {
+      "label": "Sensex",
+      "value": "82,965.33",
+      "change": "+0.16%",
+      "tone": "up"
+     },
+     {
+      "label": "Bank Nifty",
+      "value": "",
+      "change": "+0.40%",
+      "tone": "up"
+     },
+     {
+      "label": "Midcap 100",
+      "value": "",
+      "change": "+0.30%",
+      "tone": "up"
+     }
+    ],
+    "note": "NSE / BSE · 23 Dec 2026"
+   }
+  },
+  {
+   "vo": "कच्चा तेल गिरा तो राहत मिली, आईटी में बिकवाली रही, और रियल्टी, ऑटो, पीएसयू बैंकों में ख़रीदारी हुई।",
+   "cap": "Kachcha tel gira to raahat mili, IT mein bikwaali rahi, aur Realty, Auto, PSU banks mein kharidaari hui.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": [
+     "Crude gira: raahat",
+     "IT: bikwaali",
+     "Realty + Auto: buying"
+    ]
+   }
+  },
+  {
+   "vo": "स्मॉलकैप सौ एक दशमलव दो दो प्रतिशत चढ़ा। रियल्टी सबसे आगे, आईटी सबसे पीछे।",
+   "cap": "Smallcap 100 1.22% chadha. Realty sabse aage, IT sabse peeche.",
+   "card": {
+    "type": "table",
+    "title": "Sectors + broader",
+    "rows": [
+     {
+      "label": "Smallcap 100",
+      "value": "",
+      "change": "+1.22%",
+      "tone": "up"
+     },
+     {
+      "label": "Top: Realty",
+      "value": "",
+      "change": "+1.02%",
+      "tone": "up"
+     },
+     {
+      "label": "Weakest: IT",
+      "value": "",
+      "change": "-1.28%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE · 23 Dec 2026"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, आज मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, aaj market mein kya hua.",
+   "card": {
+    "type": "lesson",
+    "text": "Khabar hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}
