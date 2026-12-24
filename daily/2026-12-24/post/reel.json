@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-24-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["sensex", "nifty", "it", "fmcg", "fed", "bank", "prediction"],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 24 DEC",
+   "vo": "सेंसेक्स सात सौ छियासी अंक टूटा, और आईटी दो दशमलव तीन आठ प्रतिशत गिरा। क्यों?",
+   "cap": "Sensex 786 ank toota, aur IT 2.38% gira. Kyun?",
+   "card": {"type": "title", "lines": ["SENSEX -786 PTS", "IT -2.38%", "KYUN?"],
+            "colors": [[248, 113, 113], [248, 113, 113], [108, 184, 255]]}
+  },
+  {
+   "vo": "निफ़्टी और सेंसेक्स क़रीब एक प्रतिशत गिरे, बैंक निफ़्टी लगभग सपाट रहा।",
+   "cap": "Nifty aur Sensex kareeb 1% gire, Bank Nifty lagbhag sapaat raha.",
+   "card": {"type": "table", "title": "Closing", "rows": [
+     {"label": "Nifty 50", "value": "25,280.40", "change": "-0.96%", "tone": "down"},
+     {"label": "Sensex", "value": "82,179.20", "change": "-0.95%", "tone": "down"},
+     {"label": "Bank Nifty", "value": "62,977.10", "change": "-0.02%", "tone": "down"},
+     {"label": "Midcap 100", "value": "", "change": "-0.94%", "tone": "down"}],
+    "note": "NSE / BSE · 24 Dec 2026"}
+  },
+  {
+   "vo": "अमेरिका में महँगाई से फ़ेड रेट बढ़ने का डर, आईटी और एफ़एमसीजी में बिकवाली, और महँगा कच्चा तेल।",
+   "cap": "America mein mehngai se Fed rate badhne ka dar, IT aur FMCG mein bikwaali, aur mehnga kachcha tel.",
+   "card": {"type": "list", "title": "Kyun hila market",
+            "items": ["US mehngai: Fed ka dar", "IT + FMCG: bikwaali", "Mehnga crude"]}
+  },
+  {
+   "vo": "सारे सेक्टर लाल रहे। बैंक सबसे मज़बूत, आईटी सबसे कमज़ोर।",
+   "cap": "Saare sector laal rahe. Bank sabse mazboot, IT sabse kamzor.",
+   "card": {"type": "table", "title": "Sectors", "rows": [
+     {"label": "Top: Bank", "value": "", "change": "-0.02%", "tone": "down"},
+     {"label": "FMCG", "value": "", "change": "-2.09%", "tone": "down"},
+     {"label": "Weakest: IT", "value": "", "change": "-2.38%", "tone": "down"}],
+    "note": "NSE · 24 Dec 2026"}
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, आज मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, aaj market mein kya hua.",
+   "card": {"type": "lesson", "text": "Khabar hai, prediction nahi. Dost ko bhejo"}
+  }
+ ]
+}
