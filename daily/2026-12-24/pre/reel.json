@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-24-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "dow",
+  "brent",
+  "gift",
+  "nifty",
+  "fii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 24 DEC",
+   "vo": "रात में डाउ फिर पचास हज़ार के पार, ब्रेंट साढ़े तीन प्रतिशत गिरा, पर गिफ़्ट निफ़्टी हल्का नीचे।",
+   "cap": "Raat mein Dow phir 50,000 ke paar, Brent 3.5% gira, par GIFT Nifty halka neeche.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "DOW 50,000 PAAR",
+     "BRENT -3.5%",
+     "GIFT NIFTY -0.2%"
+    ],
+    "colors": [
+     [
+      52,
+      211,
+      153
+     ],
+     [
+      251,
+      191,
+      36
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "नैस्डैक एक दशमलव एक प्रतिशत ऊपर, निक्केई हरा, और रुपया बानवे दशमलव आठ पाँच।",
+   "cap": "Nasdaq 1.1% upar, Nikkei hara, aur rupaya 92.85.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {
+      "label": "GIFT Nifty",
+      "value": "~25,490",
+      "change": "-0.2%",
+      "tone": "down"
+     },
+     {
+      "label": "Dow (Wed)",
+      "value": "50,106",
+      "change": "+0.65%",
+      "tone": "up"
+     },
+     {
+      "label": "Nasdaq (Wed)",
+      "value": "25,029",
+      "change": "+1.14%",
+      "tone": "up"
+     },
+     {
+      "label": "Nikkei (live)",
+      "value": "",
+      "change": "up",
+      "tone": "up"
+     },
+     {
+      "label": "Brent (Wed)",
+      "value": "$90.65",
+      "change": "-3.5%",
+      "tone": "flat"
+     },
+     {
+      "label": "USD/INR (Wed)",
+      "value": "92.85",
+      "change": "",
+      "tone": "flat"
+     }
+    ],
+    "note": "GIFT Nifty, Nikkei ~7 AM IST · rest: Wed close"
+   }
+  },
+  {
+   "vo": "ख़बरें: अमेरिका चीन युद्धविराम छह महीने बढ़ा, अमेरिकी महंगाई तीन दशमलव आठ प्रतिशत, और एफ़आईआई की हल्की ख़रीदारी।",
+   "cap": "Khabrein: US-China truce 6 mahine badha, US mehngai 3.8%, aur FII ki halki kharidari.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": [
+     "US-China truce: +6 months",
+     "US PCE inflation 3.8%",
+     "FII net buy Rs 14 cr (Wed)"
+    ]
+   }
+  },
+  {
+   "vo": "कल क्रिसमस की छुट्टी। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Kal Christmas ki chhutti. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Kal Christmas chhutti, aaj hafte ka aakhri session. Mood: mixed cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
