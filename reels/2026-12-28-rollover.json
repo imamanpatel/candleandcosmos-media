@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-28-rollover",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "rollover",
+  "expiry",
+  "december",
+  "january",
+  "contract",
+  "kharcha",
+  "signal",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "EXPIRY WEEK · 28 DEC",
+   "vo": "इस हफ़्ते आप रोलओवर शब्द बहुत सुनोगे। मतलब क्या है?",
+   "cap": "Is hafte aap 'rollover' shabd bahut sunoge. Matlab kya hai?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "ROLLOVER",
+     "KYA HOTA",
+     "HAI?"
+    ],
+    "colors": [
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दिसंबर के फ़्यूचर्स और ऑप्शंस, उनतीस दिसंबर मंगलवार को एक्सपायर होंगे।",
+   "cap": "December ke futures aur options, 29 December Tuesday ko expire honge.",
+   "card": {
+    "type": "text",
+    "text": "29 Dec",
+    "sub": "December F&O expiry (Tuesday)"
+   }
+  },
+  {
+   "vo": "रोलओवर मतलब, दिसंबर का कॉन्ट्रैक्ट बंद करो, और वही पोज़िशन जनवरी के कॉन्ट्रैक्ट में ले लो।",
+   "cap": "Rollover matlab: December ka contract band karo, aur wahi position January ke contract mein le lo.",
+   "card": {
+    "type": "list",
+    "title": "Rollover =",
+    "items": [
+     "Dec contract band",
+     "Jan contract shuru",
+     "Position chalti rahe"
+    ]
+   }
+  },
+  {
+   "vo": "पर इसमें दो ट्रेड का ख़र्चा लगता है, और रोलओवर डेटा सिर्फ़ एक इशारा है, सिग्नल नहीं।",
+   "cap": "Par ismein 2 trade ka kharcha lagta hai, aur rollover data sirf ek ishaara hai, signal nahi.",
+   "card": {
+    "type": "list",
+    "title": "Dhyan rakho",
+    "items": [
+     "2 trades ka kharcha",
+     "Dec-Jan price ka farq",
+     "Data = hint, signal nahi"
+    ]
+   }
+  },
+  {
+   "vo": "ये रील उस दोस्त को भेजो जो एक्सपायरी वीक में कन्फ़्यूज़ रहता है।",
+   "cap": "Ye reel us dost ko bhejo jo expiry week mein confuse rehta hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Pehle samjho. Dost ko bhejo"
+   }
+  }
+ ]
+}

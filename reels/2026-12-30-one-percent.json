@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-30-one-percent",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "1%",
+  "risk",
+  "loss",
+  "account",
+  "1,000",
+  "stop-loss",
+  "90%",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "RISK RULE",
+   "vo": "लगातार दस लॉस आएँ, फिर भी अकाउंट ज़िंदा रहे। ये है एक प्रतिशत का नियम।",
+   "cap": "Lagatar 10 loss aayein, phir bhi account zinda rahe. Ye hai 1% ka niyam.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "10 LOSS",
+     "LAGATAR?",
+     "ACCOUNT ZINDA"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      52,
+      211,
+      153
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "किसी एक ट्रेड में, कुल पूँजी का ज़्यादा से ज़्यादा एक प्रतिशत रिस्क।",
+   "cap": "Kisi ek trade mein, kul poonji ka zyada se zyada 1% risk.",
+   "card": {
+    "type": "stat",
+    "value": "1%",
+    "label": "max risk per trade, of total capital"
+   }
+  },
+  {
+   "vo": "एक लाख की पूँजी पर, एक ट्रेड में अधिकतम एक हज़ार रुपये का रिस्क।",
+   "cap": "1 lakh ki poonji par, ek trade mein adhiktam 1,000 rupaye ka risk.",
+   "card": {
+    "type": "stat",
+    "value": "Rs 1,000",
+    "label": "max risk on Rs 1,00,000 capital"
+   }
+  },
+  {
+   "vo": "रिस्क मतलब एंट्री और स्टॉप लॉस का फ़र्क, गुणा क्वांटिटी। दस लॉस के बाद भी, लगभग नब्बे प्रतिशत पूँजी बची रहती है।",
+   "cap": "Risk matlab entry aur stop-loss ka farq, guna quantity. 10 loss ke baad bhi, lagbhag 90% poonji bachi rehti hai.",
+   "card": {
+    "type": "text",
+    "text": "Risk = (entry - stop-loss) x qty",
+    "sub": "10 loss ke baad bhi ~90% capital bachi"
+   }
+  },
+  {
+   "vo": "ये रील उस दोस्त को भेजो जो एक ही ट्रेड में सब लगा देता है।",
+   "cap": "Ye reel us dost ko bhejo jo ek hi trade mein sab laga deta hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Risk pehle fix. Dost ko bhejo"
+   }
+  }
+ ]
+}

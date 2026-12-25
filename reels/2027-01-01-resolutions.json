@@ -1,0 +1,77 @@
+{
+ "id": "2027-01-01-resolutions",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "2027",
+  "journal",
+  "max-loss",
+  "tips",
+  "1%",
+  "risk",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "HAPPY NEW YEAR 2027",
+   "vo": "दो हज़ार सत्ताईस के रेज़ोल्यूशन, जिम वाले नहीं, ट्रेडर वाले। और जो सच में निभ सकें।",
+   "cap": "2027 ke resolutions: gym wale nahi, trader wale. Aur jo sach mein nibh sakein.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "GYM WALE",
+     "NAHI,",
+     "TRADER WALE"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "हर ट्रेड के बाद तीन लाइन का जर्नल। दिन की मैक्सिमम लॉस लिमिट पहले से तय। और टिप्स ग्रुप्स से बाहर।",
+   "cap": "Har trade ke baad 3 line ka journal. Din ki max-loss limit pehle se tay. Aur tips groups se bahar.",
+   "card": {
+    "type": "list",
+    "title": "2027 resolutions",
+    "items": [
+     "Har trade: 3 line journal",
+     "Max-loss: pehle se tay",
+     "Tips groups se exit"
+    ]
+   }
+  },
+  {
+   "vo": "और किसी एक ट्रेड में, पूँजी का ज़्यादा से ज़्यादा एक प्रतिशत रिस्क।",
+   "cap": "Aur kisi ek trade mein, poonji ka zyada se zyada 1% risk.",
+   "card": {
+    "type": "stat",
+    "value": "1%",
+    "label": "max risk per trade"
+   }
+  },
+  {
+   "vo": "छोटे नियम जो रोज़ निभें, वही साल बदलते हैं। ये रील उस दोस्त को भेजो जिसके साथ ट्रेड करते हो।",
+   "cap": "Chhote niyam jo roz nibhein, wahi saal badalte hain. Ye reel us dost ko bhejo jiske saath trade karte ho.",
+   "card": {
+    "type": "lesson",
+    "text": "Chhote niyam, bada saal. Dost ko bhejo"
+   }
+  }
+ ]
+}

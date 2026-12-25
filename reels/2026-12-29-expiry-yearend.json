@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-29-expiry-yearend",
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "MONTHLY EXPIRY · 29 DEC",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "MONTHLY EXPIRY",
+     "+ SAAL KA",
+     "LAST HAFTA"
+    ],
+    "colors": [
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "9:15 AM: 'Saal ka end profit se karunga'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "text",
+    "text": "12:30 PM: 'Breakeven bhi chalega'"
+   }
+  },
+  {
+   "dur": 2.8,
+   "card": {
+    "type": "text",
+    "text": "3:30 PM: 'Naye saal se pakka discipline'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "Kis stage pe ho? Dost ko bhejo"
+   }
+  }
+ ]
+}

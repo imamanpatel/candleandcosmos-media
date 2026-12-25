@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-31-year-review",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "2026",
+  "nifty",
+  "rbi",
+  "repo",
+  "pharma",
+  "15%",
+  "risk",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "2026 · YEAR IN REVIEW",
+   "vo": "दो हज़ार छब्बीस में निफ़्टी लगभग पंद्रह प्रतिशत गिरा, और फिर ज़्यादातर वापस आ गया।",
+   "cap": "2026 mein Nifty lagbhag 15% gira, aur phir zyadatar wapas aa gaya.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "26,130",
+     "22,232",
+     "25,280"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      52,
+      211,
+      153
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "शुरुआत छब्बीस हज़ार एक सौ तीस, आठ अक्टूबर को बाईस हज़ार दो सौ बत्तीस, और चौबीस दिसंबर को पच्चीस हज़ार दो सौ अस्सी।",
+   "cap": "Shuruaat 26,130, 8 October ko 22,232, aur 24 December ko 25,280.",
+   "card": {
+    "type": "table",
+    "title": "Nifty 50 · 2026",
+    "rows": [
+     {
+      "label": "31 Dec 2025",
+      "value": "26,129.60",
+      "change": "start",
+      "tone": "flat"
+     },
+     {
+      "label": "8 Oct low",
+      "value": "22,231.80",
+      "change": "-14.9%",
+      "tone": "down"
+     },
+     {
+      "label": "24 Dec",
+      "value": "25,280.40",
+      "change": "-3.3%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE closes · % vs 2025 close"
+   }
+  },
+  {
+   "vo": "आरबीआई ने अक्टूबर और दिसंबर में रेपो रेट बढ़ाया, अब छह प्रतिशत। और फ़ार्मा तीस प्रतिशत से ज़्यादा चढ़ा।",
+   "cap": "RBI ne October aur December mein repo rate badhaya, ab 6%. Aur Pharma 30% se zyada chadha.",
+   "card": {
+    "type": "list",
+    "title": "Saal ki khabrein",
+    "items": [
+     "Oct: repo 5.50% (+0.25)",
+     "4 Dec: repo 6% (+0.50)",
+     "Pharma: 30%+ upar"
+    ]
+   }
+  },
+  {
+   "vo": "सबक, इंडेक्स भी पंद्रह प्रतिशत गिर सकता है, रिस्क पहले तय करो। हिसाब है, प्रेडिक्शन नहीं।",
+   "cap": "Sabak: index bhi 15% gir sakta hai, risk pehle tay karo. Hisaab hai, prediction nahi.",
+   "card": {
+    "type": "lesson",
+    "text": "Index bhi 15% girta hai. Risk pehle"
+   }
+  },
+  {
+   "vo": "आपका दो हज़ार छब्बीस, एक इमोजी में? कमेंट करो।",
+   "cap": "Aapka 2026, ek emoji mein? Comment karo.",
+   "card": {
+    "type": "text",
+    "text": "Aapka 2026 ek emoji mein?",
+    "sub": "Comment karo"
+   }
+  }
+ ]
+}

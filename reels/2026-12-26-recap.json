@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-26-recap",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "sensex",
+  "nifty",
+  "pharma",
+  "realty",
+  "fed",
+  "fii",
+  "expiry",
+  "prediction",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "HAFTE KA HISAAB · 21–24 DEC",
+   "vo": "सिर्फ़ चार दिन के हफ़्ते में सेंसेक्स चौदह सौ पचहत्तर अंक गिरा।",
+   "cap": "Sirf 4 din ke hafte mein Sensex 1,475 ank gira.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "4 DIN MEIN",
+     "SENSEX -1,475",
+     "NIFTY -1.7%"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "निफ़्टी हफ़्ते में एक दशमलव सात चार प्रतिशत नीचे। फ़ार्मा सबसे आगे, और रियल्टी सबसे पीछे।",
+   "cap": "Nifty hafte mein 1.74% neeche. Pharma sabse aage, aur Realty sabse peeche.",
+   "card": {
+    "type": "table",
+    "title": "Hafte ka close",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-1.74%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-1.76%",
+      "tone": "down"
+     },
+     {
+      "label": "Nifty Pharma",
+      "value": "top",
+      "change": "+0.8%",
+      "tone": "up"
+     },
+     {
+      "label": "Nifty Realty",
+      "value": "bottom",
+      "change": "-3.3%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE / BSE · week to 24 Dec"
+   }
+  },
+  {
+   "vo": "बड़ी ख़बर, अमेरिका की महंगाई से फ़ेड के रेट बढ़ने का डर, और विदेशी निवेशक पूरे हफ़्ते बेचते रहे।",
+   "cap": "Badi khabar: US mehngai se Fed ke rate badhne ka dar, aur FII poore hafte bechte rahe.",
+   "card": {
+    "type": "list",
+    "title": "Badi khabar",
+    "items": [
+     "US mehngai: Fed hike ka dar",
+     "FII: poore hafte bikwaali",
+     "24 Dec: Sensex -786"
+    ]
+   }
+  },
+  {
+   "vo": "अगले हफ़्ते मंगलवार को मंथली एक्सपायरी, और गुरुवार को साल का आख़िरी ट्रेडिंग दिन।",
+   "cap": "Agle hafte Tuesday ko monthly expiry, aur Thursday ko saal ka aakhri trading din.",
+   "card": {
+    "type": "list",
+    "title": "Agle hafte",
+    "items": [
+     "Tue 29: monthly expiry",
+     "Wed 30 (US): Fed minutes",
+     "Thu 31: 2026 ka last din"
+    ]
+   }
+  },
+  {
+   "vo": "ये हिसाब है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो छुट्टियों में मार्केट मिस कर गया।",
+   "cap": "Ye hisaab hai, prediction nahi. Us dost ko bhejo jo chhuttiyon mein market miss kar gaya.",
+   "card": {
+    "type": "lesson",
+    "text": "Hisaab hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}

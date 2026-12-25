@@ -703,34 +703,39 @@
    "pillar": "Recap",
    "tags": "recap",
    "title": "Hafte ka hisaab: 21–24 Dec (4-day week)",
-   "hook_text": "4 din, 60 second. Hafte ka hisaab 📊",
-   "hook_vo": "Chhota hafta, poora hisaab.",
+   "hook_text": "4 DIN MEIN / SENSEX -1,475 / NIFTY -1.7%",
+   "hook_vo": "Sirf 4 din ke hafte mein Sensex 1,475 ank gira.",
    "beats": [
-    "Nifty & Sensex weekly change: [FILL]",
-    "Top sector gainer / loser: [FILL]",
-    "Badi khabar: [FILL]",
-    "Agle hafte: monthly expiry Tue 29 Dec + saal ka aakhri hafta"
+    "Hafte ka close: Nifty 25,280.40 (-1.74%), Sensex 82,179.20 (-1.76%), Pharma +0.8% top, Realty -3.3% bottom",
+    "Badi khabar: US mehngai se Fed hike ka dar; FII poore hafte net sellers; 24 Dec Sensex -786",
+    "Agle hafte: Tue 29 monthly expiry, Wed 30 (US) Fed minutes, Thu 31 saal ka last trading din",
+    "Hisaab hai, prediction nahi. Send CTA"
    ],
-   "cta": "Follow karo — saal ka last recap agle Saturday.",
-   "visuals": "Weekly template, festive accent.",
-   "audio": "Signature beat",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "Hafte ka hisaab: 21–24 Dec (4-day week)\nFollow karo — saal ka last recap agle Saturday.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo chhuttiyon mein market miss kar gaya 📤",
+   "visuals": "Hook title (red), closing table, news list, next-week list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "caption": "Stock market weekly recap in Hindi: Nifty, Sensex, sectors | 21–24 Dec 📊\nSirf 4 din ka hafta, aur Sensex 1,475 ank neeche (-1.76%); Nifty -1.74%. Pharma +0.8% sabse aage, Realty -3.3% sabse peeche.\nUs dost ko bhejo jo chhuttiyon mein market miss kar gaya 📤\n\nSources: NSE/BSE closing data (Reuters via BTin, NationPress), Upstox, Business Today\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-26-recap.json",
+   "sources": "Closes 24 Dec: Nifty 25,280.40 (-245.60, -0.96%), Sensex 82,179.20 (-786.13, -0.95%) (BTin/Reuters, NationPress). Week vs 18 Dec closes 25,728.55 / 83,654.40: Nifty -448.15 = -1.74% (Business Today -1.74%, Upstox -1.75%), Sensex -1,475.20 = -1.76% (Upstox -1,475 pts/-1.76%; Business Today wrongly prints -1.1%). Sectors week: Pharma +0.8% top, Realty -3.3% bottom (Upstox weekly wrap, Business Today). News: hot US inflation -> Fed hike fears (BTin, NationPress); FIIs net sellers all week (Business Today, Upstox ~Rs 12,000 cr). Next week: monthly expiry Tue 29 Dec (Ventura, InCred Money); FOMC minutes Wed 30 Dec 2 pm ET (federalreserve.gov, regardsofwallstreet); 1 Jan 2027 not an NSE holiday (INDmoney, Devdiscourse)."
   },
   "post": {
    "pillar": "Recap",
    "tags": "recap",
-   "format": "Carousel (5 slides)",
+   "format": "Carousel (7 slides)",
    "title": "Weekly Recap: 21–24 Dec",
    "slides": [
-    "The week in numbers: 21–24 Dec 2026",
-    "Nifty 50: [FILL] | Sensex: [FILL]",
-    "Sectors: Top [FILL] / Bottom [FILL]",
-    "Big news: [FILL]",
-    "Next week: Monthly expiry Tue 29 • Year end 31 Dec"
+    "A 4-day week, and the Sensex lost 1,475 points",
+    "Nifty 50 — closed at 25,280.40 on Thursday, down 1.74% for the week",
+    "Sensex — closed at 82,179.20 on Thursday, down 1,475 points (1.76%) for the week",
+    "Top sector — Nifty Pharma, up 0.8% for the week",
+    "Bottom sector — Nifty Realty, down 3.3% for the week",
+    "Big news: Hot US inflation data revived Fed rate-hike fears. Foreign investors sold all week, and the Sensex fell 786 points on 24 Dec",
+    "Next week: Monthly expiry Tue 29 • US Fed minutes Wed 30 (US time) • Last trading day of 2026 Thu 31 • Market open Fri 1 Jan"
    ],
-   "caption": "The 4-day week in numbers 📊 From NSE/BSE closing data.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "caption": "Stock market weekly recap: Nifty, Sensex and sectors, 21–24 Dec 2026 📊\nA 4-day week, and the Sensex lost 1,475 points. Pharma held up; Realty fell the most.\nSend this to a friend who missed the market over Christmas 📤\n\nSources: NSE/BSE closing data (Reuters via BTin, NationPress), Upstox, Business Today\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "sources": "Closes 24 Dec: Nifty 25,280.40 (-245.60, -0.96%), Sensex 82,179.20 (-786.13, -0.95%) (BTin/Reuters, NationPress). Week vs 18 Dec closes 25,728.55 / 83,654.40: Nifty -448.15 = -1.74% (Business Today -1.74%, Upstox -1.75%), Sensex -1,475.20 = -1.76% (Upstox -1,475 pts/-1.76%; Business Today wrongly prints -1.1%). Sectors week: Pharma +0.8% top, Realty -3.3% bottom (Upstox weekly wrap, Business Today). News: hot US inflation -> Fed hike fears (BTin, NationPress); FIIs net sellers all week (Business Today, Upstox ~Rs 12,000 cr). Next week: monthly expiry Tue 29 Dec (Ventura, InCred Money); FOMC minutes Wed 30 Dec 2 pm ET (federalreserve.gov, regardsofwallstreet); 1 Jan 2027 not an NSE holiday (INDmoney, Devdiscourse)."
   }
  },
  {
@@ -738,6 +743,42 @@
   "weekday": "Sun",
   "events": "",
   "reel": {
+   "pillar": "Meme",
+   "tags": "meme",
+   "title": "Shaadi season: 'Beta tum toh share market mein ho na…' (reused 20 Dec draft)",
+   "hook_text": "SHAADI MEIN PATA CHALA AAP TRADER HO",
+   "hook_vo": "",
+   "beats": [
+    "Chacha: 'Kaunsa share lu? Double kab hoga?'",
+    "Bua: 'Mere bete ne bhi Rs 5,000 lagaye the... sab doob gaye'",
+    "Trader (andar se): 'Main khud expiry pe premium dhoondh raha hoon'",
+    "Tip nahi milegi, chacha. Send CTA"
+   ],
+   "cta": "Us trader dost ko bhejo jo shaadi mein 'expert' ban jaata hai 📤😂",
+   "visuals": "POV title card + text beats (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #sharemarketmemes #traderlife #candleandcosmos",
+   "caption": "Stock market meme in Hindi: shaadi season edition 😭\nRelatives ko pata chala aap trader ho… ab har function mein 'kaunsa share lu?'\nUs trader dost ko bhejo jo shaadi mein 'expert' ban jaata hai 📤😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-20-shaadi.json",
+   "buffer_draft": "6b253eb3f27a1a04fe4be04c",
+   "note": "Reused evergreen draft from the unapproved 18 Dec batch (Aman, 23 Dec 2026). Replaces the planned reel '2026 mein loss hua? 2027 mein ye 3 cheezein badlo', which overlapped with the 1 Jan resolutions reel."
+  },
+  "post": {
+   "pillar": "Cosmos",
+   "tags": "cosmos",
+   "format": "Carousel (4 slides)",
+   "title": "Cosmic Calendar: 28 Dec – 3 Jan",
+   "slides": [
+    "The last week of 2026: an expiry, a final bell and a half Moon",
+    "Market: Monthly F&O expiry Tue 29 Dec • Last trading day of 2026 Thu 31 Dec • NSE is open on Fri 1 Jan",
+    "Sky: Last Quarter Moon on Thu 31 Dec at 12:29 AM IST — a half-lit Moon to close the year",
+    "Our take: A new calendar doesn't reset your account. Your process does"
+   ],
+   "caption": "Market holidays and moon phases this week: 28 Dec 2026 – 3 Jan 2027 🌗🎆\nMonthly expiry, the last session of 2026, and a half Moon at midnight.\nSave this and send it to your trading buddy 📤\n\nSources: Ventura Securities, InCred Money (expiry); INDmoney, Devdiscourse (NSE 2027 holidays); Lunaf, Days.to (Moon)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#moonphase #stockmarketindia #fnoexpiry #marketholiday #candleandcosmos",
+   "sources": "Monthly expiry Tue 29 Dec (Ventura, InCred Money); 1 Jan 2027 trading day — not in NSE 2027 holiday list (INDmoney, Devdiscourse); Last Quarter Moon 30 Dec 18:59 UTC = 31 Dec 00:29 IST (Lunaf; Days.to 7:00 PM UTC)."
+  },
+  "replaced_reel": {
    "pillar": "Psychology",
    "tags": "psych",
    "title": "2026 mein loss hua? 2027 mein ye 3 cheezein badlo",
@@ -753,58 +794,50 @@
    "audio": "Motivational soft piano",
    "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
    "caption": "2026 mein loss hua? 2027 mein ye 3 cheezein badlo\nKaunsa wala aap 2027 mein karoge? 1, 2 ya 3?\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
-  },
-  "post": {
-   "pillar": "Cosmos",
-   "tags": "cosmos",
-   "format": "Carousel (4 slides)",
-   "title": "Cosmic Calendar: 28 Dec – 3 Jan",
-   "slides": [
-    "Cosmic Calendar 28 Dec – 3 Jan",
-    "Market: Monthly expiry Tue 29 Dec • Last trading day of 2026: Thu 31 Dec",
-    "Sky: Last Quarter Moon 31 Dec (early hours IST)",
-    "New year, new journal"
-   ],
-   "caption": "The last week of the year 🎆 Save the cosmic calendar!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
   }
  },
  {
   "date": "2026-12-28",
   "weekday": "Mon",
-  "events": "",
+  "events": "NSE/BSE reopen after Christmas; monthly expiry week",
   "reel": {
    "pillar": "Education",
    "tags": "edu",
    "title": "Rollover kya hota hai? Monthly expiry week special",
-   "hook_text": "Is hafte F&O traders 'rollover' bolenge — matlab? 🔁",
+   "hook_text": "ROLLOVER KYA HOTA HAI?",
    "hook_vo": "Is hafte aap 'rollover' shabd bahut sunoge. Matlab kya hai?",
    "beats": [
-    "Monthly F&O contract last Tuesday ko expire hota hai — is baar 29 Dec.",
-    "Rollover = purana contract band karke agle mahine ka contract lena, position continue rakhne ke liye.",
-    "Rollover data se pata chalta hai kitne traders positions aage le ja rahe hain — sentiment ka ek hint.",
-    "Har cheez ki cost hoti hai — rollover mein bhi."
+    "December F&O expiry: Tue 29 Dec",
+    "Rollover = Dec contract band, wahi position Jan contract mein",
+    "Dhyan: 2 trades ka kharcha, Dec-Jan price ka farq; data = hint, signal nahi",
+    "Send CTA"
    ],
-   "cta": "Simple laga? Save karo 📌",
-   "visuals": "Calendar page flip Dec → Jan with arrow 'roll'.",
-   "audio": "Lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
-   "caption": "Rollover kya hota hai? Monthly expiry week special\nSimple laga? Save karo 📌\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo expiry week mein confuse rehta hai 📤",
+   "visuals": "Hook title, date card, 2 lists, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#rollover #fnotrading #nifty50 #stockmarketindia #candleandcosmos",
+   "caption": "Rollover meaning in Hindi: F&O expiry week special 🔁\nDecember contract band, January contract shuru — par kharcha aur price ka farq bhi samjho.\nUs dost ko bhejo jo expiry week mein confuse rehta hai 📤\n\nSources: Ventura Securities, InCred Money (29 Dec expiry)\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-28-rollover.json",
+   "sources": "Dec monthly F&O expiry Tue 29 Dec 2026, last Tuesday (Ventura Securities, InCred Money)."
   },
   "post": {
    "pillar": "Education",
    "tags": "edu",
-   "format": "Carousel (5 slides)",
-   "title": "Rollover explained in 5 slides",
+   "format": "Carousel (8 slides)",
+   "title": "Rollover explained",
    "slides": [
-    "Rollover — explained in 5 slides",
-    "December contracts expire: Tue 29 Dec 2026",
-    "Rollover = close December, open January",
-    "Higher rollover % = more traders carried positions forward",
-    "It's a hint, not a signal"
+    "Rollover explained: what F&O traders mean by it this week",
+    "Rollover — moving a futures position from this month's contract to next month's, before expiry",
+    "When? — December F&O contracts expire on Tue 29 Dec 2026, the last Tuesday of the month",
+    "How? — close the December contract and open the same position in the January contract",
+    "Why? — a futures contract cannot live past its expiry. Rolling over keeps the position open",
+    "The cost — two trades mean brokerage and taxes twice, plus the price gap between the two months",
+    "Rollover % — the share of open positions carried into next month. Reports quote it as a sentiment hint",
+    "Our take: Rollover data is a hint, not a signal. Learn it before you act on it"
    ],
-   "caption": "Monthly expiry week = rollover week 🔁\nUnderstand it before you act. Save this.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "Rollover in F&O explained: monthly expiry week, 29 Dec 2026 🔁\nWhat it means, when it happens and what it costs — in 8 slides.\nSave this and send it to a friend who trades F&O 📤\n\nSources: Ventura Securities, InCred Money (expiry date)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#rollover #fnotrading #futuresandoptions #stockmarketindia #candleandcosmos",
+   "sources": "Dec monthly F&O expiry Tue 29 Dec 2026, last Tuesday (Ventura Securities, InCred Money)."
   }
  },
  {
@@ -815,18 +848,20 @@
    "pillar": "Meme",
    "tags": "meme",
    "title": "Monthly expiry + year end = emotional rollercoaster",
-   "hook_text": "Monthly expiry + saal ka last hafta = 🎢",
+   "hook_text": "MONTHLY EXPIRY + SAAL KA LAST HAFTA",
    "hook_vo": "",
    "beats": [
-    "Morning: 'Saal ka end profit se karunga' 💪",
-    "Noon: 'Breakeven bhi chalega' 😬",
-    "Close: 'Naye saal se pakka discipline' 🫡"
+    "9:15 AM: 'Saal ka end profit se karunga'",
+    "12:30 PM: 'Breakeven bhi chalega'",
+    "3:30 PM: 'Naye saal se pakka discipline'",
+    "Send CTA"
    ],
-   "cta": "Kis stage pe ho aap? 😂",
-   "visuals": "Rollercoaster footage + text.",
-   "audio": "Trending rollercoaster/scream audio",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
-   "caption": "Monthly expiry + year end = emotional rollercoaster\nKis stage pe ho aap? 😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo aaj bhi 'bas last trade' bol raha hai 📤😂",
+   "visuals": "Title card + text beats (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #expiryday #sharemarketmemes #candleandcosmos",
+   "caption": "Monthly expiry meme in Hindi: saal ka last expiry 🎢\n9:15 se 3:30 tak — trader ka emotional rollercoaster.\nUs dost ko bhejo jo aaj bhi 'bas last trade' bol raha hai 📤😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-29-expiry-yearend.json"
   },
   "post": {
    "pillar": "Meme",
@@ -834,10 +869,10 @@
    "format": "Single image (meme)",
    "title": "Meme: New Year resolution vs reality",
    "slides": [
-    "Resolution: 'This year I only trade with a plan' | Reality (2 Jan, 9:16 AM): ..."
+    "Resolution: 'In 2027 I trade only with a plan.' Reality, 1 Jan, 9:16 AM: buys a random option because a tips group said 'jackpot'"
    ],
-   "caption": "We've all made this resolution 😂 Tag your trading buddy\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos"
+   "caption": "Stock market meme: New Year trading resolution vs reality 😂\nWe've all made this resolution… and broken it by 9:16 AM.\nSend this to your trading buddy 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#tradermemes #stockmarketmemes #newyearresolution #traderlife #candleandcosmos"
   }
  },
  {
@@ -848,73 +883,98 @@
    "pillar": "Psychology",
    "tags": "psych",
    "title": "1% rule: account bachane ka simplest formula",
-   "hook_text": "Ek rule jo aapke account ko zinda rakhega 🛡️",
-   "hook_vo": "Ek simple rule — aur aapka account lamba chalega.",
+   "hook_text": "10 LOSS LAGATAR? ACCOUNT ZINDA",
+   "hook_vo": "Lagatar 10 loss aayein, phir bhi account zinda rahe. Ye hai 1% ka niyam.",
    "beats": [
-    "1% rule: kisi ek trade mein total capital ka max 1% risk.",
-    "Example: ₹1,00,000 capital → max risk ₹1,000 per trade.",
-    "Iska matlab 10 loss lagatar bhi aaye, toh ~10% hi gaya — game mein ho.",
-    "Risk = entry aur stop-loss ka difference × quantity."
+    "1% rule: ek trade mein kul capital ka max 1% risk",
+    "Rs 1,00,000 capital -> max risk Rs 1,000 per trade",
+    "Risk = (entry - stop-loss) x qty; 10 loss ke baad bhi ~90% capital bachi",
+    "Send CTA"
    ],
-   "cta": "Aap kitna % risk lete ho? Sach batao 👇",
-   "visuals": "Calculator animation, numbers on screen.",
-   "audio": "Calm beat",
-   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
-   "caption": "1% rule: account bachane ka simplest formula\nAap kitna % risk lete ho? Sach batao 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo ek hi trade mein sab laga deta hai 📤",
+   "visuals": "Hook title, 2 stat cards, formula card, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#riskmanagement #tradingpsychology #stockmarketindia #traderlife #candleandcosmos",
+   "caption": "1% rule in trading explained in Hindi: risk management ka simplest formula 🛡️\nRs 1 lakh capital = ek trade mein max Rs 1,000 risk. 10 loss lagatar aayein, phir bhi ~90% capital bachi rehti hai.\nUs dost ko bhejo jo ek hi trade mein sab laga deta hai 📤\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-30-one-percent.json"
   },
   "post": {
-   "pillar": "Psychology",
-   "tags": "psych",
-   "format": "Carousel (5 slides)",
-   "title": "Myth vs Fact: More trades = more profit?",
+   "pillar": "Education",
+   "tags": "edu",
+   "format": "Carousel (8 slides)",
+   "title": "Support & Resistance — the floor and the ceiling (reused 21 Dec draft)",
    "slides": [
-    "MYTH: More trades every day = more money",
-    "FACT: Every trade costs brokerage + taxes + slippage",
-    "Overtrading usually brings fatigue and mistakes",
-    "Quality over quantity",
-    "Fewer, planned trades. Save this"
+    "Support and resistance: read any chart's floor and ceiling",
+    "Support — a price zone where falls kept stopping, because buyers stepped in",
+    "Resistance — a price zone where rises kept stopping, because sellers stepped in",
+    "Zones, not lines — price rarely turns at the exact same number. Draw a band, not a thin line",
+    "More touches — a zone tested several times gets watched by more traders. It can still break",
+    "Role reversal — once broken, old resistance can act as support, and old support as resistance",
+    "Common mistake — treating a zone as a guarantee. Zones fail often; that's why risk management exists",
+    "Practice — open any chart older than 3 months and mark 2 zones. Learning only, no live levels"
    ],
-   "caption": "More trades ≠ more profit 📉\nHow many trades do you take a day? 👇\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
+   "buffer_draft": "6b253f0cfaa313b240f157b7",
+   "caption": "Support and resistance explained for beginners 📊\nEvery chart has a floor and a ceiling — here's how to spot them. The concept only, no levels, no tips.\nSave this and send it to a friend who is learning charts 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "note": "Reused evergreen draft from the unapproved 18 Dec batch (Aman, 23 Dec 2026). Replaces the planned 'Myth vs Fact: More trades = more profit?' (kept below as replaced_post for a later week).",
+   "replaced_post": {
+    "pillar": "Psychology",
+    "tags": "psych",
+    "format": "Carousel (5 slides)",
+    "title": "Myth vs Fact: More trades = more profit?",
+    "slides": [
+     "MYTH: More trades every day = more money",
+     "FACT: Every trade costs brokerage + taxes + slippage",
+     "Overtrading usually brings fatigue and mistakes",
+     "Quality over quantity",
+     "Fewer, planned trades. Save this"
+    ],
+    "caption": "More trades ≠ more profit 📉\nHow many trades do you take a day? 👇\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+    "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
+   },
+   "hashtags": "#supportandresistance #technicalanalysis #tradingforbeginners #stockmarketindia #candleandcosmos"
   }
  },
  {
   "date": "2026-12-31",
   "weekday": "Thu",
-  "events": "Last trading day of 2026",
+  "events": "Last trading day of 2026; US FOMC minutes released 30 Dec 2 pm ET (00:30 IST 31 Dec); Last Quarter Moon 00:29 IST",
   "reel": {
    "pillar": "Recap",
    "tags": "recap",
-   "title": "2026 ka market — 60 second mein",
-   "hook_text": "Pura 2026, ek minute mein 🎆",
-   "hook_vo": "Poora 2026 — ek minute mein.",
+   "title": "2026 ka market — 30 second mein",
+   "hook_text": "26,130 / 22,232 / 25,280",
+   "hook_vo": "2026 mein Nifty lagbhag 15% gira, aur phir zyadatar wapas aa gaya.",
    "beats": [
-    "Nifty & Sensex 2026 change: [FILL from NSE/BSE year closing]",
-    "Saal ke 3 bade moments: [FILL — e.g. RBI rate hike in Oct to 5.50%, + 2 more]",
-    "Best/worst sector of the year: [FILL]",
-    "2027 mein kya dekhna hai (calendar only): Budget (1 Feb, expected), RBI MPC 3–5 Feb"
+    "Nifty: 26,129.60 (2025 close) -> 22,231.80 (8 Oct low, -14.9%) -> 25,280.40 (24 Dec, -3.3%)",
+    "RBI: Oct repo +25 bps to 5.50%, 4 Dec +50 bps to 6%; Pharma 30%+ upar",
+    "Sabak: index bhi 15% girta hai, risk pehle",
+    "Comment CTA: aapka 2026 ek emoji mein"
    ],
-   "cta": "Aapka 2026 ek emoji mein? 👇",
-   "visuals": "Year-in-review montage with month labels.",
-   "audio": "Fireworks / celebratory build-up",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "2026 ka market — 60 second mein\nAapka 2026 ek emoji mein? 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Aapka 2026 ek emoji mein? Comment karo 👇",
+   "visuals": "Hook title (3 levels), Nifty table, news list, lesson, CTA.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#nifty50 #yearinreview #stockmarketindia #sensex #candleandcosmos",
+   "caption": "Stock market 2026 year in review in Hindi: Nifty, RBI, sectors 🎆\nNifty 2026 mein ~15% gira (8 Oct low), phir zyadatar recover. RBI ne repo 6% kiya, Pharma 30%+ upar.\nAapka 2026 ek emoji mein? Comment karo 👇\n\nData till 24 Dec close. Sources: NSE data via Marketcalls, 5paisa, BTin, NationPress; RBI via Moneylife, SCC Online; Upstox, Trade Brains\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2026-12-31-year-review.json",
+   "sources": "Nifty 2025 close 26,129.60 (Marketcalls year review, Upstox/Business Standard 31 Dec 2025 wraps). 2026 low close 22,231.80 on 8 Oct, -1.64% that day (5paisa, Marketcalls). 24 Dec close 25,280.40 (BTin, NationPress) -> -3.25% YTD; low = -14.9% vs 2025 close. RBI: Oct 2026 repo +25 bps to 5.50%, stance calibrated tightening (SCC Online, Times of Oman, Moneylife); 4 Dec 2026 +50 bps to 6% (Moneylife, Goodreturns, Deccan Herald). Pharma best sector of 2026: +33% (Trade Brains, 10 Dec), +37% (Upstox, 14 Dec)."
   },
   "post": {
    "pillar": "Recap",
    "tags": "recap",
-   "format": "Carousel (6 slides)",
+   "format": "Carousel (7 slides)",
    "title": "2026: Year in Review",
    "slides": [
-    "2026: The market's year",
-    "Nifty 50: [FILL] | Sensex: [FILL]",
-    "RBI: repo at 5.50% (October hike) + December decision [FILL]",
-    "Top sector: [FILL] | Bottom: [FILL]",
-    "Biggest stories of the year: [FILL]",
-    "2027 calendar: Budget 1 Feb (expected) • MPC 3–5 Feb"
+    "2026 in review: a 15% fall, then a comeback",
+    "Start — the Nifty 50 ended 2025 at 26,129.60",
+    "The low — on 8 Oct 2026 the Nifty closed at 22,231.80, 14.9% below where the year began",
+    "RBI turned — repo hiked 25 bps to 5.50% in October, then 50 bps to 6% on 4 Dec",
+    "Best sector — Nifty Pharma, up more than 30% for 2026 by mid-December",
+    "Before the last week — on 24 Dec the Nifty closed at 25,280.40, down 3.3% for the year",
+    "Our take: Even the index can fall 15% in a year. Set your risk before 2027 starts"
    ],
-   "caption": "2026's full report card 🎆 Numbers from official NSE/BSE/RBI data.\nHappy New Year in advance! 🥂\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "caption": "Stock market 2026 year in review: Nifty, RBI and sectors 🎆\nA 15% fall to the October low, two RBI rate hikes, and a comeback.\nSave this and send it to the friend who traded through all of it 📤\n\nData till the 24 Dec close. Sources: NSE data via Marketcalls, 5paisa, BTin, NationPress; RBI via Moneylife, SCC Online; Upstox, Trade Brains\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#nifty50 #yearinreview #stockmarketindia #rbi #candleandcosmos",
+   "sources": "Nifty 2025 close 26,129.60 (Marketcalls year review, Upstox/Business Standard 31 Dec 2025 wraps). 2026 low close 22,231.80 on 8 Oct, -1.64% that day (5paisa, Marketcalls). 24 Dec close 25,280.40 (BTin, NationPress) -> -3.25% YTD; low = -14.9% vs 2025 close. RBI: Oct 2026 repo +25 bps to 5.50%, stance calibrated tightening (SCC Online, Times of Oman, Moneylife); 4 Dec 2026 +50 bps to 6% (Moneylife, Goodreturns, Deccan Herald). Pharma best sector of 2026: +33% (Trade Brains, 10 Dec), +37% (Upstox, 14 Dec)."
   }
  },
  {
@@ -925,34 +985,36 @@
    "pillar": "Psychology",
    "tags": "psych",
    "title": "2027 trader resolutions jo sach mein follow ho sakein",
-   "hook_text": "Gym wale resolution nahi — trader wale 😄 2027",
-   "hook_vo": "Is saal resolutions — par wo jo sach mein nibh sakein.",
+   "hook_text": "GYM WALE NAHI, TRADER WALE",
+   "hook_vo": "2027 ke resolutions: gym wale nahi, trader wale. Aur jo sach mein nibh sakein.",
    "beats": [
-    "1. Har trade journal mein — sirf 3 lines.",
-    "2. Daily max-loss limit — likh ke phone pe wallpaper.",
-    "3. Har mahine ek nayi cheez seekho (Candle & Cosmos pe 😉).",
-    "4. Tips groups se exit."
+    "Har trade: 3 line journal; daily max-loss limit pehle se tay; tips groups se exit",
+    "1% rule: ek trade mein max 1% risk",
+    "Chhote niyam, bada saal. Send CTA"
    ],
-   "cta": "Kaunsa resolution le rahe ho? Comment karo 🎯",
-   "visuals": "New year sparkle transitions, checklist ticking.",
-   "audio": "Happy New Year trending audio",
-   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos",
-   "caption": "2027 trader resolutions jo sach mein follow ho sakein\nKaunsa resolution le rahe ho? Comment karo 🎯\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jiske saath trade karte ho 📤",
+   "visuals": "Hook title, list, stat, lesson.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradingpsychology #riskmanagement #newyearresolution #traderlife #candleandcosmos",
+   "caption": "Trading resolutions 2027 in Hindi: jo sach mein follow ho sakein 🎯\nGym wale nahi, trader wale: journal, max-loss limit, 1% rule, tips groups se exit.\nUs dost ko bhejo jiske saath trade karte ho 📤\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-01-resolutions.json"
   },
   "post": {
    "pillar": "Psychology",
    "tags": "psych",
-   "format": "Carousel (5 slides)",
+   "format": "Carousel (7 slides)",
    "title": "2027 Trader Checklist",
    "slides": [
-    "Happy New Year 2027 — a trader's checklist",
-    "Set up your trading journal",
-    "Decide your daily max-loss limit",
-    "Follow the 1% risk rule",
-    "Master one setup. Save this"
+    "Happy New Year 2027: a trader's checklist you can keep",
+    "1. Journal — write 3 lines after every trade: why in, why out, what you felt",
+    "2. Max-loss limit — fix your daily loss limit before the open, and stop when you hit it",
+    "3. The 1% rule — risk at most 1% of your capital on any single trade",
+    "4. One setup — master one setup before you add a second",
+    "5. Monthly review — once a month, reread your journal and list your top 2 mistakes",
+    "6. Tip-free feed — leave groups that sell 'sure-shot' calls. Learn the process instead"
    ],
-   "caption": "Happy New Year, traders 🎆\nSave this checklist and review it every month ✅\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#tradingpsychology #riskmanagement #stockmarketindia #traderlife #candleandcosmos"
+   "caption": "Trading resolutions 2027: a trader's checklist for the new year 🎆\n6 habits that actually stick. Save this and review it every month ✅\nSend it to the friend you trade with 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#tradingpsychology #riskmanagement #newyearresolution #stockmarketindia #candleandcosmos"
   }
  },
  {
