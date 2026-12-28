@@ -10,7 +10,7 @@
    "cap": "Christmas ki chhutti ke baad, GIFT Nifty ~0.5% upar, aur Brent $90 se neeche.",
    "card": {
     "type": "title",
-    "lines": ["GIFT NIFTY", "+0.5%", "BRENT < $90"],
+    "lines": ["GIFT NIFTY", "~+0.5%", "BRENT < $90"],
     "colors": [[242, 244, 248], [52, 211, 153], [248, 113, 113]]
    }
   },
