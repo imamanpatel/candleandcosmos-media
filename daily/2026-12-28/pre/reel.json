@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-28-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["gift", "nifty", "brent", "dow", "hormuz", "prediction"],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 28 DEC",
+   "vo": "क्रिसमस की छुट्टी के बाद, गिफ़्ट निफ़्टी करीब आधा प्रतिशत ऊपर, और ब्रेंट नब्बे डॉलर से नीचे।",
+   "cap": "Christmas ki chhutti ke baad, GIFT Nifty ~0.5% upar, aur Brent $90 se neeche.",
+   "card": {
+    "type": "title",
+    "lines": ["GIFT NIFTY", "+0.5%", "BRENT < $90"],
+    "colors": [[242, 244, 248], [52, 211, 153], [248, 113, 113]]
+   }
+  },
+  {
+   "vo": "गुरुवार को डाउ शून्य दशमलव नौ प्रतिशत चढ़ा, नैस्डैक शून्य दशमलव छह प्रतिशत, निक्केई शुक्रवार को गिरा, और रुपया करीब तिरानवे।",
+   "cap": "Thursday ko Dow 0.9% chadha, Nasdaq 0.6%, Nikkei Friday ko gira, aur rupaya ~93.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {"label": "GIFT Nifty", "value": "~25,400", "change": "~+0.5%", "tone": "up"},
+     {"label": "Dow (Thu)", "value": "50,539", "change": "+0.86%", "tone": "up"},
+     {"label": "Nasdaq (Thu)", "value": "25,187", "change": "+0.63%", "tone": "up"},
+     {"label": "Nikkei (Fri)", "value": "60,245", "change": "-0.6%", "tone": "down"},
+     {"label": "Brent", "value": "~$90", "change": "-1%", "tone": "flat"},
+     {"label": "USD/INR (Thu)", "value": "~93", "change": "", "tone": "flat"}
+    ],
+    "note": "GIFT Nifty ~7 AM IST vs Nifty 25,280 (Thu) · US: Thu close"
+   }
+  },
+  {
+   "vo": "ख़बरें: गुरुवार को निफ़्टी करीब एक प्रतिशत गिरा, होर्मुज़ में टैंकर माइन से टकराए, और तेल नब्बे डॉलर से नीचे फिसला।",
+   "cap": "Khabrein: Thursday ko Nifty ~1% gira, Hormuz mein tankers mines se takraaye, aur tel $90 se neeche phisla.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": ["Thu: Nifty -0.96% (25,280)", "Hormuz: tankers hit mines", "Oil slips below $90"]
+   }
+  },
+  {
+   "vo": "कल निफ़्टी की मंथली एक्सपायरी है, संकेत मिले जुले। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Kal Nifty ki monthly expiry hai, cues mixed. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Kal (Tue) Nifty monthly expiry. Mood: mixed cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
