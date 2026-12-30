@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-30-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["sensex", "metal", "nifty", "fed", "fii", "dii", "prediction"],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 30 DEC",
+   "vo": "सेंसेक्स छह सौ छत्तीस अंक टूटा, और मेटल दो दशमलव दो चार प्रतिशत गिरा। क्यों?",
+   "cap": "Sensex 636 ank toota, aur Metal 2.24% gira. Kyun?",
+   "card": {"type": "title", "lines": ["SENSEX -636 PTS", "METAL -2.24%", "KYUN?"],
+            "colors": [[248, 113, 113], [248, 113, 113], [108, 184, 255]]}
+  },
+  {
+   "vo": "निफ़्टी और सेंसेक्स क़रीब शून्य दशमलव आठ प्रतिशत गिरे, मिडकैप भी टूटा।",
+   "cap": "Nifty aur Sensex kareeb 0.8% gire, Midcap bhi toota.",
+   "card": {"type": "table", "title": "Closing", "rows": [
+     {"label": "Nifty 50", "value": "25,078.65", "change": "-0.78%", "tone": "down"},
+     {"label": "Sensex", "value": "81,546.42", "change": "-0.77%", "tone": "down"},
+     {"label": "Bank Nifty", "value": "62,653.45", "change": "-0.31%", "tone": "down"},
+     {"label": "Midcap 100", "value": "", "change": "-0.87%", "tone": "down"}],
+    "note": "NSE / BSE · 30 Dec 2026"}
+  },
+  {
+   "vo": "फ़ेड की चिंता, मेटल के ग्लोबल दाम गिरे, और बड़े बैंक शेयरों में बिकवाली।",
+   "cap": "Fed ki chinta, metal ke global daam gire, aur bade bank shares mein bikwaali.",
+   "card": {"type": "list", "title": "Kyun hila market",
+            "items": ["Fed ki chinta", "Metal: global daam gire", "Bade banks: bikwaali"]}
+  },
+  {
+   "vo": "एफ़आईआई ने बेचा, डीआईआई ने ख़रीदा। ऑयल एंड गैस सबसे मज़बूत, मेटल सबसे कमज़ोर।",
+   "cap": "FII ne becha, DII ne kharida. Oil & Gas sabse mazboot, Metal sabse kamzor.",
+   "card": {"type": "table", "title": "Paisa + sectors", "rows": [
+     {"label": "FII (Rs cr)", "value": "", "change": "-369", "tone": "down"},
+     {"label": "DII (Rs cr)", "value": "", "change": "+2,479", "tone": "up"},
+     {"label": "Top: Oil & Gas", "value": "", "change": "+0.26%", "tone": "up"},
+     {"label": "Weakest: Metal", "value": "", "change": "-2.24%", "tone": "down"}],
+    "note": "NSE provisional · 30 Dec 2026"}
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, आज मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, aaj market mein kya hua.",
+   "card": {"type": "lesson", "text": "Khabar hai, prediction nahi. Dost ko bhejo"}
+  }
+ ]
+}
