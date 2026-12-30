@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-30-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["nasdaq", "chip", "nikkei", "brent", "fed", "prediction"],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 30 DEC",
+   "vo": "रात में नैस्डैक शून्य दशमलव छह प्रतिशत गिरा, चिप शेयरों पर दबाव।",
+   "cap": "Raat mein Nasdaq 0.6% gira, chip shares par dabav.",
+   "card": {
+    "type": "title",
+    "lines": ["NASDAQ -0.6%", "CHIP STOCKS", "DABAV MEIN"],
+    "colors": [[248, 113, 113], [242, 244, 248], [248, 113, 113]]
+   }
+  },
+  {
+   "vo": "डाउ लगभग सपाट, निक्केई मंगलवार को एक दशमलव चार प्रतिशत चढ़ा, ब्रेंट करीब नवासी डॉलर, और रुपया तिरानवे दशमलव छह।",
+   "cap": "Dow lagbhag flat, Nikkei Tuesday ko 1.4% chadha, Brent ~$89, aur rupaya 93.6.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {"label": "GIFT Nifty", "value": "~25,460", "change": "Jan fut", "tone": "flat"},
+     {"label": "Dow (Tue)", "value": "50,456", "change": "-0.05%", "tone": "down"},
+     {"label": "Nasdaq (Tue)", "value": "24,936", "change": "-0.61%", "tone": "down"},
+     {"label": "Nikkei (Tue)", "value": "60,756", "change": "+1.4%", "tone": "up"},
+     {"label": "Brent", "value": "~$89", "change": "~-1%", "tone": "flat"},
+     {"label": "USD/INR", "value": "~93.6", "change": "", "tone": "flat"}
+    ],
+    "note": "GIFT Nifty ~7:15 AM IST · Nifty 25,275 (Tue) · US: Tue close"
+   }
+  },
+  {
+   "vo": "ख़बरें: मंगलवार को निफ़्टी करीब आधा प्रतिशत गिरा, तेल नब्बे डॉलर से नीचे, और अमेरिकी बॉन्ड यील्ड पाँच प्रतिशत के ऊपर।",
+   "cap": "Khabrein: Tuesday ko Nifty ~0.5% gira, tel $90 se neeche, aur US bond yield 5% ke upar.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": ["Tue: Nifty -0.46% (25,275)", "Oil below $90 again", "US 10Y yield above 5%"]
+   }
+  },
+  {
+   "vo": "आज रात फ़ेड मिनट्स आएँगे, संकेत मिले जुले। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Aaj raat Fed minutes aayenge, cues mixed. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Aaj raat 12:30 baje Fed minutes. Mood: mixed cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
