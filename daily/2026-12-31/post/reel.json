@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-31-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["nifty", "sensex", "2026", "metal", "pharma", "copper", "rbi", "prediction"],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 31 DEC",
+   "vo": "साल का आख़िरी दिन, निफ़्टी शून्य दशमलव नौ दो प्रतिशत चढ़ा, पर पूरे साल में तीन दशमलव एक प्रतिशत गिरा।",
+   "cap": "Saal ka aakhri din, Nifty 0.92% chadha, par poore saal mein 3.1% gira.",
+   "card": {
+    "type": "title",
+    "lines": ["2026 KA AAKHRI DIN", "NIFTY +0.92%", "PAR SAAL -3.1%"],
+    "colors": [[242, 244, 248], [74, 222, 128], [248, 113, 113]]
+   }
+  },
+  {
+   "vo": "निफ़्टी और सेंसेक्स क़रीब एक प्रतिशत चढ़े, बैंक निफ़्टी और मिडकैप भी हरे।",
+   "cap": "Nifty aur Sensex kareeb 1% chadhe, Bank Nifty aur Midcap bhi hare.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {"label": "Nifty 50", "value": "25,309.90", "change": "+0.92%", "tone": "up"},
+     {"label": "Sensex", "value": "82,249.19", "change": "+0.86%", "tone": "up"},
+     {"label": "Bank Nifty", "value": "62,959.55", "change": "+0.49%", "tone": "up"},
+     {"label": "Midcap 100", "value": "", "change": "+0.8%", "tone": "up"}
+    ],
+    "note": "NSE / BSE · 31 Dec 2026"
+   }
+  },
+  {
+   "vo": "अमेरिकी कॉपर टैरिफ़ से मेटल चढ़े, आरबीआई की रिपोर्ट से बैंकों पर भरोसा बढ़ा, और दो दिन की गिरावट के बाद ख़रीदारी लौटी।",
+   "cap": "US copper tariff se metal chadhe, RBI ki report se banks par bharosa badha, aur do din ki girawat ke baad khareedari lauti.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": ["Copper tariff: metal tezi", "RBI report: banks majboot", "2 din girawat, phir kharidari"]
+   }
+  },
+  {
+   "vo": "मेटल सबसे मज़बूत, फ़ार्मा सबसे कमज़ोर।",
+   "cap": "Metal sabse mazboot, Pharma sabse kamzor.",
+   "card": {
+    "type": "table",
+    "title": "Sectors",
+    "rows": [
+     {"label": "Top: Metal", "value": "", "change": "+2.15%", "tone": "up"},
+     {"label": "Weakest: Pharma", "value": "", "change": "-1.05%", "tone": "down"}
+    ],
+    "note": "NSE sectoral · 31 Dec 2026"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, आज मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, aaj market mein kya hua.",
+   "card": {"type": "lesson", "text": "Khabar hai, prediction nahi. Dost ko bhejo"}
+  }
+ ]
+}
