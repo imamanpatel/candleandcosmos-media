@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-31-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "dow",
+  "brent",
+  "nifty",
+  "nikkei",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 31 DEC",
+   "vo": "रात में डाउ जोन्स क़रीब एक प्रतिशत गिरा, अमेरिकी बाज़ार लगातार तीसरे दिन लाल।",
+   "cap": "Raat mein Dow Jones kareeb 1% gira, US market lagataar teesre din laal.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "DOW -0.98%",
+     "US MARKET",
+     "3RD DIN LAAL"
+    ],
+    "colors": [
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "नैस्डैक भी शून्य दशमलव आठ प्रतिशत नीचे, पर ब्रेंट दो दशमलव छह प्रतिशत सस्ता।",
+   "cap": "Nasdaq bhi 0.8% neeche, par Brent 2.6% sasta.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {
+      "label": "GIFT Nifty",
+      "value": "~25,200",
+      "change": "Jan fut",
+      "tone": "flat"
+     },
+     {
+      "label": "Dow (Wed)",
+      "value": "49,963",
+      "change": "-0.98%",
+      "tone": "down"
+     },
+     {
+      "label": "Nasdaq (Wed)",
+      "value": "24,730",
+      "change": "-0.83%",
+      "tone": "down"
+     },
+     {
+      "label": "Nikkei (Wed)",
+      "value": "61,060",
+      "change": "+0.5%",
+      "tone": "up"
+     },
+     {
+      "label": "Brent",
+      "value": "$87.03",
+      "change": "-2.6%",
+      "tone": "flat"
+     },
+     {
+      "label": "USD/INR",
+      "value": "93.68",
+      "change": "",
+      "tone": "flat"
+     }
+    ],
+    "note": "GIFT ~7:15 AM IST · Nifty 25,079 (Wed) · rest: Wed close"
+   }
+  },
+  {
+   "vo": "ख़बरें: बुधवार को निफ़्टी शून्य दशमलव आठ प्रतिशत गिरा, अमेरिकी क्रूड स्टॉक बढ़ने से तेल फिसला, और निक्केई साल में बीस प्रतिशत से ज़्यादा चढ़ा।",
+   "cap": "Khabrein: Wednesday ko Nifty 0.8% gira, US crude stock badhne se tel phisla, aur Nikkei saal mein 20% se zyada chadha.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": [
+     "Wed: Nifty -0.78% (25,079)",
+     "US crude stock up, oil -2.6%",
+     "Nikkei 2026: +20% se zyada"
+    ]
+   }
+  },
+  {
+   "vo": "आज साल का आख़िरी ट्रेडिंग दिन है, संकेत मिले जुले। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "Aaj saal ka aakhri trading din hai, cues mixed. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "Aaj 2026 ka aakhri trading din. Mood: mixed cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
