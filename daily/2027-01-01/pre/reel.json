@@ -1,0 +1,52 @@
+{
+ "id": "2027-01-01-pre",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": ["brent", "iran", "dow", "nifty", "prediction"],
+ "scenes": [
+  {
+   "chip": "BEFORE THE BELL · 1 JAN",
+   "vo": "रात में ब्रेंट क्रूड सात दशमलव एक प्रतिशत उछला, ख़बर है कि अमेरिका ईरान पर नए हमले सोच रहा है।",
+   "cap": "Raat mein Brent crude 7.1% uchhla, khabar hai ki US Iran par naye hamle soch raha hai.",
+   "card": {
+    "type": "title",
+    "lines": ["BRENT +7.1%", "US-IRAN TENSION", "DOW -0.9%"],
+    "colors": [[251, 191, 36], [242, 244, 248], [248, 113, 113]]
+   }
+  },
+  {
+   "vo": "डाउ और नैस्डैक क़रीब एक प्रतिशत गिरे, और गिफ़्ट निफ़्टी शून्य दशमलव तीन प्रतिशत नीचे।",
+   "cap": "Dow aur Nasdaq kareeb 1% gire, aur GIFT Nifty 0.3% neeche.",
+   "card": {
+    "type": "table",
+    "title": "Global cues",
+    "rows": [
+     {"label": "GIFT Nifty", "value": "~25,232", "change": "-0.3%", "tone": "down"},
+     {"label": "Dow (Thu)", "value": "49,521", "change": "-0.88%", "tone": "down"},
+     {"label": "Nasdaq (Thu)", "value": "24,493", "change": "-0.96%", "tone": "down"},
+     {"label": "Nikkei", "value": "Band", "change": "holiday", "tone": "flat"},
+     {"label": "Brent", "value": "$90.33", "change": "+7.1%", "tone": "flat"},
+     {"label": "USD/INR", "value": "93.45", "change": "", "tone": "flat"}
+    ],
+    "note": "GIFT 7:20 AM IST · Nifty 25,310 (Thu) · rest: Thu close"
+   }
+  },
+  {
+   "vo": "ख़बरें: गुरुवार को निफ़्टी शून्य दशमलव नौ प्रतिशत चढ़ा, पर पूरे दो हज़ार छब्बीस में तीन दशमलव एक प्रतिशत गिरा।",
+   "cap": "Khabrein: Thursday ko Nifty 0.9% chadha, par poore 2026 mein 3.1% gira.",
+   "card": {
+    "type": "list",
+    "title": "Aaj ki khabrein",
+    "items": ["Iran strike report: oil +7.1%", "Thu: Nifty +0.9% (25,310)", "Poora 2026: Nifty -3.1%"]
+   }
+  },
+  {
+   "vo": "दो हज़ार सत्ताईस का पहला ट्रेडिंग दिन, संकेत कमज़ोर। संकेत हैं, प्रेडिक्शन नहीं। शाम छह बजे मिलते हैं।",
+   "cap": "2027 ka pehla trading din, cues weak. Sanket hain, prediction nahi. Shaam 6 baje milte hain.",
+   "card": {
+    "type": "lesson",
+    "text": "2027 ka pehla trading din. Mood: weak cues. Sanket hain, prediction nahi"
+   }
+  }
+ ]
+}
