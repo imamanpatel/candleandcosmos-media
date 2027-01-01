@@ -1,0 +1,138 @@
+{
+ "id": "2027-01-01-post",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "nifty",
+  "crude",
+  "iran",
+  "auto",
+  "realty",
+  "fii",
+  "dii",
+  "prediction"
+ ],
+ "scenes": [
+  {
+   "chip": "AFTER THE BELL · 1 JAN",
+   "vo": "नए साल का पहला दिन, निफ़्टी शून्य दशमलव एक चार प्रतिशत फिसला, तेल नब्बे डॉलर पार।",
+   "cap": "Naye saal ka pehla din, Nifty 0.14% fisla, tel $90 paar.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "2027 KA DAY 1",
+     "NIFTY -0.14%",
+     "CRUDE $90 PAAR"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ],
+     [
+      251,
+      191,
+      36
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "चारों इंडेक्स हल्के लाल, शून्य दशमलव दो प्रतिशत से कम गिरे।",
+   "cap": "Chaaron index halke laal, 0.2% se kam gire.",
+   "card": {
+    "type": "table",
+    "title": "Closing",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,275.50",
+      "change": "-0.14%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "82,154",
+      "change": "-0.12%",
+      "tone": "down"
+     },
+     {
+      "label": "Bank Nifty",
+      "value": "62,838.00",
+      "change": "-0.19%",
+      "tone": "down"
+     },
+     {
+      "label": "Midcap 100",
+      "value": "60,795.45",
+      "change": "-0.12%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE / BSE · 1 Jan 2027"
+   }
+  },
+  {
+   "vo": "ईरान तनाव से तेल सात प्रतिशत उछला, रियल्टी और आईटी में बिकवाली, ऑटो बिक्री ने सहारा दिया।",
+   "cap": "Iran tension se tel 7% uchhla, Realty aur IT mein bikwali, auto sales ne sahara diya.",
+   "card": {
+    "type": "list",
+    "title": "Kyun hila market",
+    "items": [
+     "Crude +7%: US-Iran tension",
+     "Realty, PSU bank, IT: bikwali",
+     "Auto sales strong: sahara"
+    ]
+   }
+  },
+  {
+   "vo": "एफ़आईआई और डीआईआई दोनों ने बेचा। ऑटो सबसे मज़बूत, रियल्टी सबसे कमज़ोर।",
+   "cap": "FII aur DII dono ne becha. Auto sabse mazboot, Realty sabse kamzor.",
+   "card": {
+    "type": "table",
+    "title": "Paisa + sectors",
+    "rows": [
+     {
+      "label": "FII (Rs cr)",
+      "value": "",
+      "change": "-684",
+      "tone": "down"
+     },
+     {
+      "label": "DII (Rs cr)",
+      "value": "",
+      "change": "-1,216",
+      "tone": "down"
+     },
+     {
+      "label": "Top: Auto",
+      "value": "",
+      "change": "+0.51%",
+      "tone": "up"
+     },
+     {
+      "label": "Weakest: Realty",
+      "value": "",
+      "change": "-0.97%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE provisional · 1 Jan 2027"
+   }
+  },
+  {
+   "vo": "ख़बर है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो रोज़ पूछता है, मार्केट में क्या हुआ।",
+   "cap": "Khabar hai, prediction nahi. Us dost ko bhejo jo roz poochta hai, market mein kya hua.",
+   "card": {
+    "type": "lesson",
+    "text": "Khabar hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}
