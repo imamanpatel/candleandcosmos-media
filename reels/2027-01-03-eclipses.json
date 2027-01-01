@@ -1,0 +1,79 @@
+{
+ "id": "2027-01-03-eclipses",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "grahan",
+  "surya",
+  "chandra",
+  "andhera",
+  "india",
+  "trade",
+  "comment"
+ ],
+ "scenes": [
+  {
+   "chip": "COSMIC CALENDAR · 2027",
+   "vo": "दो हज़ार सत्ताईस में पाँच ग्रहण हैं, और एक में लगभग छह मिनट तक दिन में अंधेरा रहेगा।",
+   "cap": "2027 mein 5 grahan hain, aur ek mein lagbhag 6 minute tak din mein andhera rahega.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "2027 MEIN",
+     "5 GRAHAN",
+     "6 MIN ANDHERA"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दो सूर्य ग्रहण, छह फ़रवरी और दो अगस्त। और तीन हल्के उपछाया चंद्र ग्रहण।",
+   "cap": "Do surya grahan, 6 Feb aur 2 Aug. Aur teen halke upchhaya chandra grahan.",
+   "card": {
+    "type": "list",
+    "title": "Tareekhen (IST)",
+    "items": [
+     "6 Feb: valayakar surya",
+     "21 Feb: upchhaya chandra",
+     "18 Jul: upchhaya chandra",
+     "2 Aug: poorna surya",
+     "17 Aug: upchhaya chandra"
+    ]
+   }
+  },
+  {
+   "vo": "दो अगस्त के ग्रहण में छह मिनट से ज़्यादा अंधेरा रहेगा, पर भारत से सिर्फ़ आंशिक ग्रहण दिखेगा।",
+   "cap": "2 Aug ke grahan mein 6 minute se zyada andhera rahega, par India se sirf aanshik grahan dikhega.",
+   "card": {
+    "type": "text",
+    "text": "2 Aug: 6 min 23 s tak poorna grahan",
+    "sub": "India se sirf aanshik"
+   }
+  },
+  {
+   "vo": "ग्रहण पर ट्रेड? नहीं। ग्रहण देखना? हाँ। कमेंट करो, कौन सा देखोगे?",
+   "cap": "Grahan pe trade? Nahi. Grahan dekhna? Haan. Comment karo, kaunsa dekhoge?",
+   "card": {
+    "type": "lesson",
+    "text": "Grahan pe trade? Nahi. Dekhna? Haan"
+   }
+  }
+ ]
+}

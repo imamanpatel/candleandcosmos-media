@@ -1,0 +1,120 @@
+{
+ "id": "2027-01-02-recap",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "nifty",
+  "sensex",
+  "auto",
+  "media",
+  "2026",
+  "tel",
+  "expiry",
+  "results",
+  "prediction",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "HAFTE KA HISAAB · 28 DEC–1 JAN",
+   "vo": "पाँच दिन ऊपर-नीचे, पर पूरे हफ़्ते में निफ़्टी सिर्फ़ पाँच अंक हिला।",
+   "cap": "5 din upar-neeche, par poore hafte mein Nifty sirf 5 ank hila.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "5 DIN KA HUNGAMA",
+     "NIFTY SIRF",
+     "-5 POINT"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "ऑटो एक दशमलव तीन प्रतिशत चढ़ा, और मीडिया क़रीब तीन प्रतिशत गिरा।",
+   "cap": "Auto 1.3% chadha, aur Media kareeb 3% gira.",
+   "card": {
+    "type": "table",
+    "title": "Hafte ka close",
+    "rows": [
+     {
+      "label": "Nifty 50",
+      "value": "25,275.50",
+      "change": "-0.02%",
+      "tone": "down"
+     },
+     {
+      "label": "Sensex",
+      "value": "82,154.55",
+      "change": "-0.03%",
+      "tone": "down"
+     },
+     {
+      "label": "Nifty Auto",
+      "value": "top",
+      "change": "+1.3%",
+      "tone": "up"
+     },
+     {
+      "label": "Nifty Media",
+      "value": "bottom",
+      "change": "~-3%",
+      "tone": "down"
+     }
+    ],
+    "note": "NSE / BSE · week to 1 Jan"
+   }
+  },
+  {
+   "vo": "दो हज़ार छब्बीस में निफ़्टी तीन दशमलव एक प्रतिशत गिरा, दो हज़ार पंद्रह के बाद पहली सालाना गिरावट। और एक जनवरी को कच्चा तेल क़रीब सात प्रतिशत उछला।",
+   "cap": "2026 mein Nifty 3.1% gira, 2015 ke baad pehli saalana girawat. Aur 1 Jan ko kachcha tel kareeb 7% uchhla.",
+   "card": {
+    "type": "list",
+    "title": "Badi khabar",
+    "items": [
+     "2026: Nifty -3.1%",
+     "2015 ke baad pehli saalana girawat",
+     "1 Jan: Brent ~7% upar, ~$90"
+    ]
+   }
+  },
+  {
+   "vo": "अगले हफ़्ते मंगलवार को एक्सपायरी, गुरुवार को जीडीपी का अनुमान, और बारह जनवरी से नतीजों का सीज़न।",
+   "cap": "Agle hafte Tuesday ko expiry, Thursday ko GDP ka anumaan, aur 12 Jan se results season.",
+   "card": {
+    "type": "list",
+    "title": "Agle hafte",
+    "items": [
+     "Tue 5: Nifty expiry",
+     "Thu 7: GDP anumaan",
+     "Fri 8: US jobs data",
+     "Tue 12: TCS result"
+    ]
+   }
+  },
+  {
+   "vo": "ये हिसाब है, प्रेडिक्शन नहीं। उस दोस्त को भेजो जो नए साल की छुट्टी पर था।",
+   "cap": "Ye hisaab hai, prediction nahi. Us dost ko bhejo jo naye saal ki chhutti pe tha.",
+   "card": {
+    "type": "lesson",
+    "text": "Hisaab hai, prediction nahi. Dost ko bhejo"
+   }
+  }
+ ]
+}

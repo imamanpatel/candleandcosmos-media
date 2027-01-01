@@ -1,0 +1,76 @@
+{
+ "id": "2027-01-08-fomo",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "fomo",
+  "profit",
+  "plan",
+  "stop-loss",
+  "loss",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "TRADING PSYCHOLOGY",
+   "vo": "सबका प्रॉफ़िट देखकर आप भी कूद गए? इसे फ़ोमो कहते हैं।",
+   "cap": "Sabka profit dekh ke aap bhi kood gaye? Ise FOMO kehte hain.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "SABKA PROFIT",
+     "DEKH KE",
+     "KOOD GAYE?"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "फ़ोमो, यानी छूट जाने का डर। मौक़ा हाथ से न निकल जाए, इस डर में जल्दबाज़ी।",
+   "cap": "FOMO, yaani chhoot jaane ka darr. Mauka haath se na nikal jaaye, is darr mein jaldbaazi.",
+   "card": {
+    "type": "text",
+    "text": "FOMO = Fear Of Missing Out",
+    "sub": "Chhoot jaane ka darr"
+   }
+  },
+  {
+   "vo": "पहचान? प्लान के बिना एंट्री, कैंडल भाग चुकी फिर भी ख़रीदा, और स्टॉप लॉस भूल गए।",
+   "cap": "Pehchaan? Plan ke bina entry, candle bhaag chuki phir bhi khareeda, aur stop-loss bhool gaye.",
+   "card": {
+    "type": "list",
+    "title": "FOMO ke sanket",
+    "items": [
+     "Plan ke bina entry",
+     "Candle bhaag chuki, phir bhi liya",
+     "Stop-loss bhool gaye"
+    ]
+   }
+  },
+  {
+   "vo": "याद रखो, ट्रेड छूटना लॉस नहीं है। उस दोस्त को भेजो जो हर रैली के टॉप पर घुसता है।",
+   "cap": "Yaad rakho, trade chhootna loss nahi hai. Us dost ko bhejo jo har rally ke top pe ghusta hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Trade miss hona loss nahi hai"
+   }
+  }
+ ]
+}

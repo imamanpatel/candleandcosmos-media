@@ -1,0 +1,85 @@
+{
+ "id": "2027-01-04-results",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "results",
+  "revenue",
+  "margin",
+  "profit",
+  "umeed",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "RESULTS SEASON · 12 JAN",
+   "vo": "बारह जनवरी से नतीजों का सीज़न शुरू। हर रिज़ल्ट में बस तीन नंबर देखो।",
+   "cap": "12 Jan se results season shuru. Har result mein bas 3 number dekho.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "12 JAN SE RESULTS",
+     "BAS 3 NUMBER",
+     "DEKHO"
+    ],
+    "colors": [
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      242,
+      244,
+      248
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "रेवेन्यू, यानी कितना बेचा। मार्जिन, यानी ख़र्चे के बाद कितना बचा। और नेट प्रॉफ़िट, टैक्स के बाद की असली कमाई।",
+   "cap": "Revenue, yaani kitna becha. Margin, yaani kharche ke baad kitna bacha. Aur net profit, tax ke baad ki asli kamai.",
+   "card": {
+    "type": "list",
+    "title": "3 number",
+    "items": [
+     "Revenue: kitna becha",
+     "EBITDA margin: kitna bacha",
+     "Net profit: tax ke baad"
+    ]
+   }
+  },
+  {
+   "vo": "और हमेशा पिछले साल की इसी तिमाही से तुलना करो।",
+   "cap": "Aur hamesha pichhle saal ki isi timahi se tulna karo.",
+   "card": {
+    "type": "text",
+    "text": "YoY = Year on Year",
+    "sub": "Pichhle saal ka isi quarter"
+   }
+  },
+  {
+   "vo": "अच्छा रिज़ल्ट, फिर भी शेयर गिरा? क्योंकि उम्मीद उससे ज़्यादा की थी।",
+   "cap": "Achha result, phir bhi share gira? Kyunki umeed usse zyada ki thi.",
+   "card": {
+    "type": "text",
+    "text": "Achha result, phir bhi gira?",
+    "sub": "Umeed vs asli number"
+   }
+  },
+  {
+   "vo": "उस दोस्त को भेजो जो रिज़ल्ट के दिन सिर्फ़ हेडलाइन पढ़ता है।",
+   "cap": "Us dost ko bhejo jo result ke din sirf headline padhta hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Headline nahi, 3 number padho. Dost ko bhejo"
+   }
+  }
+ ]
+}

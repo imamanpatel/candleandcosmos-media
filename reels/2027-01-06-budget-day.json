@@ -1,0 +1,92 @@
+{
+ "id": "2027-01-06-budget-day",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "budget",
+  "sensex",
+  "umeed",
+  "elaan",
+  "jua",
+  "comment"
+ ],
+ "scenes": [
+  {
+   "chip": "BUDGET COUNTDOWN",
+   "vo": "बजट के दिन सेंसेक्स पाँच प्रतिशत भी चढ़ा है, और दो दशमलव चार प्रतिशत भी गिरा है।",
+   "cap": "Budget ke din Sensex 5% bhi chadha hai, aur 2.4% bhi gira hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "BUDGET DAY",
+     "+5%",
+     "YA -2.4%?"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      74,
+      222,
+      128
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "दो हज़ार इक्कीस में पाँच प्रतिशत ऊपर, दो हज़ार बीस में दो दशमलव चार प्रतिशत नीचे, और दो हज़ार छब्बीस में क़रीब दो प्रतिशत नीचे।",
+   "cap": "2021 mein 5% upar, 2020 mein 2.4% neeche, aur 2026 mein kareeb 2% neeche.",
+   "card": {
+    "type": "table",
+    "title": "Budget day: Sensex",
+    "rows": [
+     {
+      "label": "1 Feb 2021",
+      "value": "+2,315",
+      "change": "+5.0%",
+      "tone": "up"
+     },
+     {
+      "label": "1 Feb 2020",
+      "value": "-988",
+      "change": "-2.43%",
+      "tone": "down"
+     },
+     {
+      "label": "1 Feb 2026",
+      "value": "-1,547",
+      "change": "-1.88%",
+      "tone": "down"
+     }
+    ],
+    "note": "BSE · points and % change"
+   }
+  },
+  {
+   "vo": "वजह? बाज़ार पहले से कुछ उम्मीद करता है। ऐलान उससे अलग हो, तो झटका लगता है।",
+   "cap": "Wajah? Bazaar pehle se kuch umeed karta hai. Elaan usse alag ho, toh jhatka lagta hai.",
+   "card": {
+    "type": "text",
+    "text": "Umeed vs elaan",
+    "sub": "Farq jitna bada, jhatka utna bada"
+   }
+  },
+  {
+   "vo": "इस बार बजट एक फ़रवरी को आने की उम्मीद है। समझो, जुआ मत खेलो। बजट सीरीज़ चाहिए? कमेंट में हाँ लिखो।",
+   "cap": "Is baar Budget 1 Feb ko aane ki umeed hai. Samjho, jua mat khelo. Budget series chahiye? Comment mein haan likho.",
+   "card": {
+    "type": "lesson",
+    "text": "Budget samjho, jua mat khelo"
+   }
+  }
+ ]
+}

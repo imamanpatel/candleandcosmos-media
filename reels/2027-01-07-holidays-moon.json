@@ -1,0 +1,78 @@
+{
+ "id": "2027-01-07-holidays-moon",
+ "engine": "ai4b",
+ "voice": "hm_psi",
+ "speed": 0.95,
+ "keywords": [
+  "chhuttiyan",
+  "chand",
+  "holi",
+  "diwali",
+  "eid",
+  "bhejo"
+ ],
+ "scenes": [
+  {
+   "chip": "NSE HOLIDAYS 2027",
+   "vo": "दो हज़ार सत्ताईस में एनएसई की दस छुट्टियाँ हैं, और आठ की तारीख़ चाँद तय करता है।",
+   "cap": "2027 mein NSE ki 10 chhuttiyan hain, aur 8 ki tareekh chand tay karta hai.",
+   "card": {
+    "type": "title",
+    "lines": [
+     "NSE KI 10 CHHUTTIYAN",
+     "8 KI TAREEKH",
+     "CHAND SE"
+    ],
+    "colors": [
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      108,
+      184,
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "vo": "होली, ईद, दिवाली, राम नवमी, महावीर जयंती, बक़रीद और मुहर्रम, सब चाँद के कैलेंडर से।",
+   "cap": "Holi, Eid, Diwali, Ram Navami, Mahavir Jayanti, Bakri Id aur Muharram, sab chand ke calendar se.",
+   "card": {
+    "type": "list",
+    "title": "Chand wali chhuttiyan",
+    "items": [
+     "Id-ul-Fitr: Wed 10 Mar",
+     "Holi: Mon 22 Mar",
+     "Diwali: Fri 29 Oct",
+     "+ Ram Navami, Mahavir Jayanti",
+     "+ Bakri Id, Muharram"
+    ]
+   }
+  },
+  {
+   "vo": "गुड फ़्राइडे भी ईस्टर की पूर्णिमा से तय होता है। सिर्फ़ गणतंत्र दिवस और आंबेडकर जयंती की तारीख़ पक्की रहती है।",
+   "cap": "Good Friday bhi Easter ki poornima se tay hota hai. Sirf Republic Day aur Ambedkar Jayanti ki tareekh pakki rehti hai.",
+   "card": {
+    "type": "text",
+    "text": "Fixed tareekh: sirf 2",
+    "sub": "26 Jan aur 14 Apr"
+   }
+  },
+  {
+   "vo": "कैलेंडर सेव करो, और उस दोस्त को भेजो जो छुट्टी के दिन भी ऐप खोलता है।",
+   "cap": "Calendar save karo, aur us dost ko bhejo jo chhutti ke din bhi app kholta hai.",
+   "card": {
+    "type": "lesson",
+    "text": "Calendar save karo. Dost ko bhejo"
+   }
+  }
+ ]
+}

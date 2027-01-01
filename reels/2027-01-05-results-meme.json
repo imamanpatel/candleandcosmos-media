@@ -1,0 +1,70 @@
+{
+ "id": "2027-01-05-results-meme",
+ "keywords": [],
+ "scenes": [
+  {
+   "chip": "RESULTS SEASON · EXPIRY DAY",
+   "dur": 2.4,
+   "card": {
+    "type": "title",
+    "lines": [
+     "RESULT SE PEHLE",
+     "VS",
+     "RESULT KE BAAD"
+    ],
+    "colors": [
+     [
+      108,
+      184,
+      255
+     ],
+     [
+      242,
+      244,
+      248
+     ],
+     [
+      248,
+      113,
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "dur": 2.5,
+   "card": {
+    "type": "text",
+    "text": "Pehle: 'Result achha aayega, rocket'"
+   }
+  },
+  {
+   "dur": 2.3,
+   "card": {
+    "type": "text",
+    "text": "Result: profit +20%"
+   }
+  },
+  {
+   "dur": 2.3,
+   "card": {
+    "type": "text",
+    "text": "Share: -5%"
+   }
+  },
+  {
+   "dur": 2.7,
+   "card": {
+    "type": "text",
+    "text": "Trader: 'Ye market logic se nahi chalta kya?'"
+   }
+  },
+  {
+   "dur": 2.6,
+   "card": {
+    "type": "lesson",
+    "text": "Umeed pehle hi price mein thi. Dost ko bhejo"
+   }
+  }
+ ]
+}

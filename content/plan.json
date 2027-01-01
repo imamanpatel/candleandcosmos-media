@@ -1043,34 +1043,40 @@
    "pillar": "Recap",
    "tags": "recap",
    "title": "Hafte ka hisaab: 28 Dec – 1 Jan",
-   "hook_text": "Saal badla, hisaab wahi 📊",
-   "hook_vo": "Naya saal, wahi weekly hisaab.",
+   "hook_text": "5 DIN KA HUNGAMA / NIFTY SIRF / -5 POINT",
+   "hook_vo": "Paanch din upar-neeche, par poore hafte mein Nifty sirf paanch ank hila.",
    "beats": [
-    "Nifty & Sensex weekly change: [FILL]",
-    "Top sector gainer / loser: [FILL]",
-    "Santa rally window ka result (US): [FILL]",
-    "Agle hafte: Nifty expiry Tue 5 Jan • New Moon 7–8 Jan"
+    "Hafte ka close: Nifty 25,275.50 (-0.02%), Sensex 82,154.55 (-0.03%), Auto +1.3% top, Media ~-3% bottom",
+    "Badi khabar: 2026 mein Nifty -3.1% (2015 ke baad pehli saalana girawat); 1 Jan Brent ~7% uchhla (US-Iran tanav)",
+    "Agle hafte: Tue 5 Nifty expiry, Thu 7 GDP anumaan, Fri 8 US jobs data, 12 Jan TCS se results season",
+    "Hisaab hai, prediction nahi. Send CTA"
    ],
-   "cta": "Har Saturday — follow karo.",
-   "visuals": "Weekly template.",
-   "audio": "Signature beat",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos",
-   "caption": "Hafte ka hisaab: 28 Dec – 1 Jan\nHar Saturday — follow karo.\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo New Year ki chhutti pe tha 📤",
+   "visuals": "Hook title, closing table, news list, next-week list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "caption": "Stock market weekly recap in Hindi: Nifty, Sensex, sectors | 28 Dec – 1 Jan 📊\nPoore hafte uthal-puthal, par Nifty sirf 5 ank neeche (-0.02%). Auto +1.3% sabse aage, Media kareeb -3% sabse peeche.\nUs dost ko bhejo jo New Year ki chhutti pe tha 📤\n\nSources: NSE/BSE closing data (NationPress, HDFC Sky, Upstox), Univest, Marketcalls, DSIJ, The Week\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-02-recap.json",
+   "sources": "Closes 1 Jan 2027: Nifty 25,275.50 (-34.40, -0.14%), Sensex 82,154.55 (-94.64, -0.12%) (NationPress, HDFC Sky; Upstox 25,275 / 82,154). Week vs 24 Dec closes 25,280.40 / 82,179.20 (Liquide, last week's recap): Nifty -4.90 = -0.02%, Sensex -24.65 = -0.03%. Sectors week (own calculation, no outlet published a weekly table): Nifty Auto 27,921.15 -> 28,273.25 = +1.26% (Univest levels) = +1.25% compounding daily moves (Marketcalls, HDFC Sky, Liquide, Upstox). Nifty Media -3.25% compounding daily moves (Marketcalls; cross-checked HDFC Sky 28/29 Dec, Finology 30 Dec, DSIJ 31 Dec; 1 Jan -0.33% DSIJ only — -2.9% even at 0, so shown as ~-3%). 2026: Nifty -3.1%, first annual fall since 2015 (31 Dec After the Bell sources; The Week 'first annual decline in 11 years'; Particle 'first annual losses since 2015'). Brent +~7% to ~$90 on 1 Jan on US-Iran tensions (HDFC Sky ~7% to $90.20; The Week ~7% just above $90; Particle $90.33). Next week: Nifty weekly expiry Tue 5 Jan, Sensex Thu 7 Jan (Lemonn, InCred Money); NSO FY27 first advance GDP estimates Thu 7 Jan (MoSPI calendar, Business Today); US Dec jobs report Fri 8 Jan 8:30 ET = 7 PM IST (BLS schedule, Regards of Wall Street); TCS Q3 Tue 12 Jan (Business Today, Angel One); New Moon 8 Jan 01:54 IST (USNO, Griffith Observatory)."
   },
   "post": {
    "pillar": "Recap",
    "tags": "recap",
-   "format": "Carousel (5 slides)",
+   "format": "Carousel (7 slides)",
    "title": "Weekly Recap: 28 Dec – 1 Jan",
    "slides": [
-    "The week in numbers: 28 Dec – 1 Jan",
-    "Nifty 50: [FILL] | Sensex: [FILL]",
-    "Sectors: Top [FILL] / Bottom [FILL]",
-    "Big news: [FILL]",
-    "Next week: Expiry Tue 5 Jan • New Moon 7–8 Jan"
+    "Five sessions of swings, and the Nifty moved just 5 points",
+    "Nifty 50 — closed at 25,275.50 on Friday, down 0.02% (4.9 points) for the week",
+    "Sensex — closed at 82,154.55 on Friday, down 25 points (0.03%) for the week",
+    "Top sector — Nifty Auto, up 1.3% for the week",
+    "Bottom sector — Nifty Media, down about 3% for the week",
+    "Big news: 2026 ended with the Nifty down 3.1%, its first yearly fall since 2015. On 1 Jan, Brent crude jumped about 7% to around $90 on US–Iran tensions",
+    "Next week: Nifty expiry Tue 5 • GDP advance estimate Thu 7 • US jobs data Fri 8 (7 PM IST) • Results season opens with TCS on Tue 12"
    ],
-   "caption": "The first recap of the year 📊 From NSE/BSE closing data.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#sensex #sharemarketindia #nifty50 #weeklyrecap #candleandcosmos"
+   "caption": "Stock market weekly recap: Nifty, Sensex and sectors, 28 Dec 2026 – 1 Jan 2027 📊\nFive sessions of swings, and the Nifty ended the week just 5 points lower. Auto led; Media lagged.\nSend this to a friend who was on New Year leave 📤\n\nSources: NSE/BSE closing data (NationPress, HDFC Sky, Upstox), Univest, Marketcalls, DSIJ, The Week\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#nifty50 #sensex #stockmarketindia #weeklyrecap #candleandcosmos",
+   "sources": "Closes 1 Jan 2027: Nifty 25,275.50 (-34.40, -0.14%), Sensex 82,154.55 (-94.64, -0.12%) (NationPress, HDFC Sky; Upstox 25,275 / 82,154). Week vs 24 Dec closes 25,280.40 / 82,179.20 (Liquide, last week's recap): Nifty -4.90 = -0.02%, Sensex -24.65 = -0.03%. Sectors week (own calculation, no outlet published a weekly table): Nifty Auto 27,921.15 -> 28,273.25 = +1.26% (Univest levels) = +1.25% compounding daily moves (Marketcalls, HDFC Sky, Liquide, Upstox). Nifty Media -3.25% compounding daily moves (Marketcalls; cross-checked HDFC Sky 28/29 Dec, Finology 30 Dec, DSIJ 31 Dec; 1 Jan -0.33% DSIJ only — -2.9% even at 0, so shown as ~-3%). 2026: Nifty -3.1%, first annual fall since 2015 (31 Dec After the Bell sources; The Week 'first annual decline in 11 years'; Particle 'first annual losses since 2015'). Brent +~7% to ~$90 on 1 Jan on US-Iran tensions (HDFC Sky ~7% to $90.20; The Week ~7% just above $90; Particle $90.33). Next week: Nifty weekly expiry Tue 5 Jan, Sensex Thu 7 Jan (Lemonn, InCred Money); NSO FY27 first advance GDP estimates Thu 7 Jan (MoSPI calendar, Business Today); US Dec jobs report Fri 8 Jan 8:30 ET = 7 PM IST (BLS schedule, Regards of Wall Street); TCS Q3 Tue 12 Jan (Business Today, Angel One); New Moon 8 Jan 01:54 IST (USNO, Griffith Observatory).",
+   "media": "week5-en/2027-01-02_*.png"
   }
  },
  {
@@ -1080,20 +1086,22 @@
   "reel": {
    "pillar": "Cosmos",
    "tags": "cosmos",
-   "title": "2027 ka cosmic calendar: 5 eclipses 🌘",
-   "hook_text": "2027 mein 5 eclipses hain — aur ek century ka sabse lamba wala 🌑",
-   "hook_vo": "2027 mein paanch grahan hain. Aur ek total solar eclipse jo bahut lamba chalega.",
+   "title": "2027 ka cosmic calendar: 5 grahan 🌘",
+   "hook_text": "2027 MEIN / 5 GRAHAN / 6 MIN KA ANDHERA",
+   "hook_vo": "2027 mein paanch grahan hain, aur ek mein lagbhag chhah minute din mein andhera rahega.",
    "beats": [
-    "6 Feb: Annular Solar Eclipse • 20 Feb: Penumbral Lunar",
-    "18 Jul: Penumbral Lunar • 2 Aug: Total Solar (bahut lambi totality) • 17 Aug: Penumbral Lunar",
-    "Hum inhe track karenge — aur saath mein market ka data bhi dikhayenge, bina 'predictions' ke.",
-    "Grahan pe trade? Nahi. Grahan pe content? Haan 😄"
+    "6 Feb valayakar surya • 21 Feb upchhaya chandra • 18 Jul upchhaya chandra • 2 Aug poorna surya • 17 Aug upchhaya chandra (IST)",
+    "2 Aug: totality ~6 min 23 s, 2114 tak zameen se sabse lamba; India se sirf aanshik",
+    "Grahan pe trade? Nahi. Grahan dekhna? Haan. Comment CTA"
    ],
-   "cta": "Kaunsa eclipse dekhne ka plan hai? 👇",
-   "visuals": "Eclipse animations, calendar strip.",
-   "audio": "Space cinematic",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos",
-   "caption": "2027 ka cosmic calendar: 5 eclipses 🌘\nKaunsa eclipse dekhne ka plan hai? 👇\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Kaunsa grahan dekhne ka plan hai? Comment karo 👇",
+   "visuals": "Hook title, date list, text card, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#eclipse2027 #solareclipse #grahan #stockmarketindia #candleandcosmos",
+   "caption": "Eclipse 2027 dates in Hindi: 5 grahan, ek 6 minute wala 🌘\n2027 mein 2 surya grahan aur 3 upchhaya chandra grahan. 2 Aug wala poorna surya grahan 6 min se zyada — par India se sirf aanshik.\nKaunsa grahan dekhne ka plan hai? Comment karo 👇\n\nSources: NASA eclipse site, Sky & Telescope, OneIndia\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-03-eclipses.json",
+   "sources": "2027 eclipses (NASA 'Eclipses During 2027', OneIndia, Patrika): 6 Feb annular solar 21:30 IST (not visible in India); 20 Feb 23:13 UT = 21 Feb 04:43 IST penumbral lunar (India, faint); 18 Jul penumbral lunar 21:33 IST (India, faint); 2 Aug total solar 15:37 IST, partial from India, totality up to ~6 min 23 s (NASA 6m23s; Sky & Telescope 6m22s), longest on land until 2114; 17 Aug penumbral lunar 12:44 IST (not visible in India).",
+   "note": "Fixed the original hook claim ('century ka sabse lamba'): the longest totality of the 21st century was 22 Jul 2009 (6m39s)."
   },
   "post": {
    "pillar": "Cosmos",
@@ -1101,52 +1109,60 @@
    "format": "Carousel (4 slides)",
    "title": "Cosmic Calendar: 4–10 Jan",
    "slides": [
-    "Cosmic Calendar 4–10 Jan",
-    "Market: Nifty expiry Tue 5 Jan • Q3 results season is about to begin (companies announce dates)",
-    "Sky: New Moon 7 Jan (UTC) / early 8 Jan IST",
-    "New moon, new journal page"
+    "First full week of 2027: two expiries, GDP data and a New Moon",
+    "Market: Nifty weekly expiry Tue 5 Jan • Sensex weekly expiry Thu 7 Jan • GDP advance estimate for FY27 Thu 7 Jan • No NSE holiday this week",
+    "Sky: New Moon on Fri 8 Jan at 1:54 AM IST (Thu 7 Jan, 20:24 UTC) — the first of 2027",
+    "Our take: Results season opens with TCS on 12 Jan. A new Moon won't move your P&L. Your process will"
    ],
-   "caption": "The first cosmic calendar of the year 🌙 Save it!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#moonphase #fullmoon #marketpsychology #financialastrology #candleandcosmos"
+   "caption": "Stock market calendar and moon phase this week: 4–10 Jan 2027 🌑\nTwo weekly expiries, India's GDP advance estimate and the year's first New Moon.\nSave this and send it to your trading buddy 📤\n\nSources: Lemonn, InCred Money (expiry); MoSPI calendar, Business Today (GDP); NSE holiday circular, Angel One; USNO, Griffith Observatory (Moon)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#moonphase #stockmarketindia #fnoexpiry #gdp #candleandcosmos",
+   "sources": "Nifty weekly expiry Tuesday, Sensex Thursday (Lemonn, InCred Money); FY27 first advance GDP estimate 7 Jan (MoSPI release calendar, Business Today 29 Dec); only Jan 2027 NSE holiday is 26 Jan (NSE circular 22 Dec 2026, Angel One); New Moon 7 Jan 20:24 UTC = 8 Jan 01:54 IST (USNO, Griffith); TCS Q3 12 Jan (Business Today, Angel One).",
+   "media": "week5-en/2027-01-03_*.png"
   }
  },
  {
   "date": "2027-01-04",
   "weekday": "Mon",
-  "events": "",
+  "events": "Q3 FY27 results season opens 12 Jan (TCS)",
   "reel": {
    "pillar": "Education",
    "tags": "edu",
    "title": "Quarterly result kaise padhein: sirf 3 numbers",
-   "hook_text": "Result season aa raha hai — 3 numbers dekho, bas 📑",
-   "hook_vo": "Results season aa raha hai. Har result mein bas teen number dekho.",
+   "hook_text": "12 JAN SE RESULTS / BAS 3 NUMBER / DEKHO",
+   "hook_vo": "Baarah January se results season shuru. Har result mein bas teen number dekho.",
    "beats": [
-    "1. Revenue — company ne kitna becha (YoY growth dekho).",
-    "2. Operating margin (EBITDA margin) — kamai mein se kitna bacha operations ke baad.",
-    "3. Net profit (PAT) — sab kharche ke baad.",
-    "Bonus: management commentary padho. Aur yaad rakho — 'achha result' pe bhi price gir sakta hai (expectations)."
+    "1. Revenue — kitna becha (pichhle saal ke isi quarter se tulna)",
+    "2. EBITDA margin — har sau rupaye ki bikri mein se operations ke baad kitna bacha",
+    "3. Net profit — saare kharche, byaaj aur tax ke baad",
+    "Achha result, phir bhi share gira? Umeed vs asli number. Send CTA"
    ],
-   "cta": "Save karo — results season mein kaam aayega 📌",
-   "visuals": "Mock result table (fictional company 'ABC Ltd'), highlight 3 rows.",
-   "audio": "Lo-fi",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
-   "caption": "Quarterly result kaise padhein: sirf 3 numbers\nSave karo — results season mein kaam aayega 📌\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jo result ke din sirf headline padhta hai 📤",
+   "visuals": "Hook title, list of 3 numbers, text card, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#quarterlyresults #q3results #stockmarketindia #investingforbeginners #candleandcosmos",
+   "caption": "How to read quarterly results in Hindi: sirf 3 numbers 📑\nResults season 12 Jan (TCS) se shuru. Revenue, EBITDA margin, net profit — aur ek twist: umeed vs asli number.\nUs dost ko bhejo jo result ke din sirf headline padhta hai 📤\n\nSources: Business Today, Angel One (TCS Q3 date)\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-04-results.json",
+   "sources": "TCS Q3 FY27 results Tue 12 Jan 2027 (Business Today 23 Dec 2026, Angel One)."
   },
   "post": {
    "pillar": "Education",
    "tags": "edu",
-   "format": "Carousel (6 slides)",
+   "format": "Carousel (8 slides)",
    "title": "How to read a quarterly result: fictional ABC Ltd",
    "slides": [
-    "How to read a quarterly result (example: fictional ABC Ltd)",
-    "Revenue: ₹1,000 cr → ₹1,150 cr = 15% YoY",
-    "EBITDA margin: 18% → 20%",
-    "Net profit: ₹100 cr → ₹110 cr = 10% YoY",
-    "So why did the price fall? The market expected 20%",
-    "Lesson: look at the numbers and the expectations. Save this"
+    "Read any quarterly result in 3 numbers, before 12 Jan",
+    "Revenue — how much the company sold. Compare it with the same quarter last year (YoY)",
+    "EBITDA margin — out of every ₹100 of sales, what's left after running the business",
+    "Net profit — what's left after all costs, interest and tax. Also called PAT",
+    "Example: fictional ABC Ltd. Revenue ₹1,000 cr → ₹1,150 cr = 15% YoY",
+    "EBITDA margin 18% → 20%. Net profit ₹100 cr → ₹110 cr = 10% YoY",
+    "So why did the price fall? The market expected 20% profit growth. Prices react to results vs expectations",
+    "Bonus: read the management commentary too. Save this for results season"
    ],
-   "caption": "Results-season cheat sheet 📑 (The company is fictional — this is not a stock call.)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "How to read quarterly results: a beginner's guide in 3 numbers 📑\nResults season opens with TCS on 12 Jan. Revenue, EBITDA margin and net profit — plus why a 'good' result can still fall.\nSave this and send it to a friend who only reads headlines 📤\n\n(ABC Ltd is fictional — this is not a stock call.)\nSources: Business Today, Angel One (TCS Q3 date)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#quarterlyresults #q3results #fundamentalanalysis #stockmarketindia #candleandcosmos",
+   "sources": "TCS Q3 FY27 results Tue 12 Jan 2027 (Business Today, Angel One). Example company fictional.",
+   "media": "week5-en/2027-01-04_*.png"
   }
  },
  {
@@ -1157,19 +1173,21 @@
    "pillar": "Meme",
    "tags": "meme",
    "title": "Results season mein retail trader",
-   "hook_text": "Result aane se pehle vs baad 📑",
+   "hook_text": "RESULT SE PEHLE / VS / RESULT KE BAAD",
    "hook_vo": "",
    "beats": [
-    "Pehle: 'Result achha aayega, rocket 🚀'",
-    "Result: profit up 20% ✅",
-    "Stock: -5% 📉",
-    "Trader: 'Ye market logic se nahi chalta kya?' 🤯"
+    "Pehle: 'Result achha aayega, rocket'",
+    "Result: profit +20%",
+    "Share: -5%",
+    "Trader: 'Ye market logic se nahi chalta kya?'",
+    "Umeed pehle hi price mein thi. Send CTA"
    ],
-   "cta": "Ye kiske saath hua hai? 🙋",
-   "visuals": "Text over stock footage, 4 beats.",
-   "audio": "Trending plot-twist audio",
-   "hashtags": "#tradermemes #stockmarketmemes #banknifty #sharemarketmemes #candleandcosmos",
-   "caption": "Results season mein retail trader\nYe kiske saath hua hai? 🙋\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "cta": "Us dost ko bhejo jiske saath ye hua hai 📤😂",
+   "visuals": "Title card + text beats (silent meme).",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#tradermemes #stockmarketmemes #quarterlyresults #sharemarketmemes #candleandcosmos",
+   "caption": "Stock market meme in Hindi: results season edition 📑😂\nProfit +20%… aur share -5%. Umeed pehle hi price mein thi.\nUs dost ko bhejo jiske saath ye hua hai 📤😂\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-05-results-meme.json"
   },
   "post": {
    "pillar": "Education",
@@ -1177,10 +1195,11 @@
    "format": "Single image (quiz)",
    "title": "Quiz: What does YoY mean?",
    "slides": [
-    "Quiz: What does YoY mean? A) Year on Year B) Yield on Yield C) Your own Yield"
+    "Quiz: What does YoY mean in a results report? A) Year on Year B) Yield on Yield C) Your own Yield"
    ],
-   "caption": "An easy one 😄 A, B or C? Comment below!\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "YoY meaning in stock market results: quick quiz 🧠\nYou'll see it in every result this season. A, B or C? Comment below 👇\nSend it to a friend starting out 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#quarterlyresults #stockmarketquiz #investingforbeginners #stockmarketindia #candleandcosmos",
+   "media": "week5-en/2027-01-05_*.png"
   }
  },
  {
@@ -1191,34 +1210,118 @@
    "pillar": "Education",
    "tags": "edu",
    "title": "Budget countdown: Budget day pe market itna volatile kyun?",
-   "hook_text": "Budget 2027 aa raha hai — us din market kyun hilta hai? 🏛️",
-   "hook_vo": "Budget aa raha hai. Aur us din market itna kyun hilta hai?",
+   "hook_text": "BUDGET DAY / +5% / YA -2.4%?",
+   "hook_vo": "Budget ke din Sensex paanch pratishat bhi chadha hai, aur 2.4% bhi gira hai.",
    "beats": [
-    "Budget expected 1 Feb 2027 — sarkar ka saal bhar ka kharcha + tax plan.",
-    "Sectors jinpe announcements aati hain (infra, defence, consumption) un pe tez reaction hota hai.",
-    "Expectation vs announcement ka gap = volatility.",
-    "Is series mein: har hafte ek Budget term explain karenge."
+    "Budget day Sensex: 2021 +5.0%, 2020 -2.43%, 2026 -1.88%",
+    "Reaction = umeed vs elaan ka farq",
+    "Budget 2027: 1 Feb expected. Samjho, jua mat khelo. Comment CTA"
    ],
    "cta": "Budget series chahiye? 'Haan' comment karo 🏛️",
-   "visuals": "Parliament-style generic illustration, countdown timer.",
-   "audio": "Tense countdown beat",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos",
-   "caption": "Budget countdown: Budget day pe market itna volatile kyun?\nBudget series chahiye? 'Haan' comment karo 🏛️\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi."
+   "visuals": "Hook title, Budget-day table, text card, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#budget2027 #unionbudget #sensex #stockmarketindia #candleandcosmos",
+   "caption": "Budget 2027 and stock market in Hindi: Budget day pe itna volatile kyun? 🏛️\n2021 mein Sensex +5%, 2020 mein -2.4%, 2026 mein -1.9%. Farq umeed aur elaan ka hai.\nBudget series chahiye? 'Haan' comment karo 🏛️\n\nSources: PTI/Business Standard, Hans India, Upstox, Kotak Neo\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-06-budget-day.json",
+   "sources": "1 Feb 2021 Sensex +2,314.84 (+5.0%) to 48,600.61 (Hans India, Goodreturns); 1 Feb 2020 -987.96 (-2.43%) to 39,735.53 (Business Standard/PTI, ETV Bharat); 1 Feb 2026 -1,546.84 (-1.88%) to 80,722.94 after STT hike (Kotak Neo, Upstox). Budget 2027-28 date not yet notified; expected Mon 1 Feb 2027 in line with practice since 2017 (Arthneeti, Studycaller)."
   },
   "post": {
    "pillar": "Education",
    "tags": "edu",
-   "format": "Carousel (5 slides)",
+   "format": "Carousel (7 slides)",
    "title": "Myth vs Fact: Budget day = guaranteed rally?",
    "slides": [
     "MYTH: The market always rises on Budget day",
     "FACT: Budget days have seen big moves in both directions",
-    "The reaction = expectations vs reality",
-    "Leverage + volatility = a risky mix",
-    "Understand the Budget, don't gamble on it"
+    "1 Feb 2021 — the Sensex jumped 2,315 points (5%)",
+    "1 Feb 2020 — the Sensex fell 988 points (2.4%)",
+    "1 Feb 2026 — the Sensex fell 1,547 points (1.9%) after an STT hike",
+    "Why? The move depends on what was announced versus what the market expected",
+    "Our take: Budget 2027 is expected on Mon 1 Feb. Understand it, don't gamble on it"
    ],
-   "caption": "Budget day is not lottery day 🏛️\nSave this and follow for our Budget series.\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
-   "hashtags": "#stockmarketindia #nifty50 #candlestickpatterns #tradingeducation #candleandcosmos"
+   "caption": "Budget day stock market: myth vs fact 🏛️\nDoes the Sensex always rally on Budget day? 2021: +5%. 2020: -2.4%. 2026: -1.9%.\nSave this and send it to a friend planning a 'Budget trade' 📤\n\nSources: PTI/Business Standard, Hans India, Upstox, Kotak Neo\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#budget2027 #unionbudget #sensex #stockmarketindia #candleandcosmos",
+   "sources": "1 Feb 2021 Sensex +2,314.84 (+5.0%) to 48,600.61 (Hans India, Goodreturns); 1 Feb 2020 -987.96 (-2.43%) to 39,735.53 (Business Standard/PTI, ETV Bharat); 1 Feb 2026 -1,546.84 (-1.88%) to 80,722.94 after STT hike (Kotak Neo, Upstox). Budget 2027-28 date not yet notified; expected Mon 1 Feb 2027 in line with practice since 2017 (Arthneeti, Studycaller).",
+   "media": "week5-en/2027-01-06_*.png"
+  }
+ },
+ {
+  "date": "2027-01-07",
+  "weekday": "Thu",
+  "events": "Sensex weekly expiry; NSO FY27 GDP advance estimate; New Moon 8 Jan 01:54 IST",
+  "reel": {
+   "pillar": "Cosmos",
+   "tags": "cosmos",
+   "title": "NSE holidays 2027: 10 mein se 8 chhuttiyan chand tay karta hai",
+   "hook_text": "NSE KI 10 CHHUTTIYAN / 8 KI TAREEKH / CHAND SE",
+   "hook_vo": "2027 mein NSE ki das chhuttiyan hain, aur aath ki tareekh chand tay karta hai.",
+   "beats": [
+    "Holi 22 Mar, Id-ul-Fitr 10 Mar, Diwali 29 Oct (Muhurat), Ram Navami, Mahavir Jayanti, Bakri Id, Muharram, Good Friday",
+    "Sirf Republic Day aur Ambedkar Jayanti fixed tareekh",
+    "Islamic tyohaar chand dikhne pe badal sakte hain. Send CTA"
+   ],
+   "cta": "Calendar save karo, aur us dost ko bhejo jo chhutti ke din bhi app kholta hai 📤",
+   "visuals": "Hook title, list, text card, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#stockmarketholidays2027 #nse #marketholiday #stockmarketindia #candleandcosmos",
+   "caption": "Stock market holidays 2027 list in Hindi: 10 mein se 8 chand se 🌙\nHoli, Eid, Diwali… NSE ki 10 weekday chhuttiyon mein se 8 ki tareekh lunar calendar se aati hai.\nSave karo, aur us dost ko bhejo jo chhutti ke din bhi app kholta hai 📤\n\nSources: NSE circular (22 Dec 2026), Angel One\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-07-holidays-moon.json",
+   "sources": "NSE 2027 holidays (NSE circular 22 Dec 2026; Angel One): 10 weekday holidays — 26 Jan Republic Day, 10 Mar Id-ul-Fitr, 22 Mar Holi, 26 Mar Good Friday, 14 Apr Ambedkar Jayanti, 15 Apr Ram Navami, 19 Apr Mahavir Jayanti, 17 May Bakri Id, 16 Jun Muharram, 29 Oct Diwali Laxmi Pujan (Muhurat trading). Moon-set dates: Hindu/Jain lunar tithis (Holi, Ram Navami, Mahavir Jayanti, Diwali), Islamic lunar months (Id-ul-Fitr, Bakri Id, Muharram; can shift with moon sighting), Good Friday via Easter (Paschal full moon) = 8 of 10. Fixed solar dates: Republic Day, Ambedkar Jayanti."
+  },
+  "post": {
+   "pillar": "Cosmos",
+   "tags": "cosmos",
+   "format": "Single image (quiz)",
+   "title": "Quiz: Which 2027 NSE holiday is set by the Moon?",
+   "slides": [
+    "Quiz: Which 2027 NSE holiday gets its date from the Moon? A) Republic Day (26 Jan) B) Diwali (29 Oct) C) Ambedkar Jayanti (14 Apr)"
+   ],
+   "caption": "Stock market holidays 2027 quiz: which one follows the Moon? 🌙\nA, B or C? Comment below 👇 (Tonight's reel has the full answer.)\nSend this to your trading buddy 📤\n\nSource: NSE holiday circular (22 Dec 2026)\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#stockmarketholidays2027 #stockmarketquiz #nse #moonphase #candleandcosmos",
+   "sources": "NSE 2027 holidays (NSE circular 22 Dec 2026; Angel One): 10 weekday holidays — 26 Jan Republic Day, 10 Mar Id-ul-Fitr, 22 Mar Holi, 26 Mar Good Friday, 14 Apr Ambedkar Jayanti, 15 Apr Ram Navami, 19 Apr Mahavir Jayanti, 17 May Bakri Id, 16 Jun Muharram, 29 Oct Diwali Laxmi Pujan (Muhurat trading). Moon-set dates: Hindu/Jain lunar tithis (Holi, Ram Navami, Mahavir Jayanti, Diwali), Islamic lunar months (Id-ul-Fitr, Bakri Id, Muharram; can shift with moon sighting), Good Friday via Easter (Paschal full moon) = 8 of 10. Fixed solar dates: Republic Day, Ambedkar Jayanti.",
+   "media": "week5-en/2027-01-07_*.png"
+  }
+ },
+ {
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "events": "US December jobs report (7 PM IST); New Moon 01:54 IST",
+  "reel": {
+   "pillar": "Psychology",
+   "tags": "psych",
+   "title": "FOMO trading: sabka profit dekh ke kood gaye?",
+   "hook_text": "SABKA PROFIT / DEKH KE / KOOD GAYE?",
+   "hook_vo": "Sabka profit dekh ke aap bhi kood gaye? Isse FOMO kehte hain.",
+   "beats": [
+    "FOMO = Fear Of Missing Out, chhoot jaane ka darr",
+    "Sanket: plan ke bina entry, candle bhaag chuki phir bhi kharida, stop-loss bhool gaye",
+    "Trade miss hona loss nahi hai. Send CTA"
+   ],
+   "cta": "Us dost ko bhejo jo har rally ke top pe ghusta hai 📤",
+   "visuals": "Hook title, text card, list, lesson card.",
+   "audio": "Original lo-fi pad (tools/reel.py)",
+   "hashtags": "#fomo #tradingpsychology #traderlife #stockmarketindia #candleandcosmos",
+   "caption": "FOMO in trading explained in Hindi 😰\nSabka profit dekh ke bina plan kood jaana — FOMO. Yaad rakho: trade miss hona loss nahi hai.\nUs dost ko bhejo jo har rally ke top pe ghusta hai 📤\n\n⚠️ Sirf education/entertainment ke liye. Hum SEBI-registered advisor nahi hain — koi buy/sell call nahi.",
+   "file": "reels/2027-01-08-fomo.json"
+  },
+  "post": {
+   "pillar": "Psychology",
+   "tags": "psych",
+   "format": "Carousel (8 slides)",
+   "title": "Trading psychology glossary: 7 mind traps",
+   "slides": [
+    "7 mind traps that cost traders money, one word each",
+    "FOMO — fear of missing out: jumping in late because everyone else seems to be making money",
+    "Loss aversion — a loss hurts more than an equal gain feels good, so we hold losers too long",
+    "Anchoring — fixing on one number, like your buy price, as if the market cares about it",
+    "Confirmation bias — reading only the news that agrees with your trade",
+    "Herd mentality — buying because everyone in the group is buying",
+    "Recency bias — assuming the last few days will repeat forever",
+    "Overconfidence — a few wins, and you raise size and skip your rules. Which one is yours?"
+   ],
+   "caption": "Trading psychology biases explained: a 7-word glossary 🧠\nFOMO, loss aversion, anchoring and 4 more traps that cost traders money.\nSave this and send it to a friend who trades on feelings 📤\n\n⚠️ For education/entertainment only. We are not SEBI-registered advisors — no buy/sell calls.",
+   "hashtags": "#tradingpsychology #behavioralfinance #fomo #stockmarketindia #candleandcosmos",
+   "media": "week5-en/2027-01-08_*.png"
   }
  }
 ]
